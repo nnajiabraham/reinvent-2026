@@ -1,0 +1,82 @@
+
+== ICS reinvent-2026-all.ics
+  VEVENTs in all.ics: 39
+
+== ICS reinvent-2026-with-alternatives.ics
+  longest gcal link: 1618 chars
+
+== lib unit tests
+
+== ICS unit
+
+== index.html
+  counts: {"reserved":7,"planned":2,"skipped":1,"walkin":5,"wishlist":1,"social":17,"partner":17,"info":20}
+
+== contrast (WCAG)
+  text on banana: #1f1f1f on #F6BF26 = 9.73:1
+  banana-deep on white: #8a6500 on #ffffff = 5.33:1
+  banana-deep on light bg: #8a6500 on #f7f6f2 = 4.93:1
+  banana on dark bg: #F6BF26 on #121212 = 11.06:1
+  danger on white: #b3261e on #ffffff = 6.54:1
+  danger on dark surface: #ff8a80 on #1b1c1f = 7.46:1
+  text on banana-tint: #1f1f1f on #FDF0C2 = 14.46:1
+  text on info-bg: #1f1f1f on #eceae4 = 13.70:1
+  light text/bg: #1f1f1f on #f7f6f2 = 15.24:1
+  light muted/bg: #57554f on #f7f6f2 = 6.89:1
+  light muted/surface: #57554f on #ffffff = 7.45:1
+  dark text/bg: #f1f1f1 on #111214 = 16.59:1
+  dark muted/bg: #b9b6ad on #111214 = 9.24:1
+  dark muted/surface: #b9b6ad on #1b1c1f = 8.40:1
+
+== schedule analysis (default statuses)
+  Swap sim Wed → Expo Happy Hour legs: aim407-r1→aws010 120/90 ok | aws010→amped 60/60 ok
+  All overlaps with committed events (reserved/planned/main picks):
+   - Stripe Day Party [partner/main] 2026-11-30T08:00 ↔ AIM401-R [walkin/main], DVT337-R1 [reserved]
+   - AIM401-R [walkin/main] 2026-11-30T08:30 ↔ Stripe Day Party [partner/main]
+   - Engineering pre:Invent Party [partner] 2026-11-30T13:00 ↔ Stripe Day Party [partner/main], DVT337-R1 [reserved]
+   - DVT337-R1 [reserved] 2026-11-30T13:30 ↔ Stripe Day Party [partner/main]
+   - STG332-R [reserved] 2026-11-30T16:00 ↔ AWS009 [social/main]
+   - AWS009 [social/main] 2026-11-30T16:00 ↔ STG332-R [reserved]
+   - Datadog Welcome Happy Hour [partner] 2026-11-30T18:00 ↔ AWS009 [social/main]
+   - ACT055-S [social/main] 2026-12-01T18:00 ↔ AWS re:Invent Pit Stop [partner/main], re:Invent After Party with Coder & Together AI [partner/main]
+   - AWS re:Invent Pit Stop [partner/main] 2026-12-01T18:00 ↔ ACT055-S [social/main], re:Invent After Party with Coder & Together AI [partner/main]
+   - House of Valkey 2026: Family Reunion [partner] 2026-12-01T18:00 ↔ ACT055-S [social/main], AWS re:Invent Pit Stop [partner/main], re:Invent After Party with Coder & Together AI [partner/main]
+   - Somewhere Over the PR: An AI SDLC Evening at Sphere [partner] 2026-12-01T18:30 ↔ ACT055-S [social/main], AWS re:Invent Pit Stop [partner/main], re:Invent After Party with Coder & Together AI [partner/main]
+   - re:Invent After Party with Coder & Together AI [partner/main] 2026-12-01T18:30 ↔ ACT055-S [social/main], AWS re:Invent Pit Stop [partner/main]
+   - Datadog Off Leash (Community Appreciation Party) [partner] 2026-12-01T19:00 ↔ ACT055-S [social/main], AWS re:Invent Pit Stop [partner/main], re:Invent After Party with Coder & Together AI [partner/main]
+   - AIM416-R1 [walkin/main] 2026-12-02T15:30 ↔ AWS re:Invent: Tailscale Happy Hour [partner/main]
+   - Cocktails, Conversation & the Future of Software Engineering [partner] 2026-12-02T17:00 ↔ AIM416-R1 [walkin/main], AWS re:Invent: Tailscale Happy Hour [partner/main], AMPED [reserved]
+   - AWS re:Invent: Tailscale Happy Hour [partner/main] 2026-12-02T17:00 ↔ AIM416-R1 [walkin/main]
+   - ACT057-S [social] 2026-12-02T18:00 ↔ AWS re:Invent: Tailscale Happy Hour [partner/main], AMPED [reserved]
+   - ACT058-S [social] 2026-12-02T18:00 ↔ AWS re:Invent: Tailscale Happy Hour [partner/main], AMPED [reserved]
+   - ACT015 [social] 2026-12-02T18:00 ↔ AWS re:Invent: Tailscale Happy Hour [partner/main], AMPED [reserved]
+   - ACT002 [social] 2026-12-02T19:00 ↔ AMPED [reserved]
+   - ACT005 [social] 2026-12-02T19:00 ↔ AMPED [reserved]
+   - Duckbill/Last Week in AWS + Heavybit + RedMonk [partner] 2026-12-02T19:00 ↔ AMPED [reserved]
+   - Agents After Dark Masquerade [partner] 2026-12-02T19:00 ↔ AMPED [reserved]
+   - pre:Play Happy Hour [partner] 2026-12-03T16:00 ↔ OPN304-R1 [walkin/main]
+  Travel legs (committed chain):
+    WARN Stripe Day Party [partner/main] → AIM401-R [walkin/main] gap -330 need 90 OVERLAP
+    ok   AIM401-R [walkin/main] → DVT337-R1 [reserved] gap 240 need 45
+    ok   DVT337-R1 [reserved] → STG332-R [reserved] gap 90 need 45
+    WARN STG332-R [reserved] → AWS009 [social/main] gap -60 need 90 OVERLAP
+    ok   KEY002 [planned] → OPN309 [reserved] gap 240 need 75
+    ok   OPN309 [reserved] → ACT055-S [social/main] gap 150 need 75
+    WARN ACT055-S [social/main] → AWS re:Invent Pit Stop [partner/main] gap -120 need 75 OVERLAP
+    WARN AWS re:Invent Pit Stop [partner/main] → re:Invent After Party with Coder & Together AI [partner/main] gap -150 need 75 OVERLAP
+    ok   KEY003 [planned] → AIM407-R1 [reserved] gap 210 need 90
+    ok   AIM407-R1 [reserved] → AIM416-R1 [walkin/main] gap 60 need 45
+    WARN AIM416-R1 [walkin/main] → AWS re:Invent: Tailscale Happy Hour [partner/main] gap -30 need 90 OVERLAP
+    WARN AWS re:Invent: Tailscale Happy Hour [partner/main] → AMPED [reserved] gap 0 need 60 (est)
+    ok   SEC343 [reserved] → OPN304-R1 [walkin/main] gap 120 need 45
+    ok   OPN304-R1 [walkin/main] → ACT066 [social/main] gap 90 need 60 (est)
+  Walk-in feasibility:
+    AIM401-R 2026-11-30T08:30 MGM (no adjacent committed)  CONFLICT w/ Stripe Day Party
+    AIM416-R1 2026-12-02T15:30 MGM (no adjacent committed)  CONFLICT w/ AWS re:Invent: Tailscale Happy Hour
+    OPN304-R1 2026-12-03T15:00 WYNN (no adjacent committed) 
+    DAT416-R 2026-11-30T08:00 MGM (no adjacent committed) 
+    OPN307-R1 2026-12-03T15:00 MGM (no adjacent committed) 
+
+== headless Chrome
+
+1440 passed, 0 failed

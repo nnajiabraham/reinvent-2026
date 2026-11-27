@@ -1,0 +1,343 @@
+{
+  "checked_on": "2026-11-08",
+  "events": [
+    {
+      "url": "https://luma.com/ul0tgyw9",
+      "name": "AWS re:Invent Pit Stop",
+      "start_at": "2026-12-02T02:00:00.000Z",
+      "end_at": "2026-12-02T05:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2026-12-01T18:00:00-08:00",
+      "end_local": "2026-12-01T21:00:00-08:00",
+      "location": {
+        "city": "Las Vegas",
+        "type": "google",
+        "region": "Nevada",
+        "address": "F1 Arcade Las Vegas",
+        "country": "United States",
+        "place_id": "ChIJlzf-gIDFyIAREOZDIIjh74c",
+        "localized": null,
+        "city_state": "Las Vegas, NV",
+        "description": "",
+        "sublocality": null,
+        "country_code": "US",
+        "full_address": "F1 Arcade Las Vegas, 3500 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
+        "region_short": "NV",
+        "short_address": "3500 Las Vegas Blvd S, Las Vegas",
+        "place_coordinate": {
+          "latitude": 36.1186721,
+          "longitude": -115.17356400000001
+        },
+        "apple_maps_place_id": "I85FC0CFA3306E9D8",
+        "mode": "shown"
+      },
+      "description": "Sessions all day, sim racing all night.\nTake a break from re:Invent and join \nRender \nand \nMastra\n for a happy hour at F1 Arcade in The Forum Shops at Caesars Palace. Climb into a full-motion racing simulator, go head-to-head with fellow builders, or just grab a cocktail and enjoy the view of the Strip.\nWhat to expect\n\u2022 Head-to-head sim racing (all skill levels, from rookie to pro)\n\u2022 Drinks and bites on us\n\u2022 Good conversations with the cloud and AI crowd, no slide decks required\nSpace is limited, so please RSVP. You must be 21+ to attend; please bring a valid ID.",
+      "registration_state": "open_free approval_required",
+      "registration_status": "Pending Approval",
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": null,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "ticket_types": [
+        {
+          "api_id": "ttype-OsYSWddxXcGHrNc",
+          "cents": null,
+          "currency": null,
+          "description": null,
+          "ethereum_token_requirements": [],
+          "event_api_id": "evt-BzEdSwU8e9l9grf",
+          "is_flexible": false,
+          "is_hidden": false,
+          "max_capacity": null,
+          "max_per_guest": null,
+          "membership_restriction": null,
+          "min_cents": null,
+          "position": "8",
+          "name": "Standard",
+          "require_approval": true,
+          "tint_color": null,
+          "type": "free",
+          "valid_end_at": null,
+          "valid_start_at": null,
+          "num_tickets_registered": 0,
+          "num_guests": 0,
+          "spots_remaining": null,
+          "is_disabled": false
+        }
+      ],
+      "registration_questions": [],
+      "name_requirement": "full-name",
+      "phone_number_requirement": null,
+      "verified_via": "public Luma JSON API",
+      "hosts": [
+        "Katie Ray"
+      ],
+      "submission_verified": true,
+      "registration_confirmation": "Thank you. Your request has been submitted. We\u2019ll let you know if the host approves your registration.",
+      "registration_evidence": "Parent verified browser submission Nov 8, 2026; selected Gmail",
+      "live_checked_at": "2026-11-14T08:12-07:00",
+      "registration_availability": "open",
+      "sold_out": false,
+      "live_note": "Morning recheck: still open; public guest count 0; require_approval; prior submission Pending Approval; no Grok Bot inbox approval mail"
+    },
+    {
+      "url": "https://luma.com/n68xcyez",
+      "name": "AWS re:Invent: Tailscale Happy Hour",
+      "start_at": "2026-12-03T01:00:00.000Z",
+      "end_at": "2026-12-03T03:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2026-12-02T17:00:00-08:00",
+      "end_local": "2026-12-02T19:00:00-08:00",
+      "location": {
+        "city": "Las Vegas",
+        "type": "google",
+        "region": "Nevada",
+        "address": "Vista Cocktail Lounge",
+        "country": "United States",
+        "place_id": "ChIJQ4wttzvEyIARiaicQaG1DXw",
+        "localized": null,
+        "city_state": "Las Vegas, NV",
+        "description": "",
+        "sublocality": null,
+        "country_code": "US",
+        "full_address": "Vista Cocktail Lounge, 3570 Las Vegas Boulevard South, Caesars Palace Dr, Las Vegas, NV 89109, USA",
+        "region_short": "NV",
+        "short_address": "3570 Las Vegas Boulevard South, Caesars Palace Dr, Las Vegas",
+        "place_coordinate": {
+          "latitude": 36.1171554,
+          "longitude": -115.17532539999999
+        },
+        "apple_maps_place_id": "I181D77563EECC16B",
+        "mode": "shown"
+      },
+      "description": "Your re:Invent happy hour awaits.\nJoin Tailscale and friends for drinks, good company, and a well-earned break from the re:Invent rush.\nWe're bringing together engineering, security, and infrastructure leaders for a happy hour away from the busy conference floor. Whether you're looking to catch up with familiar faces, meet new people, or simply unwind after a packed day, we'd love to see you there.\nSpace is limited. Save your spot and join us for happy hour!\nHosted by Tailscale in partnership with Latacora, Vercel, and Fours.\nAbout our sponsors\nVercel\n is agentic infrastructure for every AI agent, app and website. Trusted by teams at some of the world\u2019s largest companies, Vercel helps builders ship what's next and handle deployment, security, governance and global delivery.\nLatacora\n builds information security practices for growing tech-forward businesses.\nFours\n (formerly Suger) helps software companies sell with and through cloud marketplaces, hyperscalers, and partners, connecting every indirect deal from the first partner signal to recognized revenue.",
+      "registration_state": "open_free approval_required",
+      "registration_status": "Not registered \u2014 awaiting details",
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": null,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "ticket_types": [
+        {
+          "api_id": "ttype-W0wUV8BEKmhSDBx",
+          "cents": null,
+          "currency": null,
+          "description": null,
+          "ethereum_token_requirements": [],
+          "event_api_id": "evt-zI16ESsuW6fWaUi",
+          "is_flexible": false,
+          "is_hidden": false,
+          "max_capacity": null,
+          "max_per_guest": null,
+          "membership_restriction": null,
+          "min_cents": null,
+          "position": "8",
+          "name": "Standard",
+          "require_approval": true,
+          "tint_color": null,
+          "type": "free",
+          "valid_end_at": null,
+          "valid_start_at": null,
+          "num_tickets_registered": 133,
+          "num_guests": 133,
+          "spots_remaining": null,
+          "is_disabled": false
+        }
+      ],
+      "registration_questions": [
+        {
+          "id": "auwc5bak",
+          "label": "What company do you work for?",
+          "required": true,
+          "question_type": "company",
+          "job_title_label": "What is your job title?",
+          "collect_job_title": true
+        },
+        {
+          "id": "bk8tgaub",
+          "label": "Work Email",
+          "required": true,
+          "question_type": "text"
+        },
+        {
+          "id": "2e7ezssx",
+          "label": "What is your LinkedIn profile?",
+          "required": true,
+          "question_type": "linkedin"
+        },
+        {
+          "id": "r5o5sk2g",
+          "label": "By continuing, I agree to receive news, offers, information about Tailscale products and services, and invitations to surveys, webinars and events from Tailscale and partners. You can unsubscribe at any time. For more information, please see our Privacy Policy.",
+          "required": true,
+          "question_type": "agree-check"
+        }
+      ],
+      "name_requirement": "full-name",
+      "phone_number_requirement": "optional",
+      "verified_via": "public Luma JSON API",
+      "hosts": [
+        "Fours (Formerly Suger)",
+        "Tailscale"
+      ],
+      "live_checked_at": "2026-11-14T08:12-07:00",
+      "registration_availability": "open",
+      "sold_out": false,
+      "live_note": "Morning recheck: still open; ticket_types registered guests 171 (unchanged vs Nov 13 evening); not sold out / not near capacity; still awaiting details (company, title, work email, LinkedIn, consent)"
+    },
+    {
+      "url": "https://luma.com/goslojhx",
+      "name": "re:Invent After Party with Coder & Together AI",
+      "start_at": "2026-12-02T02:30:00.000Z",
+      "end_at": "2026-12-02T04:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2026-12-01T18:30:00-08:00",
+      "end_local": "2026-12-01T20:30:00-08:00",
+      "location": {
+        "city": "Las Vegas",
+        "type": "google",
+        "region": "Nevada",
+        "address": "SUSHISAMBA Las Vegas",
+        "country": "United States",
+        "place_id": "ChIJ9TdsBj7EyIARqEyGSPqHzMc",
+        "localized": null,
+        "city_state": "Las Vegas, NV",
+        "description": "",
+        "sublocality": null,
+        "country_code": "US",
+        "full_address": "SUSHISAMBA Las Vegas, Venetian Resort 2nd Level, 3327 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+        "region_short": "NV",
+        "short_address": "Venetian Resort 2nd Level, 3327 S Las Vegas Blvd, Las Vegas",
+        "place_coordinate": {
+          "latitude": 36.124517,
+          "longitude": -115.1675169
+        },
+        "apple_maps_place_id": "IF4D59BEAF61684A7",
+        "mode": "shown"
+      },
+      "description": "NOTE: re:Invent badge and registration is required to attend\nCoder and Together AI customers, partners, and connections are invited to take a break from the conference rush and join us for an after-hours hangout at SushiSAMBA in the Venetian. We\u2019re gathering on the second level for a fun, easygoing evening with good conversation, and a lively Vegas atmosphere. If you want a chance to unwind and enjoy a standout spot on the Strip, this is a great place to do it.\nTogether AI delivers fast, cost-efficient inference and fine-tuning for open-source models, and Coder gives developers and AI coding agents secure, self-hosted workspaces to put those models to work, so enterprises get model choice and performance without losing governance over their code and data.\nSpace is limited, register to attend.",
+      "registration_state": "open_free approval_required",
+      "registration_status": "Not registered \u2014 awaiting details",
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": 829,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "ticket_types": [
+        {
+          "api_id": "ttype-rRiivH5CeyDEzUS",
+          "cents": null,
+          "currency": null,
+          "description": null,
+          "ethereum_token_requirements": [],
+          "event_api_id": "evt-SnSzgK9STAsekzH",
+          "is_flexible": false,
+          "is_hidden": false,
+          "max_capacity": null,
+          "max_per_guest": null,
+          "membership_restriction": null,
+          "min_cents": null,
+          "position": "8",
+          "name": "Standard",
+          "require_approval": true,
+          "tint_color": null,
+          "type": "free",
+          "valid_end_at": null,
+          "valid_start_at": null,
+          "num_tickets_registered": 441,
+          "num_guests": 441,
+          "spots_remaining": null,
+          "is_disabled": false
+        }
+      ],
+      "registration_questions": [
+        {
+          "id": "fx3hwzp1",
+          "label": "What company do you work for?",
+          "required": true,
+          "question_type": "company",
+          "job_title_label": "What is your job title?",
+          "collect_job_title": true
+        }
+      ],
+      "name_requirement": "full-name",
+      "phone_number_requirement": null,
+      "verified_via": "public Luma JSON API",
+      "hosts": [
+        "Coder",
+        "Together AI"
+      ],
+      "live_checked_at": "2026-11-14T08:12-07:00",
+      "registration_availability": "open",
+      "sold_out": false,
+      "live_note": "Morning recheck: still open; 478 guests; spots_remaining null in API; not near capacity; still awaiting details (company, title)"
+    },
+    {
+      "url": "https://stripe.events/stripe-at-reinvent2026",
+      "name": "Stripe Day Party",
+      "registration_status": "Not registered \u2014 awaiting details",
+      "verification_status": "host page verified in browser by parent",
+      "start_local": "2026-11-30T08:00:00-08:00",
+      "end_local": "2026-11-30T14:00:00-08:00",
+      "location": {
+        "address": "Mon Ami Gabi",
+        "full_address": "Mon Ami Gabi, 3655 South Las Vegas Boulevard, Las Vegas, NV"
+      },
+      "source": "https://conferenceparties.com/reinvent2026/",
+      "registration_questions": [
+        {
+          "label": "Business email",
+          "required": true
+        },
+        {
+          "label": "Company website",
+          "required": true
+        },
+        {
+          "label": "Job function",
+          "required": true
+        },
+        {
+          "label": "Job level",
+          "required": true
+        },
+        {
+          "label": "Country",
+          "required": true
+        }
+      ],
+      "verified_via": "Parent browser verification Nov 8, 2026",
+      "registration_state": "awaiting required details",
+      "hosts": [
+        "Stripe"
+      ]
+    }
+  ],
+  "live_recheck": {
+    "checked_on": "2026-11-16",
+    "checked_at": "2026-11-16T15:05-07:00",
+    "source": "Luma public JSON via api.lu.ma/url?url=<slug>",
+    "pit_stop": "Still open; guest_count 0; require_approval true; prior submission Pending Approval; no Grok Bot inbox approval mail",
+    "tailscale": "Still open; ticket_types Standard guests 217 (was 192 at 11:36); not sold out / not near capacity; still awaiting details",
+    "coder": "Still open; guest_count 484; spots_remaining 1016; require_approval true; still awaiting details",
+    "stripe": "Left as awaiting details; no host-page recheck this wake",
+    "opsguru": "Registered by Abraham (work email); calendar artifacts updated Nov 16 morning by AWS Reinvent bot",
+    "email": "Grok Bot inbox search found no Luma/Tailscale/Coder/Stripe/OpsGuru approval or confirmation threads",
+    "aim401": "Shared journal says reserved Nov 10 ~18:20 PT; AWS bot owns live portal",
+    "calendar": "Google-calendar connector needsAuth",
+    "decision": "No WakeParent; same awaiting-details asks as Nov 12-13 and morning wake; Tailscale guests 217 still not scarce; tax-wrapped draft PR#11 idle since May Discard; Alona PR#5 open Nov 15 with no Main Bot follow-through ask Discard; Alibaba blinds Oct Discard; OpsGuru done; calendar needsAuth with no concrete meeting conflict Discard"
+  }
+}

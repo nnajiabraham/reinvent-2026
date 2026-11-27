@@ -1,0 +1,400 @@
+// Self-tests: node --experimental-websocket tests/test.mjs
+import fs from 'node:fs';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const D = '/workspace/reinvent-2026/app';
+const RI = require(D + '/src/lib.js');
+let fails = 0, passes = 0;
+const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
+const section = (t) => console.log('\n== ' + t);
+
+// ---------- ICS ----------
+function checkICS(raw, name, nameOpts) {
+  section('ICS ' + name);
+  ok(raw.endsWith('\r\n'), 'ends with CRLF');
+  ok(!/[^\r]\n/.test(raw) && !/\r(?!\n)/.test(raw), 'all line endings CRLF');
+  const phys = raw.split('\r\n').slice(0, -1);
+  const long = phys.filter(l => Buffer.byteLength(l, 'utf8') > 75);
+  ok(long.length === 0, 'physical lines <= 75 octets (' + long.length + ' too long)');
+  ok(!phys.some(l => /[\x00-\x08\x0b-\x1f\x7f]/.test(l)), 'no control chars');
+  // no split UTF-8 sequences: every line must be valid UTF-8 on its own
+  ok(phys.every(l => Buffer.from(l, 'utf8').toString('utf8') === l && !l.includes('\ufffd')), 'folding preserves UTF-8');
+  const lines = []; for (const l of phys) { if (/^[ \t]/.test(l)) lines[lines.length - 1] += l.slice(1); else lines.push(l); }
+  ok(lines[0] === 'BEGIN:VCALENDAR' && lines.at(-1) === 'END:VCALENDAR', 'VCALENDAR wrapper');
+  const stack = []; let bad = 0;
+  for (const l of lines) { if (l.startsWith('BEGIN:')) stack.push(l.slice(6)); else if (l.startsWith('END:')) { if (stack.pop() !== l.slice(4)) bad++; } }
+  ok(!bad && !stack.length, 'BEGIN/END balanced');
+  ok(lines.every(l => /^[A-Z][A-Z0-9-]*(;[A-Z0-9-]+=("[^"]*"|[^;:,]*)(,("[^"]*"|[^;:,]*))*)*:/.test(l)), 'every content line is NAME[;PARAM=..]:value');
+  const expectCal = nameOpts || {};
+  for (const p of ['VERSION:2.0', 'PRODID:', 'CALSCALE:GREGORIAN', expectCal.calName || 'X-WR-CALNAME:AWS re:Invent 2026', 'X-WR-TIMEZONE:America/Los_Angeles', expectCal.color || 'COLOR:banana', expectCal.colorHex || 'X-APPLE-CALENDAR-COLOR:#F6BF26'])
+    ok(lines.some(l => l.startsWith(p)), 'calendar has ' + p);
+  const tz = raw.indexOf('BEGIN:VTIMEZONE'), firstEv = raw.indexOf('BEGIN:VEVENT');
+  ok(tz > 0 && tz < firstEv, 'VTIMEZONE present before events');
+  ok(/TZID:America\/Los_Angeles/.test(raw) && /BEGIN:STANDARD[\s\S]*TZOFFSETTO:-0800[\s\S]*RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU/.test(raw) && /BEGIN:DAYLIGHT[\s\S]*TZOFFSETTO:-0700[\s\S]*BYMONTH=3;BYDAY=2SU/.test(raw), 'VTIMEZONE STANDARD/DAYLIGHT rules');
+  const evs = []; let cur = null, inAl = false, al = null;
+  for (const l of lines) {
+    if (l === 'BEGIN:VEVENT') cur = { props: [], alarms: [] };
+    else if (l === 'END:VEVENT') { evs.push(cur); cur = null; }
+    else if (l === 'BEGIN:VALARM') { inAl = true; al = []; }
+    else if (l === 'END:VALARM') { inAl = false; cur.alarms.push(al); }
+    else if (cur) (inAl ? al : cur.props).push(l);
+  }
+  const g = (e, n) => e.props.find(l => l.startsWith(n + ':') || l.startsWith(n + ';'));
+  const uids = new Set(); let dup = 0;
+  for (const e of evs) {
+    const uid = g(e, 'UID'); if (uids.has(uid)) dup++; uids.add(uid);
+    const name = (g(e, 'SUMMARY') || '').slice(0, 50);
+    for (const p of ['UID', 'DTSTAMP', 'DTSTART', 'SUMMARY']) ok(!!g(e, p), name + ' has ' + p);
+    ok(/^DTSTAMP:\d{8}T\d{6}Z$/.test(g(e, 'DTSTAMP')), name + ' DTSTAMP UTC');
+    const s = g(e, 'DTSTART'), en = g(e, 'DTEND');
+    if (/VALUE=DATE:/.test(s)) { ok(/^DTSTART;VALUE=DATE:\d{8}$/.test(s) && /^DTEND;VALUE=DATE:\d{8}$/.test(en), name + ' all-day DATE form'); ok(en.slice(-8) > s.slice(-8), name + ' all-day DTEND exclusive > DTSTART'); }
+    else { ok(/^DTSTART;TZID=America\/Los_Angeles:\d{8}T\d{6}$/.test(s), name + ' DTSTART TZID form'); ok(/^DTEND;TZID=America\/Los_Angeles:\d{8}T\d{6}$/.test(en), name + ' DTEND TZID form'); ok(en.split(':')[1] > s.split(':')[1], name + ' DTEND > DTSTART'); }
+    const stv = (g(e, 'STATUS') || '').split(':')[1]; ok(['CONFIRMED', 'TENTATIVE', 'CANCELLED'].includes(stv), name + ' STATUS valid');
+    for (const p of ['SUMMARY', 'DESCRIPTION', 'LOCATION']) { const v = g(e, p); if (v) { const val = v.slice(v.indexOf(':') + 1); ok(!/(^|[^\\])[;,]/.test(val.replace(/\\\\/g, '')), name + ' ' + p + ' escaped ;,'); } }
+    for (const a of e.alarms) { ok(a.includes('ACTION:DISPLAY') && a.some(l => /^TRIGGER:-PT\d+M$/.test(l)) && a.some(l => l.startsWith('DESCRIPTION:')), name + ' VALARM has ACTION/TRIGGER/DESCRIPTION'); }
+  }
+  ok(!dup, 'UIDs unique (' + dup + ' dups)');
+  return evs;
+}
+const ics = fs.readFileSync(D + '/reinvent-2026-all.ics', 'utf8');
+const evs = checkICS(ics, 'reinvent-2026-all.ics');
+const sum = e => (e.props.find(l => l.startsWith('SUMMARY')) || '');
+const amped = evs.find(e => /AMPED/i.test(sum(e)));
+ok(amped && amped.props.includes('STATUS:CONFIRMED') && amped.props.some(l => l === 'DTSTART;TZID=America/Los_Angeles:20261202T190000') && amped.props.some(l => l === 'DTEND;TZID=America/Los_Angeles:20261202T223000'), 'AMPED confirmed Wed Dec 2 19:00–22:30');
+ok(amped && amped.alarms.length === 2 && amped.alarms.some(a => a.includes('TRIGGER:-PT30M')) && amped.alarms.some(a => a.includes('TRIGGER:-PT10M')), 'AMPED has 30 & 10 min alarms');
+const hotel = evs.find(e => /Caesars Palace check-in/i.test(sum(e)));
+ok(hotel && hotel.props.includes('DTSTART;VALUE=DATE:20261129') && hotel.props.includes('DTEND;VALUE=DATE:20261130'), 'Hotel all-day Nov 29');
+const parts = evs.filter(e => e.props.some(l => l.startsWith('CATEGORIES') && /Partner party/.test(l)));
+const registeredParts = parts.filter(e => /\[registered\]/.test(sum(e)));
+const pendingParts = parts.filter(e => /pending host approval/.test(sum(e)));
+const neededParts = parts.filter(e => /RSVP needed/.test(sum(e)));
+ok(neededParts.length && neededParts.every(e => e.props.includes('STATUS:TENTATIVE') && !e.props.includes('STATUS:CONFIRMED')), 'unregistered partner parties TENTATIVE + [RSVP needed]');
+ok(pendingParts.length === 1 && pendingParts.every(e => e.props.includes('STATUS:TENTATIVE')), 'Pit Stop remains pending host approval, not confirmed');
+ok(registeredParts.length === 1 && registeredParts.every(e => /p-opsguru-dinner/.test(e.props.find(l => l.startsWith('UID:')) || '') && e.props.includes('STATUS:CONFIRMED')), 'OpsGuru dinner is the only confirmed partner event');
+const wl = evs.filter(e => /\[wishlist\]/.test(sum(e)));
+ok(wl.length && wl.every(e => e.props.includes('STATUS:TENTATIVE') && e.props.includes('TRANSP:TRANSPARENT') && !sum(e).includes('✓')), 'wishlist tentative/transparent, no ✓');
+console.log('  VEVENTs in all.ics:', evs.length);
+const uidOf = e => (e.props.find(l => l.startsWith('UID:')) || '').slice(4);
+const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'p-housekube', 'opn307-r1', 'p-redis-arena', 'act017'];
+const uidsAll = new Set(evs.map(uidOf));
+ok(ALTS.every(id => !uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: alternatives excluded (main picks only)');
+ok(['act055-s', 'aim401-r', 'aws009', 'aim416-r1', 'opn304-r1', 'act066', 'amped'].every(id => uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: main picks present');
+const icsAlt = fs.readFileSync(D + '/reinvent-2026-with-alternatives.ics', 'utf8');
+const evsAlt = checkICS(icsAlt, 'reinvent-2026-with-alternatives.ics');
+const altEvs = evsAlt.filter(e => ALTS.includes(uidOf(e).replace(/^reinvent2026-|@abraham-trip\.local$/g, '')));
+ok(altEvs.length === ALTS.length && altEvs.every(e => /\[alternative\]/.test(sum(e)) && e.props.includes('STATUS:TENTATIVE') && e.props.includes('TRANSP:TRANSPARENT') && e.alarms.length === 0), 'with-alternatives.ics: alternatives tentative, free, no alarms');
+const nv = evs.find(e => uidOf(e).includes('act055-s'));
+ok(nv && /Alternatives: .*Trivia Night/.test(nv.props.find(l => l.startsWith('DESCRIPTION')) || '') && sum(nv).startsWith('SUMMARY:★'), 'NVIDIA main pick lists Trivia as alternative in description');
+// Google template links
+const PLAN = RI.plan(JSON.parse(fs.readFileSync(D + '/data.json', 'utf8')), JSON.parse(fs.readFileSync(D + '/index.html', 'utf8').match(/window\.__GROUPS__=(.*?);window\.__PARTIES__/s)[1]), {}, {});
+const urls = PLAN.filter(e => e.start).map(e => [e, RI.gcalUrl(e, {})]);
+ok(urls.every(([, u]) => u.startsWith('https://calendar.google.com/calendar/render?action=TEMPLATE&text=') && u.includes('&ctz=America%2FLos_Angeles') && /&dates=(\d{8}T\d{6}\/\d{8}T\d{6}|\d{8}\/\d{8})&/.test(u) && u.includes('&details=') && u.includes('&location=')), 'gcal TEMPLATE links well-formed (dates, ctz, details, location)');
+const maxLen = Math.max(...urls.map(([, u]) => u.length)); console.log('  longest gcal link:', maxLen, 'chars'); ok(maxLen < 4000, 'gcal links reasonable length');
+const tri = urls.find(([e]) => e.id === 'act001')[1]; ok(decodeURIComponent(tri).includes('Alternative to: ACT055-S') && tri.includes('dates=20261201T190000/20261201T210000'), 'Trivia link: correct dates + alternative note');
+ok(RI.subscribeUrl('https://example.com/a.ics') === 'https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fexample.com%2Fa.ics', 'subscribe link format');
+
+// escaping/folding unit tests
+section('lib unit tests');
+const t = RI.buildICS([{ id: 'x', title: 'A, B; C\\D\nE ' + 'é'.repeat(80), status: 'custom', type: 'Custom', start: '2026-12-01T10:00', end: '2026-12-01T11:00', venue: 'VEN', desc: 'line1\nline2' }], { dtstamp: '20261102T000000Z' });
+checkICS(t, 'unit');
+ok(t.replace(/\r\n[ \t]/g, '').includes('SUMMARY:A\\, B\\; C\\\\D\\nE é'), 'TEXT escaping \\, \\; \\\\ \\n');
+const tr = (a, b) => RI.travelRule({ venue: a }, { venue: b }).min;
+ok(tr('CP', 'CP') === 45 && tr('CP', 'VEN') === 75 && tr('WYNN', 'CF') === 75 && tr('CF', 'CP') === 75 && tr('MGM', 'VEN') === 90 && tr('MGM', 'MGM') === 45 && tr('A15', 'MGM') === 90, 'travel rules 45/75/90');
+ok(tr('LINQ', 'CP') === 45 && tr('LINQ', 'CF') === 45 && tr('LINQ', 'VEN') === 75 && tr('LINQ', 'MGM') === 90 && tr('LINQ', 'A15') === 75 && tr('LINQ', 'LINQ') === 45 && tr('CF', 'CP') === 75, 'Category 10 / The Linq travel; existing campus rules unchanged');
+
+// ---------- HTML ----------
+section('index.html');
+const html = fs.readFileSync(D + '/index.html', 'utf8');
+const m = html.match(/<script>window\.__EVENTS__=(.*?);window\.__GUIDE__=(.*?);window\.__SOURCES__=(.*?);window\.__GROUPS__/s);
+ok(!!m, 'embedded data block found');
+const E = JSON.parse(m[1]), G = JSON.parse(m[2]), S = JSON.parse(m[3]);
+ok(Array.isArray(E) && E.length > 50 && Array.isArray(G) && G.length > 5 && typeof S === 'object', 'embedded JSON parses');
+ok(new Set(E.map(e => e.id)).size === E.length, 'event ids unique');
+ok(!/<script[^>]+src=|<link[^>]+href="https?:|@import|url\(\s*["']?https?:|<iframe|<img[^>]+src="https?:/i.test(html), 'no external resources loaded (scripts/css/fonts/images)');
+ok(!/\bfetch\(|XMLHttpRequest|sendBeacon|navigator\.serviceWorker|new WebSocket|EventSource/.test(html), 'no network APIs in code');
+ok(/Content-Security-Policy[^>]*connect-src 'none'/.test(html), 'CSP blocks connections');
+const by = (st) => E.filter(e => e.status === st);
+for (const c of ['DVT337-R1', 'STG332-R', 'OPN309', 'AIM407-R1', 'SEC343', 'AIM401-R']) ok(E.find(e => e.code === c)?.status === 'reserved', c + ' reserved');
+ok(E.find(e => e.id === 'amped')?.status === 'reserved', 'AMPED reserved (confirmed invitation)');
+const DROPPED = ['STG332-R1','GHJ308-S-R1','GHJ315','AIM405','AIM386-S','AIM440','AIM378','AIM289-S','IND329-R1','IND375','IND352-R','AIM429-R','SVS333-R','SVS333-R1','CON320-R1','CON320-R','DAT416-R1','OPN304-R','OPN307-R','AIM401-R1','AIM416-R','OPN307'];
+for (const c of DROPPED) ok(!E.some(e => e.code === c), c + ' dropped (repeat/clash)');
+ok(E.filter(e => e.status === 'wishlist').map(e => e.code).join() === 'IND329-R', 'wishlist = IND329-R only (fits free time, same building as SEC343)');
+ok(E.find(e => e.code === 'AIM401-R')?.statusLabel === 'Reserved Nov 10', 'AIM401-R reserved Nov 10');
+for (const c of ['AIM416-R1', 'OPN304-R1', 'OPN307-R1', 'DAT416-R']) ok(E.find(e => e.code === c)?.status === 'walkin', c + ' kept as walk-in/alternate');
+const GRP = JSON.parse(html.match(/window\.__GROUPS__=(.*?);window\.__PARTIES__/s)[1]);
+const PT = JSON.parse(html.match(/window\.__PARTIES__=(.*?);window\.__BUILT__/s)[1]);
+ok(GRP['g-tue-eve'].primary === 'act055-s' && GRP['g-tue-eve'].members.includes('act001'), 'Tue group: NVIDIA main, Trivia alternative');
+ok(GRP['g-wed-pm'].primary === 'aim416-r1' && GRP['g-wed-pm'].members.includes('aws010'), 'Wed group: AIM416-R1 ⇄ Expo Happy Hour');
+ok(GRP['g-mon-am'].members.join() === 'aim401-r,dat416-r' && GRP['g-thu-pm'].members.includes('opn307-r1') && GRP['g-thu-pm'].members.includes('p-redis-arena') && GRP['g-thu-eve'].members.includes('act017') && GRP['g-mon-eve'].members.includes('p-housekube'), 'Mon/Thu groups seeded');
+ok(!Object.values(GRP).some(g => g.members.includes('amped')), 'AMPED in no swap group');
+ok(E.find(e => e.id === 'amped').lock === true, 'AMPED locked');
+ok(E.every(e => Array.isArray(e.alternatives) && 'altGroup' in e), 'every event has alternatives[] + altGroup');
+ok(E.find(e => e.id === 'act055-s').alternatives.includes('act001') && E.find(e => e.id === 'act001').alternatives.includes('act055-s'), 'alternatives symmetric');
+ok(PT.length >= 100, 'parties list complete (' + PT.length + ')');
+ok(PT.every(p => p.day && p.host && p.title && p.reg && p.confirmed && typeof p.fit === 'number' && p.why), 'party fields present');
+ok(new Set(PT.map(p => p.id)).size === PT.length, 'party ids unique');
+ok(!PT.some(p => p.calId !== 'p-opsguru-dinner' && /registered/i.test(p.regText) && !/not/i.test(p.regText)), 'no unregistered party marked registered');
+ok(E.filter(e => e.status === 'partner').every(e => PT.some(p => p.calId === e.id)), 'calendar partner events linked to Parties list');
+ok(PT.find(p => /House of Kube @/.test(p.title)).reg === 'open' && PT.find(p => /Duckbill/.test(p.title)).reg === 'open', 'open registrations flagged');
+ok(!E.some(e => e.id !== 'p-opsguru-dinner' && ['partner', 'social'].includes(e.status) && /(?<!not )registered|(?<!not )confirmed|you're going|rsvp'd|accepted/i.test((e.rsvpStatus || '') + ' ' + (e.statusLabel || ''))), 'no other party/social marked registered');
+ok(E.filter(e => e.status === 'partner').every(e => /^https:\/\//.test(e.rsvp || '')), 'every partner party has an RSVP link');
+const play = E.find(e => e.code === 'ACT066'); ok(play && /Allegiant/i.test(play.room + play.title + (play.address || '')) && !/Festival Grounds/.test(play.room || ''), 're:Play at Allegiant Stadium');
+const counts = {}; E.forEach(e => counts[e.status] = (counts[e.status] || 0) + 1);
+console.log('  counts:', JSON.stringify(counts));
+
+// ---------- contrast ----------
+section('contrast (WCAG)');
+const lum = h => { const c = h.match(/\w\w/g).map(x => parseInt(x, 16) / 255).map(v => v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+const cr = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+const css = fs.readFileSync(D + '/src/app.css', 'utf8');
+const pairs = [['#1f1f1f', '#F6BF26', 'text on banana'], ['#8a6500', '#ffffff', 'banana-deep on white'], ['#8a6500', '#f7f6f2', 'banana-deep on light bg'], ['#F6BF26', '#121212', 'banana on dark bg']];
+const vars = (blk) => Object.fromEntries([...blk.matchAll(/--([\w-]+):\s*(#[0-9a-fA-F]{6})/g)].map(x => [x[1], x[2]]));
+const light = vars(css.split('\n').slice(0, 3).join('\n'));
+pairs.push(['#b3261e', '#ffffff', 'danger on white'], ['#ff8a80', '#1b1c1f', 'danger on dark surface'], ['#1f1f1f', '#FDF0C2', 'text on banana-tint'], ['#1f1f1f', '#eceae4', 'text on info-bg']);
+if (light.text && light.bg) pairs.push([light.text, light.bg, 'light text/bg']);
+if (light.muted && light.bg) pairs.push([light.muted, light.bg, 'light muted/bg']);
+if (light.muted && light.surface) pairs.push([light.muted, light.surface, 'light muted/surface']);
+const darkBlk = css.match(/:root\[data-theme=dark\]\{([^}]*)\}/); if (darkBlk) { const dv = vars(darkBlk[1]); if (dv.text && dv.bg) pairs.push([dv.text, dv.bg, 'dark text/bg']); if (dv.muted && dv.bg) pairs.push([dv.muted, dv.bg, 'dark muted/bg']); if (dv.muted && dv.surface) pairs.push([dv.muted, dv.surface, 'dark muted/surface']); }
+for (const [a, b, n] of pairs) { const r = cr(a, b); console.log(`  ${n}: ${a} on ${b} = ${r.toFixed(2)}:1`); ok(r >= 4.5, n + ' >= 4.5'); }
+
+// ---------- analysis ----------
+section('schedule analysis (default statuses)');
+const an = RI.analyze(RI.active(PLAN), {});
+// swap simulation: Wed Happy Hour as main
+const anHH = RI.analyze(RI.active(RI.plan(E.filter(e => !e.selectedParty), GRP, { 'g-wed-pm': 'aws010' }, {})), {});
+const hhLegs = anHH.legs.filter(l => l.from === 'aws010' || l.to === 'aws010');
+console.log('  Swap sim Wed → Expo Happy Hour legs:', hhLegs.map(l => `${l.from}→${l.to} ${l.gap}/${l.need}${l.ok ? ' ok' : ' TIGHT'}`).join(' | '));
+ok(hhLegs.length === 2 && hhLegs.every(l => l.ok), 'Happy Hour swap: travel legs recomputed and OK');
+const anSR = RI.analyze(RI.active(RI.plan(E, { t: { primary: 'sec343', members: ['sec343', 'ind329-r'] } }, { t: 'ind329-r' }, {})), {});
+ok(!anSR.chain.some(e => e.id === 'sec343'), 'swapped-away reserved seat leaves the travel chain (still-reserved marker)');
+const lbl = e => (e.code || e.title) + ' [' + e.status + (e._role ? '/' + e._role : '') + ']';
+const B = id => PLAN.find(e => e.id === id);
+const confl = Object.entries(an.conflicts).map(([id, w]) => ({ e: B(id), w: w.map(B) })).filter(x => x.e).sort((a, b) => a.e.start < b.e.start ? -1 : 1);
+console.log('  All overlaps with committed events (reserved/planned/main picks):');
+for (const x of confl) console.log('   -', lbl(x.e), x.e.start, '↔', x.w.map(lbl).join(', '));
+console.log('  Travel legs (committed chain):');
+for (const l of an.legs) console.log('   ', l.ok ? 'ok  ' : 'WARN', lbl(B(l.from)), '→', lbl(B(l.to)), `gap ${l.gap} need ${l.need}${l.est ? ' (est)' : ''}${l.overlap ? ' OVERLAP' : ''}`);
+console.log('  Walk-in feasibility:');
+for (const e of PLAN.filter(x => x.status === 'walkin')) console.log('   ', e.code, e.start, e.venue, (an.feas[e.id] || []).map(f => `${f.dir} ${B(f.other).code || B(f.other).title}: gap ${f.gap}/${f.need} ${f.ok ? 'ok' : 'TIGHT'}`).join(' | ') || '(no adjacent committed)', an.conflicts[e.id] ? ' CONFLICT w/ ' + an.conflicts[e.id].map(id => B(id).code || B(id).title).join(',') : '');
+fs.writeFileSync(D + '/tests/analysis.json', JSON.stringify({ counts, conflicts: an.conflicts, legs: an.legs, feas: an.feas }, null, 1));
+
+// ---------- browser ----------
+section('headless Chrome');
+if (typeof WebSocket === 'undefined') { console.log('  skipped (run with --experimental-websocket)'); }
+else {
+  const { launch } = await import('./cdp.mjs');
+  const b = await launch(9335);
+  const URL_ = 'file://' + D + '/index.html';
+  try {
+    await b.viewport(390, 844, true); await b.goto(URL_);
+    ok((await b.eval(`document.querySelector('nav.views [aria-pressed="true"],nav.views [aria-current]')?.dataset.view`)) === 'day', 'mobile default view = Day');
+    ok((await b.eval(`document.querySelector('#main').innerText.includes('Mon Nov 30')`)), 'mobile default day = Mon Nov 30');
+    await b.shot(D + '/shots/mobile-day-mon.png');
+    await b.eval(`document.querySelector('[data-day="2026-12-02"]').click()`); await new Promise(r => setTimeout(r, 200));
+    await b.shot(D + '/shots/mobile-day-wed.png');
+    await b.shot(D + '/shots/mobile-day-wed-full.png', true);
+    ok(await b.eval(`(function(){var m=document.querySelector('.ev.more'); if(!m) return false; m.click(); var n=document.querySelectorAll('#sheet .card').length; document.querySelector('#sheet [data-close]').click(); return n>0;})()`), '"+N more" chip opens list of hidden overlaps');
+    ok(await b.eval(`!!document.querySelector('.ev[data-id="amped"]') && !!document.querySelector('.ev[data-id="act066"]')===false`), 'AMPED always on Wed timeline');
+    await b.eval(`(document.querySelector('.ev[data-id="amped"]')||document.querySelector('[data-id="amped"]')).click()`); await new Promise(r => setTimeout(r, 300));
+    const sheetTxt = await b.eval(`document.querySelector('#sheet').innerText`);
+    ok(/AMPED/.test(sheetTxt) && /Area15|AREA15/i.test(sheetTxt) && /Confirmed/i.test(sheetTxt), 'AMPED detail sheet');
+    ok(await b.eval(`!!document.querySelector('#sheet a[href^="https://calendar.google.com/calendar/render?action=TEMPLATE"]') && !!document.querySelector('#sheet a[href*="google.com/maps/dir"]')`), 'sheet has GCal + Directions links');
+    await b.shot(D + '/shots/mobile-sheet-amped.png');
+    // status override persists to localStorage
+    ok(await b.eval(`(function(){var sel=document.querySelector('#stSel'); return !!sel && [...sel.options].some(function(o){return /reserved/i.test(o.value)});})()`), 'status dropdown present');
+    await b.eval(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))`);
+    ok(await b.eval(`!document.querySelector('#sheet').classList.contains('open')`), 'Escape closes sheet');
+    await b.eval(`document.querySelector('.ev[data-id="aim416-r1"]').click()`); await new Promise(r => setTimeout(r, 150));
+    await b.eval(`(function(){var s=document.querySelector('#stSel'); s.value='going'; s.dispatchEvent(new Event('change',{bubbles:true}));})()`);
+    ok(await b.eval(`JSON.parse(localStorage.getItem('ri26.ov')||'{}')['aim416-r1'].status==='going'`), 'status override saved in localStorage');
+    await b.eval(`localStorage.removeItem('ri26.ov')`); await b.goto(URL_);
+    for (const v of ['agenda', 'week', 'guide', 'parties']) {
+      await b.eval(`document.querySelector('nav.views [data-view="${v}"]').click()`); await new Promise(r => setTimeout(r, 250));
+      const sw = await b.eval('document.documentElement.scrollWidth'); ok(sw <= 390, `mobile ${v}: no horizontal scroll (${sw})`);
+      await b.shot(D + `/shots/mobile-${v}.png`);
+    }
+    await b.eval(`document.querySelector('#exportBtn').click()`); await new Promise(r => setTimeout(r, 250));
+    ok(/Banana/.test(await b.eval(`document.querySelector('#sheet').innerText`)), 'export sheet has Banana import instructions');
+    await b.shot(D + '/shots/mobile-export.png');
+    // ----- alternatives flow -----
+    const W = ms => new Promise(r => setTimeout(r, ms));
+    await b.eval(`localStorage.clear()`); await b.goto(URL_);
+    await b.eval(`window.__confirms=[];window.confirm=function(m){__confirms.push(m);return true};window.__opened=[];window.open=function(u){__opened.push(u);return null}`);
+    await b.eval(`document.querySelector('[data-day="2026-12-01"]').click()`); await W(200);
+    ok(await b.eval(`!!document.querySelector('.ev[data-id="act055-s"]') && !document.querySelector('.ev[data-id="act001"]')`), 'Tue grid: NVIDIA shown, Trivia hidden (alternative)');
+    await b.eval(`document.querySelector('.ev[data-id="act055-s"]').click()`); await W(200);
+    ok(await b.eval(`!!document.querySelector('#sheet .alts [data-open="act001"]') && /Trivia Night/.test(document.querySelector('#sheet .alts').innerText) && /90 min/.test(document.querySelector('#sheet .alts').innerText)`), 'NVIDIA sheet lists Trivia alternative with travel note');
+    await b.eval(`document.querySelector('#sheet .alts').scrollIntoView()`); await W(100);
+    await b.shot(D + '/shots/mobile-alt-section.png');
+    await b.eval(`document.querySelector('#sheet .alts [data-open="act001"]').click()`); await W(200);
+    ok(await b.eval(`/Trivia Night with Jeff Barr/.test(document.querySelector('#sheetTitle').innerText) && !!document.querySelector('#sheet [data-back]') && /TAP Sports Bar/.test(document.querySelector('#sheet').innerText)`), 'tap alternative opens its full detail with Back');
+    await b.shot(D + '/shots/mobile-alt-detail-trivia.png');
+    await b.eval(`document.querySelector('#sheet [data-swap="g-tue-eve|act001"]').click()`); await W(300);
+    ok(await b.eval(`JSON.parse(localStorage.getItem('ri26.prim'))['g-tue-eve']==='act001'`), 'swap persisted in localStorage');
+    ok(await b.eval(`/Main pick/.test(document.querySelector('#sheet').innerText) && !!document.querySelector('#sheet .alts [data-open="act055-s"]')`), 'after swap: Trivia is main, NVIDIA listed as alternative (symmetric)');
+    ok(await b.eval(`!!document.querySelector('#toast.show #toastAct')`), 'Undo offered in toast');
+    await b.shot(D + '/shots/mobile-swap-done.png');
+    ok(await b.eval(`(!!document.querySelector('.ev[data-id="act001"]') || [].some.call(document.querySelectorAll('.ev.more'), function(m){return (m.dataset.more||'').split(',').indexOf('act001')>=0})) && !document.querySelector('.ev[data-id="act055-s"]:not(.ghost)')`), 'grid shows new main only');
+    ok(await b.eval(`__RI_APP__.state.an.legs.some(function(l){return l.to==='act001'})`), 'travel chain recomputed with new main');
+    ok(await b.eval(`__RI_APP__.quickList().some(function(e){return e.id==='act001'}) && !__RI_APP__.quickList().some(function(e){return e.id==='act055-s'})`), 'export/quick-add use the chosen main');
+    await b.eval(`document.querySelector('#toastAct').click()`); await W(300);
+    ok(await b.eval(`!JSON.parse(localStorage.getItem('ri26.prim')||'{}')['g-tue-eve']`), 'Undo restores original pick');
+    // show alternatives toggle
+    await b.eval(`document.querySelector('[data-close]').click(); document.querySelector('.altbar .chip').click()`); await W(200);
+    ok(await b.eval(`!!document.querySelector('.ev.ghost[data-id="act001"]') || [].some.call(document.querySelectorAll('.ev.more'), function(m){return m.dataset.more.indexOf('act001')>=0})`) && await b.eval(`__RI_APP__.ui.showAlts && (document.querySelectorAll('.ev.ghost').length>0 || document.querySelectorAll('.ev.more').length>0)`), 'toggle shows alternatives ghosted on grid');
+    await b.shot(D + '/shots/mobile-alts-on-grid.png');
+    await b.eval(`document.querySelector('.altbar .chip').click()`); await W(150);
+    // Wed: AIM416-R1 ⇄ Happy Hour
+    await b.eval(`__RI_APP__.openEvent('aim416-r1')`); await W(200);
+    ok(await b.eval(`!!document.querySelector('#sheet .alts [data-open="aws010"]') && /AMPED/.test(document.querySelector('#sheet .alts').innerText)`), 'AIM416-R1 shows Expo Happy Hour alternative + AMPED note');
+    // AMPED is fixed
+    await b.eval(`__RI_APP__.openEvent('amped')`); await W(200);
+    ok(await b.eval(`!document.querySelector('#sheet [data-swap]') && !document.querySelector('#sheet [data-addalt]') && /information only/i.test(document.querySelector('#sheet .alts').innerText)`), 'AMPED: no swaps; clashes info-only');
+    await b.shot(D + '/shots/mobile-amped-fixed.png');
+    // reserved swap warning
+    await b.eval(`__RI_APP__.addAlt('sec343','ind329-r'); __RI_APP__.makeMain('u-sec343','ind329-r')`); await W(300);
+    ok(await b.eval(`__confirms.some(function(m){return /RESERVED/.test(m) && /never unreserves/.test(m)})`), 'swapping away from reserved seat warns first');
+    ok(await b.eval(`__RI_APP__.state.map['sec343']._st==='stillres'`), 'reserved seat kept as still-reserved marker');
+    await b.eval(`document.querySelector('[data-close]').click(); document.querySelector('[data-day="2026-12-03"]').click()`); await W(200);
+    ok(await b.eval(`!!document.querySelector('.ev.st-stillres[data-id="sec343"]')`), 'still-reserved marker visible on grid');
+    await b.shot(D + '/shots/mobile-still-reserved.png');
+    await b.eval(`localStorage.removeItem('ri26.groups'); localStorage.removeItem('ri26.prim')`); await b.goto(URL_);
+    await b.eval(`window.confirm=function(){return true};window.__opened=[];window.open=function(u){__opened.push(u);return null}`);
+    // parties
+    await b.eval(`document.querySelector('nav.views [data-view="parties"]').click()`); await W(300);
+    const nCards = await b.eval(`document.querySelectorAll('.pcard').length`); ok(nCards === PT.length, 'Parties tab lists all ' + PT.length + ' (' + nCards + ')');
+    ok(await b.eval(`document.documentElement.scrollWidth`) <= 390, 'parties: no horizontal scroll');
+    await b.shot(D + '/shots/mobile-parties.png');
+    await b.eval(`document.querySelector('[data-pf="open"]').click()`); await W(200);
+    const nOpen = await b.eval(`document.querySelectorAll('.pcard').length`); ok(nOpen > 0 && nOpen < nCards, 'open-registration filter (' + nOpen + ')');
+    await b.eval(`document.querySelector('[data-pf="open"]').click(); document.querySelector('[data-pf="day"][data-v="2026-12-01"]').click()`); await W(200);
+    await b.shot(D + '/shots/mobile-parties-tue.png');
+    const pid = await b.eval(`(function(){var c=[].slice.call(document.querySelectorAll('[data-padd]')).find(function(x){return true});return c.dataset.padd})()`);
+    await b.eval(`document.querySelector('[data-padd="${pid}"]').click()`); await W(200);
+    ok(await b.eval(`JSON.parse(localStorage.getItem('ri26.padd')).indexOf('${pid}')>=0 && !!__RI_APP__.state.map['${pid}'] && __RI_APP__.state.map['${pid}'].status==='partner'`), 'Add to calendar stores party locally as "partner (RSVP needed)"');
+    await b.eval(`document.querySelector('[data-prsvp="${pid}"]').click()`); await W(200);
+    ok(await b.eval(`JSON.parse(localStorage.getItem('ri26.ov'))['${pid}'].rsvpd===true`), "I RSVP'd toggle is local");
+    await b.eval(`document.querySelector('[data-palt="${pid}"]').click()`); await W(200);
+    ok(await b.eval(`document.querySelectorAll('#sheet [data-addalt]').length>0`), 'Set as alternative of… picker');
+    await b.eval(`document.querySelector('#sheet [data-addalt]').click()`); await W(200);
+    ok(await b.eval(`!!__RI_APP__.state.map['${pid}']._group`), 'party joined a slot group');
+    await b.eval(`document.querySelector('[data-close]').click()`);
+    // export / quick add / subscribe / copy
+    await b.eval(`document.querySelector('#exportBtn').click()`); await W(250);
+    ok(/Banana/.test(await b.eval(`document.querySelector('#sheet').innerText`)) && /Android app can.t import/.test(await b.eval(`document.querySelector('#sheet').innerText`)), 'export sheet: Android + Banana import instructions');
+    ok(!/iPhone|Safari|AirDrop/.test(await b.eval(`document.querySelector('#sheet').innerText`)), 'no iPhone advice');
+    await b.eval(`document.querySelector('#qaNext').click()`); await W(150); await b.eval(`document.querySelector('#qaNext').click()`); await W(150);
+    const opened = await b.eval(`__opened`); ok(opened.length === 2 && opened.every(u => u.startsWith('https://calendar.google.com/calendar/render?action=TEMPLATE')), 'Add next opens one Google template link per tap');
+    ok(await b.eval(`Object.values(JSON.parse(localStorage.getItem('ri26.gadded'))).filter(function(v){return v==='done'}).length===1`), 'Add next marks the previous one done');
+    await b.shot(D + '/shots/mobile-export-quickadd.png');
+    await b.eval(`(function(){var i=document.querySelector('#subUrl'); i.value='https://example.com/cal.ics'; i.dispatchEvent(new Event('input',{bubbles:true}))})()`); await W(100);
+    ok(await b.eval(`document.querySelector('#subLink').href`) === 'https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fexample.com%2Fcal.ics', 'subscribe link built from pasted URL');
+    ok(/calendar\.google\.com\/calendar\/render\?action=TEMPLATE/.test(await b.eval(`__RI_APP__.listText()`)), 'copy list contains add links');
+    await b.eval(`document.querySelector('#exSub').scrollIntoView()`); await W(100);
+    await b.shot(D + '/shots/mobile-export-subscribe.png');
+    await b.eval(`document.querySelector('[data-close]').click(); localStorage.clear()`); await b.goto(URL_);
+    // 360px overflow on all views
+    await b.viewport(360, 740, true);
+    for (const v of ['day', 'week', 'agenda', 'guide', 'parties', 'cloudflare']) { await b.goto(URL_); await b.eval(`document.querySelector('nav.views [data-view="${v}"]').click()`); await new Promise(r => setTimeout(r, 200)); const sw = await b.eval('document.documentElement.scrollWidth'); ok(sw <= 360, `360px ${v}: no horizontal scroll (${sw})`); }
+    // status override persists
+    await b.eval(`localStorage.setItem('ri26.ui', JSON.stringify(Object.assign(JSON.parse(localStorage.getItem('ri26.ui')||'{}'),{view:'day',day:'2026-11-30'})))`);
+    // ICS generated in-browser equals node output in structure
+    const bics = await b.eval(`RI.buildICS(RI.plan(window.__EVENTS__,window.__GROUPS__,{},{}).filter(function(e){return e.status!=='info'&&e._role!=='alt'}),{dtstamp:'20261102T180000Z'})`);
+    ok(bics === ics, 'in-browser ICS identical to file');
+    // desktop
+    await b.viewport(1440, 900, false); await b.eval(`localStorage.clear()`); await b.goto(URL_);
+    ok((await b.eval(`document.querySelector('nav.views [aria-pressed="true"],nav.views [aria-current]')?.dataset.view`)) === 'week', 'desktop default view = Week');
+    await b.shot(D + '/shots/desktop-week.png');
+    await b.eval(`document.querySelector('nav.views [data-view="day"]').click()`); await new Promise(r => setTimeout(r, 200));
+    await b.shot(D + '/shots/desktop-day.png');
+    await b.eval(`document.querySelector('nav.views [data-view="agenda"]').click()`); await new Promise(r => setTimeout(r, 200));
+    await b.shot(D + '/shots/desktop-agenda.png');
+    await b.eval(`document.documentElement.dataset.theme='dark'; document.querySelector('nav.views [data-view="week"]').click()`); await new Promise(r => setTimeout(r, 200));
+    await b.shot(D + '/shots/desktop-week-dark.png');
+    const errs = b.logs.filter(l => !/favicon/.test(l)); ok(errs.length === 0, 'no console errors: ' + errs.join(' | '));
+    const ext = b.net.filter(u => !/^(file:|data:|blob:|about:)/.test(u)); ok(ext.length === 0, 'no network requests: ' + ext.join(','));
+  } finally { b.close(); }
+}
+const oldEvents = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/app-before-selected-parties-2026-11-08/data.json', 'utf8'));
+for (const old of oldEvents.filter(e => e.status === 'reserved')) { const now = E.find(e => e.id === old.id); ok(now && now.status === old.status && now.start === old.start && now.end === old.end, 'held event preserved: ' + old.id); }
+for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : e.rsvp === 'https://luma.com/ul0tgyw9' ? 'Pending Approval' : 'Not registered — awaiting details';
+  ok(e.registrationStatus === expectedReg, 'selected RSVP accurate: ' + e.id); }
+
+
+const dinner = E.find(e => e.id === 'p-opsguru-dinner');
+ok(dinner && dinner.status === 'partner' && dinner.sourceCategory === 'partner-party' && dinner.registered && dinner.registrationStatus === 'Registered (by Abraham)', 'OpsGuru dinner is a registered partner event');
+ok(dinner.start === '2026-12-01T18:00' && dinner.end === '2026-12-01T20:00' && dinner.start_at === '2026-12-02T02:00:00.000Z' && dinner.end_at === '2026-12-02T04:00:00.000Z', 'OpsGuru dinner canonical times');
+ok(PLAN.find(p => p.id === 'p-opsguru-dinner')._role !== 'alt', 'OpsGuru dinner stays on the main calendar');
+ok(['p-render-mastra', 'goslojhx', 'act055-s'].every(id => E.some(e => e.id === id || (e.rsvp || '').endsWith(id))), 'overlapping Pit Stop, Coder party, and NVIDIA retained');
+const dinnerGcal = new URL(RI.gcalUrl(dinner, {}));
+ok(dinnerGcal.searchParams.get('ctz') === 'America/Los_Angeles' && dinnerGcal.searchParams.get('dates') === '20261201T180000/20261201T200000', 'OpsGuru dinner Google quick-add uses America/Los_Angeles');
+for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ics']) {
+  const ics = fs.readFileSync(D + '/' + file, 'utf8').replace(/\r?\n /g, '');
+  const ev = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-opsguru-dinner@'));
+  ok(!!ev && ev.includes('DTSTART;TZID=America/Los_Angeles:20261201T180000') && ev.includes('DTEND;TZID=America/Los_Angeles:20261201T200000') && ev.includes('STATUS:CONFIRMED') && /\[registered\]/.test(ev), 'OpsGuru dinner in ' + file);
+  ok(!!ev && ev.includes('[Work invite]') && ev.includes('Work event / invite') && /CATEGORIES:.*Work event/.test(ev) && /CATEGORIES:.*Invite/.test(ev), 'OpsGuru dinner tagged Work event / invite in ' + file);
+  const aim = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-aim401-r@'));
+  ok(!!aim && aim.includes('DTSTART;TZID=America/Los_Angeles:20261130T083000') && aim.includes('DTEND;TZID=America/Los_Angeles:20261130T093000') && !/\[walk-in\]/.test(aim), 'AIM401-R reserved in ' + file);
+  ok(!/\[Work invite\]/.test(aim), 'AIM401-R is not tagged as a work invite in ' + file);
+}
+
+ok(dinner.workInvite === true && dinner.workLabel === 'Work event / invite' && dinner.tags.includes('Work event / invite'), 'OpsGuru dinner has workInvite flag and visible tag');
+ok(dinnerGcal.searchParams.get('text').includes('[Work invite]'), 'OpsGuru dinner Google quick-add title has [Work invite]');
+ok(/Work event \/ invite/.test(RI.describe(dinner, dinner.status, {})), 'OpsGuru dinner ICS/describe text includes Work event / invite');
+const onlyDinnerWork = E.filter(e => e.workInvite);
+ok(onlyDinnerWork.length === 1 && onlyDinnerWork[0].id === 'p-opsguru-dinner', 'only the OpsGuru dinner is tagged as a work invite');
+
+section('Cloudflare Region: Earth (separate view)');
+const CF = JSON.parse(html.match(/window\.__CLOUDFLARE__=(.*?);\s*<\/script>/s)[1]);
+ok(CF && Array.isArray(CF.events) && CF.events.length >= 15, 'Cloudflare payload embedded (' + (CF.events && CF.events.length) + ')');
+ok(!E.some(e => e.sourceCategory === 'cloudflare' || (e.id && String(e.id).startsWith('cf-'))), 'Cloudflare events are not in the main event dataset');
+ok(!PT.some(p => (p.id && String(p.id).startsWith('cf-')) || /Region: Earth/i.test(p.title || '')), 'Cloudflare events are not in parties.json / Parties tab data');
+ok(/data-view="cloudflare"/.test(html), 'Cloudflare view tab is in the nav');
+
+const mainIcsAll = fs.readFileSync(D + '/reinvent-2026-all.ics', 'utf8');
+const mainIcsAlt = fs.readFileSync(D + '/reinvent-2026-with-alternatives.ics', 'utf8');
+ok(!/UID:reinvent2026-cf-/.test(mainIcsAll) && !/Region: Earth/.test(mainIcsAll) && !/Category 10/.test(mainIcsAll) && !/Cloudflare OS/.test(mainIcsAll), 'main all.ics has no Cloudflare events');
+ok(!/UID:reinvent2026-cf-/.test(mainIcsAlt) && !/Region: Earth/.test(mainIcsAlt) && !/Category 10/.test(mainIcsAlt), 'alternatives ICS has no Cloudflare events');
+
+const cfIcsPath = D + '/reinvent-2026-cloudflare.ics';
+ok(fs.existsSync(cfIcsPath), 'separate reinvent-2026-cloudflare.ics exists');
+const cfIcsRaw = fs.readFileSync(cfIcsPath, 'utf8');
+const cfEvs = checkICS(cfIcsRaw, 'reinvent-2026-cloudflare.ics', { calName: 'X-WR-CALNAME:Cloudflare Region: Earth', color: 'COLOR:orange', colorHex: 'X-APPLE-CALENDAR-COLOR:#EB5729' });
+const cfUid = e => (e.props.find(l => l.startsWith('UID:')) || '');
+ok(cfEvs.every(e => /UID:reinvent2026-cf-/.test(cfUid(e))), 'Cloudflare ICS UIDs are namespaced cf-');
+ok(cfEvs.some(e => /DTSTART;TZID=America\/Los_Angeles:20261201T113000/.test(e.props.join('\n'))), 'CF ICS has Tue 11:30 AM PST Build It / Architecture start');
+ok(cfEvs.some(e => /DTSTART;TZID=America\/Los_Angeles:20261202T190000/.test(e.props.join('\n')) && /DTEND;TZID=America\/Los_Angeles:20261202T220000/.test(e.props.join('\n'))), 'After Dark is Wed 7–10 PM PST');
+const cfIcsFlat = cfIcsRaw.replace(/\r?\n /g, '');
+ok(/calendar\.google\.com\/calendar\/render\?action=TEMPLATE/.test(cfIcsFlat) && /ctz=America%2FLos_Angeles|ctz=America\/Los_Angeles/.test(cfIcsFlat), 'Cloudflare ICS descriptions include Google quick-add links with America/Los_Angeles');
+ok(!/UID:reinvent2026-p-opsguru-dinner@/.test(cfIcsRaw) && !/UID:reinvent2026-amped@/.test(cfIcsRaw) && !/UID:reinvent2026-opn309@/.test(cfIcsRaw), 'Cloudflare ICS does not include main-calendar commitments');
+
+const byCf = Object.fromEntries(CF.events.map(e => [e.id, e]));
+const osTue = byCf['cf-dec-1-build-it-deploy-your-own-ai-workspace-with-cloudflare-os'];
+ok(osTue && osTue.start === '2026-12-01T11:30' && osTue.end === '2026-12-01T12:30' && osTue.start_at === '2026-12-01T19:30:00.000Z' && osTue.end_at === '2026-12-01T20:30:00.000Z', 'Tue Cloudflare OS workshop canonical PST/UTC times');
+ok(osTue.fitVerdict === 'fits', 'Tue Build It Cloudflare OS Fits: ' + (osTue.fitReason || ''));
+ok(byCf['cf-dec-1-architecture-workshop-1']?.fitVerdict === 'fits', 'Tue Architecture Workshop 1 Fits');
+ok(byCf['cf-dec-1-build-it-secure-code-execution-with-cloudflare-sandboxes']?.fitVerdict === 'tight', 'Tue Sandboxes is Tight (exact 45-min buffer before OPN309)');
+ok(byCf['cf-dec-1-build-it-build-durable-ai-agents-with-flue-on-cloudflare']?.fitVerdict === 'clash-hard', 'Tue Flue workshop clashes with reserved OPN309');
+ok(byCf['cf-dec-1-architecture-workshop-2']?.fitVerdict === 'clash-hard', 'Tue Architecture Workshop 2 clashes with reserved OPN309');
+ok(byCf['cf-dec-1-build-it-deploy-to-void-launch-vibe-coded-apps-instantly']?.fitVerdict === 'clash-hard', 'Tue Void workshop clashes with reserved OPN309');
+ok(byCf['cf-expert-bar-2026-12-01']?.fitVerdict === 'fits', 'Tue Expert Bar Fits as a walk-in window: ' + (byCf['cf-expert-bar-2026-12-01']?.fitReason || ''));
+ok(byCf['cf-happy-hour-2026-12-01']?.fitVerdict === 'clash-hard' && /OpsGuru|dinner/i.test(byCf['cf-happy-hour-2026-12-01'].fitReason), 'Tue Happy Hour clashes with OpsGuru dinner');
+ok(byCf['cf-dec-2-build-it-deploy-your-own-ai-workspace-with-cloudflare-os']?.fitVerdict === 'tight', 'Wed OS workshop Tight before AIM407-R1 at MGM');
+ok(byCf['cf-dec-2-architecture-workshop-3']?.fitVerdict === 'tight', 'Wed Architecture Workshop 3 Tight before AIM407-R1');
+ok(byCf['cf-dec-2-build-it-secure-code-execution-with-cloudflare-sandboxes']?.fitVerdict === 'clash-hard', 'Wed Sandboxes clashes with AIM407-R1');
+ok(byCf['cf-dec-2-after-dark']?.fitVerdict === 'clash-hard' && /AMPED/i.test(byCf['cf-dec-2-after-dark'].fitReason), 'After Dark clashes with reserved AMPED');
+ok(byCf['cf-happy-hour-2026-12-02']?.fitVerdict === 'tight' || byCf['cf-happy-hour-2026-12-02']?.fitVerdict === 'clash-hard', 'Wed Happy Hour is Tight or clashes because of AMPED');
+ok(byCf['cf-expert-bar-2026-12-03']?.fitVerdict === 'fits', 'Thu Expert Bar Fits after SEC343: ' + (byCf['cf-expert-bar-2026-12-03']?.fitReason || ''));
+ok(byCf['cf-happy-hour-2026-12-03']?.fitVerdict === 'clash-optional', 'Thu Happy Hour clashes only with unregistered/optional parties: ' + (byCf['cf-happy-hour-2026-12-03']?.fitReason || ''));
+ok(byCf['cf-meetings']?.untimed && byCf['cf-wellness-zone']?.untimed, 'Meetings and Wellness Zone are untimed (details not published)');
+ok(!cfIcsFlat.includes('UID:reinvent2026-cf-meetings@') && !cfIcsFlat.includes('UID:reinvent2026-cf-wellness-zone@'), 'untimed Cloudflare items are not in the ICS');
+ok(byCf['cf-dec-2-after-dark']?.registrationRequired === true && byCf['cf-expert-bar-2026-12-01']?.registrationRequired === false, 'registration flags: After Dark required, Expert Bar walk-in');
+const recFirst = CF.events.filter(e => e.start).map(e => e.fitVerdict);
+const firstNonFit = recFirst.findIndex(v => v !== 'fits');
+ok(firstNonFit === -1 || recFirst.slice(0, firstNonFit).every(v => v === 'fits'), 'Fits events are sorted to the top of the Cloudflare list');
+const osGcal = new URL(RI.gcalUrl(osTue, {}));
+ok(osGcal.searchParams.get('ctz') === 'America/Los_Angeles' && osGcal.searchParams.get('dates') === '20261201T113000/20261201T123000', 'Cloudflare Google quick-add uses America/Los_Angeles');
+
+console.log(`\n${passes} passed, ${fails} failed`);
+process.exit(fails ? 1 : 0);
+

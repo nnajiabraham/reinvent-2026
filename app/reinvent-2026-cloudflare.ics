@@ -1,0 +1,986 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Abraham Nnaji//reInvent 2026 Trip Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cloudflare Region: Earth · re:Invent 2026
+X-WR-TIMEZONE:America/Los_Angeles
+X-WR-CALDESC:Cloudflare Region: Earth events in Las Vegas during re:Invent 
+ week (Dec 1–3\, 2026). Separate from Abraham's main re:Invent calendar. 
+ Times are Pacific (PST). Each event description includes a Google Calendar
+  quick-add link (ctz=America/Los_Angeles).
+COLOR:orange
+X-APPLE-CALENDAR-COLOR:#EB5729
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:reinvent2026-cf-expert-bar-2026-12-01@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T110000
+DTEND;TZID=America/Los_Angeles:20261201T170000
+SUMMARY:Expert Bar
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nOne-on-one conversations with 
+ Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration 
+ form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 891
+ 09\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%
+ 203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: 
+ https://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://
+ calendar.google.com/calendar/render?action=TEMPLATE&text=Expert%20Bar&date
+ s=20261201T110000/20261201T170000&ctz=America%2FLos_Angeles&details=Walk-i
+ ns%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20ht
+ tps%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%0ALink%3A%20
+ https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%3A%20https%3A%2
+ F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DCategory%252010%
+ 252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las%2520Vegas%252C
+ %2520NV%252089109%0A%0AOne-on-one%20conversations%20with%20Cloudflare%20ex
+ perts.%20Walk-ins%20welcome.%20Nothing%20to%20pick%20on%20the%20registrati
+ on%20form.&location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C
+ %20Category%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20
+ NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-1-architecture-workshop-1@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T113000
+DTEND;TZID=America/Los_Angeles:20261201T130000
+SUMMARY:Architecture Workshop 1
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-1-
+ architecture-workshop-1 ()\n\nCloudflare lists only this numbered title\; 
+ no further session abstract was published on the event or registration pag
+ es. Registration required. Workshop space is limited\; Cloudflare reviews 
+ every registration and emails to confirm. Overlapping workshops cannot be 
+ selected together on the form. Bring a laptop\; Cloudflare will provide an
+  account if needed.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las 
+ Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Cat
+ egory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%208
+ 9109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cale
+ ndar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Arc
+ hitecture%20Workshop%201&dates=20261201T113000/20261201T130000&ctz=America
+ %2FLos_Angeles&details=Registration%20required%20%C2%B7%20limited%20space%
+ 0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20https%3A%2F%2Fw
+ ww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%3Fsession%3Ddec-1-archite
+ cture-workshop-1%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fv
+ egas%2F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3
+ D1%26query%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blv
+ d%252C%2520Las%2520Vegas%252C%2520NV%252089109%0A%0ACloudflare%20lists%20o
+ nly%20this%20numbered%20title%3B%20no%20further%20session%20abstract%20was
+ %20published%20on%20the%20event%20or%20registration%20pages.%20Registratio
+ n%20required.%20Workshop%20space%20is%20limited%3B%20Cloudflare%20reviews%
+ 20every%20registration%20and%20emails%20to%20confirm.%20Overlapping%20work
+ shops%20cannot%20be%20selected%20together%20on%20the%20form.%20Bring%20a%2
+ 0laptop%3B%20Cloudflare%20will%20provide%20an%20account%20if%20n%E2%80%A6&
+ location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C%20Category
+ %2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-1-archite
+ cture-workshop-1
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 1 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 1 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-1-build-it-deploy-your-own-ai-workspace-with-cloudf
+ lare-os@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T113000
+DTEND;TZID=America/Los_Angeles:20261201T123000
+SUMMARY:Build It: Deploy your own AI workspace with Cloudflare OS
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-1-
+ build-it-deploy-your-own-ai-workspace-with-cloudflare-os ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20De
+ ploy%20your%20own%20AI%20workspace%20with%20Cloudflare%20OS&dates=20261201
+ T113000/20261201T123000&ctz=America%2FLos_Angeles&details=Registration%20r
+ equired%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(not
+ %20registered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fre
+ gister%2F%3Fsession%3Ddec-1-build-it-deploy-your-own-ai-workspace-with-clo
+ udflare-os%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2
+ F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26q
+ uery%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C
+ %2520Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20W
+ orkshop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20registr
+ ation%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%20
+ be%20selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Clou
+ dflare%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq%
+ 20%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%
+ 20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-1-build-i
+ t-deploy-your-own-ai-workspace-with-cloudflare-os
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy your own AI workspace with Cloudflare OS in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy your own AI workspace with Cloudflare OS in 10
+  min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-expert-bar-2026-12-02@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T110000
+DTEND;TZID=America/Los_Angeles:20261202T170000
+SUMMARY:Expert Bar
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nOne-on-one conversations with 
+ Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration 
+ form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 891
+ 09\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%
+ 203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: 
+ https://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://
+ calendar.google.com/calendar/render?action=TEMPLATE&text=Expert%20Bar&date
+ s=20261202T110000/20261202T170000&ctz=America%2FLos_Angeles&details=Walk-i
+ ns%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20ht
+ tps%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%0ALink%3A%20
+ https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%3A%20https%3A%2
+ F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DCategory%252010%
+ 252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las%2520Vegas%252C
+ %2520NV%252089109%0A%0AOne-on-one%20conversations%20with%20Cloudflare%20ex
+ perts.%20Walk-ins%20welcome.%20Nothing%20to%20pick%20on%20the%20registrati
+ on%20form.&location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C
+ %20Category%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20
+ NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-expert-bar-2026-12-03@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261203T110000
+DTEND;TZID=America/Los_Angeles:20261203T170000
+SUMMARY:Expert Bar
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nOne-on-one conversations with 
+ Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration 
+ form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 891
+ 09\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%
+ 203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: 
+ https://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://
+ calendar.google.com/calendar/render?action=TEMPLATE&text=Expert%20Bar&date
+ s=20261203T110000/20261203T170000&ctz=America%2FLos_Angeles&details=Walk-i
+ ns%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20ht
+ tps%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%0ALink%3A%20
+ https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%3A%20https%3A%2
+ F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DCategory%252010%
+ 252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las%2520Vegas%252C
+ %2520NV%252089109%0A%0AOne-on-one%20conversations%20with%20Cloudflare%20ex
+ perts.%20Walk-ins%20welcome.%20Nothing%20to%20pick%20on%20the%20registrati
+ on%20form.&location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C
+ %20Category%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20
+ NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-1-build-it-secure-code-execution-with-cloudflare-sa
+ ndboxes@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T124500
+DTEND;TZID=America/Los_Angeles:20261201T134500
+SUMMARY:Build It: Secure code execution with Cloudflare Sandboxes
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-1-
+ build-it-secure-code-execution-with-cloudflare-sandboxes ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20Se
+ cure%20code%20execution%20with%20Cloudflare%20Sandboxes&dates=20261201T124
+ 500/20261201T134500&ctz=America%2FLos_Angeles&details=Registration%20requi
+ red%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(not%20r
+ egistered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregist
+ er%2F%3Fsession%3Ddec-1-build-it-secure-code-execution-with-cloudflare-san
+ dboxes%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0A
+ Map%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query
+ %3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%252
+ 0Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20Works
+ hop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20registratio
+ n%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%20be%2
+ 0selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Cloudfla
+ re%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq%20%2
+ F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%20La
+ s%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-1-build-i
+ t-secure-code-execution-with-cloudflare-sandboxes
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Secure code execution with Cloudflare Sandboxes in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Secure code execution with Cloudflare Sandboxes in 10
+  min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-architecture-workshop-3@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T113000
+DTEND;TZID=America/Los_Angeles:20261202T130000
+SUMMARY:Architecture Workshop 3
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-2-
+ architecture-workshop-3 ()\n\nCloudflare lists only this numbered title\; 
+ no further session abstract was published on the event or registration pag
+ es. Registration required. Workshop space is limited\; Cloudflare reviews 
+ every registration and emails to confirm. Overlapping workshops cannot be 
+ selected together on the form. Bring a laptop\; Cloudflare will provide an
+  account if needed.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las 
+ Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Cat
+ egory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%208
+ 9109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cale
+ ndar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Arc
+ hitecture%20Workshop%203&dates=20261202T113000/20261202T130000&ctz=America
+ %2FLos_Angeles&details=Registration%20required%20%C2%B7%20limited%20space%
+ 0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20https%3A%2F%2Fw
+ ww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%3Fsession%3Ddec-2-archite
+ cture-workshop-3%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fv
+ egas%2F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3
+ D1%26query%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blv
+ d%252C%2520Las%2520Vegas%252C%2520NV%252089109%0A%0ACloudflare%20lists%20o
+ nly%20this%20numbered%20title%3B%20no%20further%20session%20abstract%20was
+ %20published%20on%20the%20event%20or%20registration%20pages.%20Registratio
+ n%20required.%20Workshop%20space%20is%20limited%3B%20Cloudflare%20reviews%
+ 20every%20registration%20and%20emails%20to%20confirm.%20Overlapping%20work
+ shops%20cannot%20be%20selected%20together%20on%20the%20form.%20Bring%20a%2
+ 0laptop%3B%20Cloudflare%20will%20provide%20an%20account%20if%20n%E2%80%A6&
+ location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C%20Category
+ %2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-archite
+ cture-workshop-3
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 3 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 3 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-build-it-deploy-your-own-ai-workspace-with-cloudf
+ lare-os@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T113000
+DTEND;TZID=America/Los_Angeles:20261202T123000
+SUMMARY:Build It: Deploy your own AI workspace with Cloudflare OS
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-2-
+ build-it-deploy-your-own-ai-workspace-with-cloudflare-os ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20De
+ ploy%20your%20own%20AI%20workspace%20with%20Cloudflare%20OS&dates=20261202
+ T113000/20261202T123000&ctz=America%2FLos_Angeles&details=Registration%20r
+ equired%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(not
+ %20registered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fre
+ gister%2F%3Fsession%3Ddec-2-build-it-deploy-your-own-ai-workspace-with-clo
+ udflare-os%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2
+ F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26q
+ uery%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C
+ %2520Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20W
+ orkshop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20registr
+ ation%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%20
+ be%20selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Clou
+ dflare%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq%
+ 20%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%
+ 20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-build-i
+ t-deploy-your-own-ai-workspace-with-cloudflare-os
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy your own AI workspace with Cloudflare OS in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy your own AI workspace with Cloudflare OS in 10
+  min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-build-it-deploy-to-void-launch-vibe-coded-apps-in
+ stantly@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T151500
+DTEND;TZID=America/Los_Angeles:20261202T161500
+SUMMARY:Build It: Deploy to Void: Launch vibe-coded apps instantly
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-2-
+ build-it-deploy-to-void-launch-vibe-coded-apps-instantly ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20De
+ ploy%20to%20Void%3A%20Launch%20vibe-coded%20apps%20instantly&dates=2026120
+ 2T151500/20261202T161500&ctz=America%2FLos_Angeles&details=Registration%20
+ required%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(no
+ t%20registered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fr
+ egister%2F%3Fsession%3Ddec-2-build-it-deploy-to-void-launch-vibe-coded-app
+ s-instantly%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%
+ 2F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26
+ query%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252
+ C%2520Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20
+ Workshop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20regist
+ ration%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%2
+ 0be%20selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Clo
+ udflare%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq
+ %20%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S
+ %20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-build-i
+ t-deploy-to-void-launch-vibe-coded-apps-instantly
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy to Void: Launch vibe-coded apps instantly in 3
+ 0 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy to Void: Launch vibe-coded apps instantly in 1
+ 0 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-happy-hour-2026-12-02@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T170000
+DTEND;TZID=America/Los_Angeles:20261202T193000
+SUMMARY:Happy Hour
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nDaily happy hour at Category 1
+ 0. Network with peers over drinks. Walk-ins welcome. Nothing to pick on th
+ e registration form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las
+  Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Ca
+ tegory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%20
+ 89109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cal
+ endar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ha
+ ppy%20Hour&dates=20261202T170000/20261202T193000&ctz=America%2FLos_Angeles
+ &details=Walk-ins%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20regi
+ stered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%
+ 2F%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%
+ 3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DC
+ ategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las
+ %2520Vegas%252C%2520NV%252089109%0A%0ADaily%20happy%20hour%20at%20Category
+ %2010.%20Network%20with%20peers%20over%20drinks.%20Walk-ins%20welcome.%20N
+ othing%20to%20pick%20on%20the%20registration%20form.&location=The%20Linq%2
+ 0%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%2
+ 0Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-happy-hour-2026-12-03@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261203T170000
+DTEND;TZID=America/Los_Angeles:20261203T193000
+SUMMARY:Happy Hour
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nDaily happy hour at Category 1
+ 0. Network with peers over drinks. Walk-ins welcome. Nothing to pick on th
+ e registration form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las
+  Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Ca
+ tegory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%20
+ 89109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cal
+ endar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ha
+ ppy%20Hour&dates=20261203T170000/20261203T193000&ctz=America%2FLos_Angeles
+ &details=Walk-ins%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20regi
+ stered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%
+ 2F%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%
+ 3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DC
+ ategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las
+ %2520Vegas%252C%2520NV%252089109%0A%0ADaily%20happy%20hour%20at%20Category
+ %2010.%20Network%20with%20peers%20over%20drinks.%20Walk-ins%20welcome.%20N
+ othing%20to%20pick%20on%20the%20registration%20form.&location=The%20Linq%2
+ 0%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%2
+ 0Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-1-architecture-workshop-2@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T140000
+DTEND;TZID=America/Los_Angeles:20261201T153000
+SUMMARY:Architecture Workshop 2
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-1-
+ architecture-workshop-2 ()\n\nCloudflare lists only this numbered title\; 
+ no further session abstract was published on the event or registration pag
+ es. Registration required. Workshop space is limited\; Cloudflare reviews 
+ every registration and emails to confirm. Overlapping workshops cannot be 
+ selected together on the form. Bring a laptop\; Cloudflare will provide an
+  account if needed.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las 
+ Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Cat
+ egory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%208
+ 9109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cale
+ ndar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Arc
+ hitecture%20Workshop%202&dates=20261201T140000/20261201T153000&ctz=America
+ %2FLos_Angeles&details=Registration%20required%20%C2%B7%20limited%20space%
+ 0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20https%3A%2F%2Fw
+ ww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%3Fsession%3Ddec-1-archite
+ cture-workshop-2%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fv
+ egas%2F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3
+ D1%26query%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blv
+ d%252C%2520Las%2520Vegas%252C%2520NV%252089109%0A%0ACloudflare%20lists%20o
+ nly%20this%20numbered%20title%3B%20no%20further%20session%20abstract%20was
+ %20published%20on%20the%20event%20or%20registration%20pages.%20Registratio
+ n%20required.%20Workshop%20space%20is%20limited%3B%20Cloudflare%20reviews%
+ 20every%20registration%20and%20emails%20to%20confirm.%20Overlapping%20work
+ shops%20cannot%20be%20selected%20together%20on%20the%20form.%20Bring%20a%2
+ 0laptop%3B%20Cloudflare%20will%20provide%20an%20account%20if%20n%E2%80%A6&
+ location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C%20Category
+ %2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-1-archite
+ cture-workshop-2
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 2 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 2 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-1-build-it-build-durable-ai-agents-with-flue-on-clo
+ udflare@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T140000
+DTEND;TZID=America/Los_Angeles:20261201T150000
+SUMMARY:Build It: Build durable AI agents with Flue on Cloudflare
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-1-
+ build-it-build-durable-ai-agents-with-flue-on-cloudflare ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20Bu
+ ild%20durable%20AI%20agents%20with%20Flue%20on%20Cloudflare&dates=20261201
+ T140000/20261201T150000&ctz=America%2FLos_Angeles&details=Registration%20r
+ equired%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(not
+ %20registered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fre
+ gister%2F%3Fsession%3Ddec-1-build-it-build-durable-ai-agents-with-flue-on-
+ cloudflare%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2
+ F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26q
+ uery%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C
+ %2520Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20W
+ orkshop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20registr
+ ation%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%20
+ be%20selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Clou
+ dflare%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq%
+ 20%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%
+ 20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-1-build-i
+ t-build-durable-ai-agents-with-flue-on-cloudflare
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Build durable AI agents with Flue on Cloudflare in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Build durable AI agents with Flue on Cloudflare in 10
+  min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-1-build-it-deploy-to-void-launch-vibe-coded-apps-in
+ stantly@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T151500
+DTEND;TZID=America/Los_Angeles:20261201T161500
+SUMMARY:Build It: Deploy to Void: Launch vibe-coded apps instantly
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-1-
+ build-it-deploy-to-void-launch-vibe-coded-apps-instantly ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20De
+ ploy%20to%20Void%3A%20Launch%20vibe-coded%20apps%20instantly&dates=2026120
+ 1T151500/20261201T161500&ctz=America%2FLos_Angeles&details=Registration%20
+ required%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(no
+ t%20registered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fr
+ egister%2F%3Fsession%3Ddec-1-build-it-deploy-to-void-launch-vibe-coded-app
+ s-instantly%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%
+ 2F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26
+ query%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252
+ C%2520Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20
+ Workshop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20regist
+ ration%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%2
+ 0be%20selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Clo
+ udflare%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq
+ %20%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S
+ %20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-1-build-i
+ t-deploy-to-void-launch-vibe-coded-apps-instantly
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy to Void: Launch vibe-coded apps instantly in 3
+ 0 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Deploy to Void: Launch vibe-coded apps instantly in 1
+ 0 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-happy-hour-2026-12-01@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T193000
+SUMMARY:Happy Hour
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nDaily happy hour at Category 1
+ 0. Network with peers over drinks. Walk-ins welcome. Nothing to pick on th
+ e registration form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las
+  Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Ca
+ tegory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%20
+ 89109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cal
+ endar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ha
+ ppy%20Hour&dates=20261201T170000/20261201T193000&ctz=America%2FLos_Angeles
+ &details=Walk-ins%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20regi
+ stered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%
+ 2F%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%
+ 3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DC
+ ategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las
+ %2520Vegas%252C%2520NV%252089109%0A%0ADaily%20happy%20hour%20at%20Category
+ %2010.%20Network%20with%20peers%20over%20drinks.%20Walk-ins%20welcome.%20N
+ othing%20to%20pick%20on%20the%20registration%20form.&location=The%20Linq%2
+ 0%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%2
+ 0Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-build-it-secure-code-execution-with-cloudflare-sa
+ ndboxes@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T124500
+DTEND;TZID=America/Los_Angeles:20261202T134500
+SUMMARY:Build It: Secure code execution with Cloudflare Sandboxes
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-2-
+ build-it-secure-code-execution-with-cloudflare-sandboxes ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20Se
+ cure%20code%20execution%20with%20Cloudflare%20Sandboxes&dates=20261202T124
+ 500/20261202T134500&ctz=America%2FLos_Angeles&details=Registration%20requi
+ red%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(not%20r
+ egistered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregist
+ er%2F%3Fsession%3Ddec-2-build-it-secure-code-execution-with-cloudflare-san
+ dboxes%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0A
+ Map%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query
+ %3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%252
+ 0Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20Works
+ hop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20registratio
+ n%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%20be%2
+ 0selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Cloudfla
+ re%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq%20%2
+ F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%20La
+ s%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-build-i
+ t-secure-code-execution-with-cloudflare-sandboxes
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Secure code execution with Cloudflare Sandboxes in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Secure code execution with Cloudflare Sandboxes in 10
+  min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-architecture-workshop-4@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T140000
+DTEND;TZID=America/Los_Angeles:20261202T153000
+SUMMARY:Architecture Workshop 4
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-2-
+ architecture-workshop-4 ()\n\nCloudflare lists only this numbered title\; 
+ no further session abstract was published on the event or registration pag
+ es. Registration required. Workshop space is limited\; Cloudflare reviews 
+ every registration and emails to confirm. Overlapping workshops cannot be 
+ selected together on the form. Bring a laptop\; Cloudflare will provide an
+  account if needed.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las 
+ Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Cat
+ egory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%208
+ 9109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cale
+ ndar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Arc
+ hitecture%20Workshop%204&dates=20261202T140000/20261202T153000&ctz=America
+ %2FLos_Angeles&details=Registration%20required%20%C2%B7%20limited%20space%
+ 0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20https%3A%2F%2Fw
+ ww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%3Fsession%3Ddec-2-archite
+ cture-workshop-4%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fv
+ egas%2F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3
+ D1%26query%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blv
+ d%252C%2520Las%2520Vegas%252C%2520NV%252089109%0A%0ACloudflare%20lists%20o
+ nly%20this%20numbered%20title%3B%20no%20further%20session%20abstract%20was
+ %20published%20on%20the%20event%20or%20registration%20pages.%20Registratio
+ n%20required.%20Workshop%20space%20is%20limited%3B%20Cloudflare%20reviews%
+ 20every%20registration%20and%20emails%20to%20confirm.%20Overlapping%20work
+ shops%20cannot%20be%20selected%20together%20on%20the%20form.%20Bring%20a%2
+ 0laptop%3B%20Cloudflare%20will%20provide%20an%20account%20if%20n%E2%80%A6&
+ location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C%20Category
+ %2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-archite
+ cture-workshop-4
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 4 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Architecture Workshop 4 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-build-it-build-durable-ai-agents-with-flue-on-clo
+ udflare@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T140000
+DTEND;TZID=America/Los_Angeles:20261202T150000
+SUMMARY:Build It: Build durable AI agents with Flue on Cloudflare
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registration required · limited space\nRoom: Category 
+ 10\nRSVP: https://www.cloudflare.com/events/vegas/register/?session=dec-2-
+ build-it-build-durable-ai-agents-with-flue-on-cloudflare ()\n\nRegistratio
+ n required. Workshop space is limited\; Cloudflare reviews every registrat
+ ion and emails to confirm. Overlapping workshops cannot be selected togeth
+ er on the form. Bring a laptop\; Cloudflare will provide an account if nee
+ ded.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%2
+ 03555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://c
+ alendar.google.com/calendar/render?action=TEMPLATE&text=Build%20It%3A%20Bu
+ ild%20durable%20AI%20agents%20with%20Flue%20on%20Cloudflare&dates=20261202
+ T140000/20261202T150000&ctz=America%2FLos_Angeles&details=Registration%20r
+ equired%20%C2%B7%20limited%20space%0ARoom%3A%20Category%2010%0ARSVP%20(not
+ %20registered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fre
+ gister%2F%3Fsession%3Ddec-2-build-it-build-durable-ai-agents-with-flue-on-
+ cloudflare%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2
+ F%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26q
+ uery%3DCategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C
+ %2520Las%2520Vegas%252C%2520NV%252089109%0A%0ARegistration%20required.%20W
+ orkshop%20space%20is%20limited%3B%20Cloudflare%20reviews%20every%20registr
+ ation%20and%20emails%20to%20confirm.%20Overlapping%20workshops%20cannot%20
+ be%20selected%20together%20on%20the%20form.%20Bring%20a%20laptop%3B%20Clou
+ dflare%20will%20provide%20an%20account%20if%20needed.&location=The%20Linq%
+ 20%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%
+ 20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-build-i
+ t-build-durable-ai-agents-with-flue-on-cloudflare
+CATEGORIES:re:Invent 2026,cloudflare,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Build durable AI agents with Flue on Cloudflare in 30
+  min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Build It: Build durable AI agents with Flue on Cloudflare in 10
+  min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-dec-2-after-dark@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T220000
+SUMMARY:After Dark
+LOCATION:The Linq / Category 10\, Brooklyn Bowl\, Brooklyn Bowl\, Las Vegas
+  (street address not listed on Cloudflare’s event pages)
+DESCRIPTION:Status: Registration required\nRoom: Brooklyn Bowl\nRSVP: https
+ ://www.cloudflare.com/events/vegas/register/?session=dec-2-after-dark ()\n
+ \nRegistration required for After Dark. Cloudflare reviews every registrat
+ ion and emails to confirm. Capacity was not listed. Street address for Bro
+ oklyn Bowl was not listed on Cloudflare’s event pages. Cloudflare descri
+ bes bowling\, music\, food\, an open bar and curated food stations\, live 
+ entertainment\, and a dedicated partner lounge. Doors 7:00 PM\, until 10:0
+ 0 PM Pacific.\n\nAddress: Brooklyn Bowl\, Las Vegas (street address not li
+ sted on Cloudflare’s event pages)\nMap: https://www.google.com/maps/sear
+ ch/?api=1&query=Brooklyn%20Bowl%2C%20Las%20Vegas\nSource: https://www.clou
+ dflare.com/events/vegas/\nAdd to Google Calendar: https://calendar.google.
+ com/calendar/render?action=TEMPLATE&text=After%20Dark&dates=20261202T19000
+ 0/20261202T220000&ctz=America%2FLos_Angeles&details=Registration%20require
+ d%0ARoom%3A%20Brooklyn%20Bowl%0ARSVP%20(not%20registered)%3A%20https%3A%2F
+ %2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%3Fsession%3Ddec-2-aft
+ er-dark%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0
+ AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26quer
+ y%3DBrooklyn%2520Bowl%252C%2520Las%2520Vegas%0A%0ARegistration%20required%
+ 20for%20After%20Dark.%20Cloudflare%20reviews%20every%20registration%20and%
+ 20emails%20to%20confirm.%20Capacity%20was%20not%20listed.%20Street%20addre
+ ss%20for%20Brooklyn%20Bowl%20was%20not%20listed%20on%20Cloudflare%E2%80%99
+ s%20event%20pages.%20Cloudflare%20describes%20bowling%2C%20music%2C%20food
+ %2C%20an%20open%20bar%20and%20curated%20food%20stations%2C%20live%20entert
+ ainment%2C%20and%20a%20dedicated%20partner%20lounge.%20Doors%207%3A00%20PM
+ %2C%20%E2%80%A6&location=The%20Linq%20%2F%20Category%2010%2C%20Brooklyn%20
+ Bowl%2C%20Brooklyn%20Bowl%2C%20Las%20Vegas%20(street%20address%20not%20lis
+ ted%20on%20Cloudflare%E2%80%99s%20event%20pages)
+URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-after-d
+ ark
+CATEGORIES:re:Invent 2026,cloudflare,Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Dark in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Dark in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

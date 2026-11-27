@@ -1,0 +1,1801 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Abraham Nnaji//reInvent 2026 Trip Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AWS re:Invent 2026
+X-WR-TIMEZONE:America/Los_Angeles
+X-WR-CALDESC:Abraham's re:Invent 2026 trip calendar (Las Vegas\, Nov 29 –
+  Dec 4\, 2026)
+COLOR:banana
+X-APPLE-CALENDAR-COLOR:#F6BF26
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:reinvent2026-dvt337-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T133000
+DTEND;TZID=America/Los_Angeles:20261130T143000
+SUMMARY:✓ DVT337-R1 · Build a SaaS control plane with Kiro specs and Str
+ ands multi-tenant constructs
+LOCATION:MGM Grand\, Level 3\, Room 304\, 3799 S Las Vegas Blvd\, Las Vegas
+ \, NV 89109
+DESCRIPTION:Status: Reserved\nCode: DVT337-R1 · Builders' session · 300 
+ – Advanced\nRoom: Level 3\, Room 304\nReserved seat: arrive 10+ minutes 
+ early or the seat is released to the walk-up line (aim for 15–20 min).\n
+ \nA SaaS control plane - tenant onboarding\, billing\, configuration manag
+ ement\, agent provisioning  is the most repeatable software every software
+  vendor builds from scratch. In this builder's session\, use Kiro specs to
+  define the control plane requirements and let Kiro implement the scaffold
+ ing\, then wire multi-tenant agent capabilities using Strands' open-source
+  constructs. You'll build a working onboarding flow\, a tenant configurati
+ on store\, and a simple agent provisioning endpoint -  all from a spec\, n
+ ot from scratch. Leave with a reusable starting point for your own control
+  plane and a pattern for using Kiro and Strands together to accelerate pla
+ tform development.\n\nAddress: 3799 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=MGM%20Grand%2C%203
+ 799%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: htt
+ ps://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Session
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DVT337-R1 in 30 min (be there 10+ min early or the seat is rele
+ ased)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DVT337-R1 in 10 min (be there 10+ min early or the seat is rele
+ ased)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-stg332-r@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T160000
+DTEND;TZID=America/Los_Angeles:20261130T170000
+SUMMARY:✓ STG332-R · Build AI agents on Amazon S3 Files
+LOCATION:MGM Grand\, Level 3\, Chairman's 363\, Content Hub\, Builders' Ses
+ sion 2\, 3799 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Reserved\nCode: STG332-R · Builders' session · 300 
+ – Advanced\nRoom: Level 3\, Chairman's 363\, Content Hub\, Builders' Ses
+ sion 2\nReserved seat: arrive 10+ minutes early or the seat is released to
+  the walk-up line (aim for 15–20 min).\n\nS3 Files is the first cloud ob
+ ject store with fully-featured\, high-performance file system access to yo
+ ur data. In this hands-on session\, you'll create an S3 file system\, atta
+ ch it to an Amazon EKS cluster\, and build an AI agent that loads model we
+ ights and processes data directly from S3 via standard file I/O. No SDK re
+ writes\, no data duplication\, just native POSIX access. You'll fine-tune 
+ synchronization behavior between S3 and the file system\, controlling how 
+ data flows between object and file interfaces. Finally\, you'll configure 
+ cross-Region replication to establish a disaster recovery strategy for you
+ r production workloads.\n\nAddress: 3799 S Las Vegas Blvd\, Las Vegas\, NV
+  89109\nMap: https://www.google.com/maps/search/?api=1&query=MGM%20Grand%2
+ C%203799%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource
+ : https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Session
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:STG332-R in 30 min (be there 10+ min early or the seat is relea
+ sed)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:STG332-R in 10 min (be there 10+ min early or the seat is relea
+ sed)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-opn309@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T143000
+DTEND;TZID=America/Los_Angeles:20261201T153000
+SUMMARY:✓ OPN309 · Defense in depth for Strands AI agents with Cedar\, A
+ gentCore\, and Rex
+LOCATION:Caesars Forum\, Level 1\, Forum 120\, Content Hub\, Builders' Sess
+ ion 2\, 3911 Koval Ln\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Reserved\nCode: OPN309 · Builders' session · 300 – 
+ Advanced\nRoom: Level 1\, Forum 120\, Content Hub\, Builders' Session 2\nR
+ eserved seat: arrive 10+ minutes early or the seat is released to the walk
+ -up line (aim for 15–20 min).\n\nAI agents that generate and execute cod
+ e on remote systems need more than a single permission check - they need p
+ olicy enforcement at every trust boundary. In this builders' session\, you
+ ’ll configure Cedar policies at two distinct enforcement points for a St
+ rands pre-built operations agent : AgentCore Policy on AgentCore Gateway a
+ nd Trusted Remote Execution (REX) on the target remote host. You’ll see 
+ why both are necessary\, how they compose\, and how the agent gracefully a
+ dapts when it hits either boundary.\n\nAddress: 3911 Koval Ln\, Las Vegas\
+ , NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Caesars%2
+ 0Forum%2C%203911%20Koval%20Ln%2C%20Las%20Vegas%2C%20NV%2089109\nSource: ht
+ tps://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Session
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPN309 in 30 min (be there 10+ min early or the seat is release
+ d)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPN309 in 10 min (be there 10+ min early or the seat is release
+ d)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aim407-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T133000
+DTEND;TZID=America/Los_Angeles:20261202T143000
+SUMMARY:✓ AIM407-R1 · Build a production multi-Agent Systems with Strand
+ s
+LOCATION:MGM Grand\, Level 1\, Room 104\, 3799 S Las Vegas Blvd\, Las Vegas
+ \, NV 89109
+DESCRIPTION:Status: Reserved\nCode: AIM407-R1 · Builders' session · 400 
+ – Expert\nRoom: Level 1\, Room 104\nReserved seat: arrive 10+ minutes ea
+ rly or the seat is released to the walk-up line (aim for 15–20 min).\n\n
+ Build\, deploy\, and scale agents with re-usable multi-agent patterns in S
+ trands Agents. You will create an agentic system that is capable of decomp
+ osing complex tasks and delegating sub-tasks to specialized worker agents.
+  These agents will manage shared state and memory across boundaries\, grac
+ efully handle failures\, and enforce quality guardrails. Subsequently\, th
+ ese agents will be deployed to Amazon Bedrock AgentCore for production sca
+ ling and observability\, featuring harness capabilities for checkpointing 
+ and long-running multi-agent workflow capabilities. Upon completion\, you 
+ will be equipped with reusable design patterns and industry best practices
+  to construct production-grade multi-agent systems utilizing the Strands A
+ gent SDK.\n\nAddress: 3799 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: h
+ ttps://www.google.com/maps/search/?api=1&query=MGM%20Grand%2C%203799%20S%2
+ 0Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://step
+ henford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Session
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM407-R1 in 30 min (be there 10+ min early or the seat is rele
+ ased)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM407-R1 in 10 min (be there 10+ min early or the seat is rele
+ ased)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-sec343@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T120000
+DTEND;TZID=America/Los_Angeles:20261203T130000
+SUMMARY:✓ SEC343 · From MCP poisoning to defense: securing the agent too
+ l supply chain
+LOCATION:Wynn/Encore\, Upper Convention Promenade\, Cristal 2\, Content Hub
+ \, Builders' Session 2\, 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Reserved\nCode: SEC343 · Builders' session · 300 – 
+ Advanced\nRoom: Upper Convention Promenade\, Cristal 2\, Content Hub\, Bui
+ lders' Session 2\nReserved seat: arrive 10+ minutes early or the seat is r
+ eleased to the walk-up line (aim for 15–20 min).\n\nMCP is becoming the 
+ standard for connecting AI agents to tools\, but MCP servers are packages 
+ that present supply chain risk. In this builders session\, you will observ
+ e a live MCP tool poisoning attack\, then build three defense layers hands
+ -on: gateway validation with Amazon Bedrock AgentCore Policy to restrict t
+ ool actions\, a pre-deployment integrity scanner that detects silent tool 
+ definition changes\, and runtime monitoring that flags anomalous tool beha
+ vior. Leave with a working understanding of how MCP supply chain attacks w
+ ork and how to defend against them.\n\nAddress: 3131 S Las Vegas Blvd\, La
+ s Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=W
+ ynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2
+ 089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Session
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SEC343 in 30 min (be there 10+ min early or the seat is release
+ d)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SEC343 in 10 min (be there 10+ min early or the seat is release
+ d)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aim401-r@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T083000
+DTEND;TZID=America/Los_Angeles:20261130T093000
+SUMMARY:✓ AIM401-R · Agents that train themselves: autonomous reinforcem
+ ent learning on AWS
+LOCATION:MGM Grand\, Level 3\, Chairman's 363\, Content Hub\, Builders' Ses
+ sion 2\, 3799 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Reserved Nov 10\nCode: AIM401-R · Builders' session ·
+  400 – Expert\nRoom: Level 3\, Chairman's 363\, Content Hub\, Builders' 
+ Session 2\nReserved seat: arrive 10+ minutes early or the seat is released
+  to the walk-up line (aim for 15–20 min).\nAlternatives: DAT416-R Build 
+ governed agentic AI search with Aurora\, RDS\, & Bedrock AgentCore (11-30 
+ 8 AM)\nNote: Reserved Nov 10\, 2026 in the AWS Events portal. Confirmed se
+ at at MGM Grand\, Chairman's 363\, Monday 8:30–9:30 AM PST.\n\nCan an AI
+  agent teach itself to land a spacecraft? In this hands-on Builders' sessi
+ on you hand a Strands agent one goal: land the lunar lander gently. Then y
+ ou watch it write its own reward\, run reinforcement learning\, and grade 
+ the result\, looping until it sticks the landing. You'll catch it cheating
+ \, then watch it diagnose and fix its reward. When a run stalls\, you fan 
+ out parallel agents and let a sealed judge crown the winner before shippin
+ g it to Amazon Bedrock AgentCore. Give an agent a goal and a judge it can'
+ t game\, and it trains itself.\n\nAddress: 3799 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=MGM%20
+ Grand%2C%203799%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\
+ nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Session
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM401-R in 30 min (be there 10+ min early or the seat is relea
+ sed)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM401-R in 10 min (be there 10+ min early or the seat is relea
+ sed)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-amped@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T223000
+SUMMARY:✓ AMPED · AMPED: A Startup + Industry Event
+LOCATION:Area15\, Zone 1\, 3215 S Rancho Dr\, Las Vegas\, NV 89102
+DESCRIPTION:Status: Confirmed invitation ★ Abraham's pick\nCode: AMPED\nR
+ oom: Zone 1\n\nInvitation CONFIRMED (sent by your boss). Confidential / no
+ n-transferable. More info to come. Off-Strip (west of I-15)\, so take a ri
+ deshare. Do not cancel or change this registration.\n\nAddress: 3215 S Ran
+ cho Dr\, Las Vegas\, NV 89102\nMap: https://www.google.com/maps/search/?ap
+ i=1&query=AREA15%2C%203215%20S%20Rancho%20Dr%2C%20Las%20Vegas%2C%20NV%2089
+ 102
+CATEGORIES:re:Invent 2026,Reserved,Social
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMPED in 30 min (be there 10+ min early or the seat is released
+ )
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMPED in 10 min (be there 10+ min early or the seat is released
+ )
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-hotel-checkin@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:✓ Hotel: Caesars Palace check-in
+LOCATION:Caesars Palace\, 3570 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Hotel reservation · Modified\n\nCheck-in Sunday Nov 29
+ . Reservation status: Modified. Check-in time and confirmation number not 
+ recorded here\; see the hotel's confirmation email (sent Nov 5–13\; chec
+ k spam). Expect a resort fee (~US$55/night + tax\, unverified) and an inci
+ dentals hold.\n\nAddress: 3570 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMa
+ p: https://www.google.com/maps/search/?api=1&query=Caesars%20Palace%2C%203
+ 570%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: htt
+ ps://aws.amazon.com/events/reinvent/faqs/
+URL:https://aws.amazon.com/events/reinvent/faqs/
+CATEGORIES:re:Invent 2026,Reserved,Hotel
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-key002@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T083000
+DTEND;TZID=America/Los_Angeles:20261201T103000
+SUMMARY:KEY002 · CEO Keynote: Matt Garman
+LOCATION:Venetian\, Level 2\, Ballroom E\, Keynote\, 3355 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Planned (no reservation)\nCode: KEY002 · Keynote\nRoom
+ : Level 2\, Ballroom E\, Keynote\nNo reservation needed. Arrive early for 
+ a good seat\, or use an overflow room or the livestream.\n\nJoin AWS CEO M
+ att Garman for the re:Invent 2026 CEO Keynote as he shares the latest inno
+ vations powering the agentic era. From AI infrastructure and inference to 
+ data\, agent platforms\, and the software agents AWS is building\, see how
+  AWS gives you the depth\, breadth\, and integration to build what's next 
+ with new announcements and stories from customers already doing it.\n\nAdd
+ ress: 3355 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.googl
+ e.com/maps/search/?api=1&query=Venetian%2C%203355%20S%20Las%20Vegas%20Blvd
+ %2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://aws.amazon.com/events/r
+ einvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Planned (no reservation),Keynote
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KEY002 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KEY002 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-key003@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T083000
+DTEND;TZID=America/Los_Angeles:20261202T100000
+SUMMARY:KEY003 · Data & AI Keynote
+LOCATION:Venetian\, Level 2\, Ballroom E\, Keynote\, 3355 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Planned (no reservation)\nCode: KEY003 · Keynote\nRoom
+ : Level 2\, Ballroom E\, Keynote\nNo reservation needed.\nNote: You releas
+ ed GHJ308-S-R1 (Agentic AI Jam) to attend this.\n\nThe future is already h
+ ere...it's just not evenly distributed in production. Most teams have agen
+ ts that shine in a demo and stall before they do real work. The ones who g
+ et to production changed three things: how agents reach their data\, how t
+ hey measure what agents are worth\, and the limits they set. Join Swami Si
+ vasubramanian and Andy Warfield to learn how to make these same shifts in 
+ your organization.\n\nSpeakers per the catalog abstract: Swami Sivasubrama
+ nian and Andy Warfield.\n\nAddress: 3355 S Las Vegas Blvd\, Las Vegas\, NV
+  89109\nMap: https://www.google.com/maps/search/?api=1&query=Venetian%2C%2
+ 03355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://aws.amazon.com/events/reinvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Planned (no reservation),Keynote
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KEY003 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KEY003 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-key005@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T083000
+DTEND;TZID=America/Los_Angeles:20261203T100000
+SUMMARY:KEY005 · Technical Innovations Keynote
+LOCATION:Venetian\, Level 2\, Ballroom E\, Keynote\, 3355 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Skipped\nCode: KEY005 · Keynote\nRoom: Level 2\, Ballr
+ oom E\, Keynote\nNote: You plan to skip this one (watch on demand later).\
+ n\nAgents don't follow a script. They change plans mid-task\, reach for to
+ ols they didn't know they'd need\, and create demand you can't predict. Fo
+ r two decades\, the hardest workloads builders brought to AWS have pushed 
+ us to rethink everything from Graviton and Trainium to the shape of the da
+ ta center network\, to the way storage scales\, and how we prove systems b
+ ehave as intended. Join AWS's top engineers and scientists for an under-th
+ e-hood look at the technology that came out of that pressure\, the kind of
+  story you won't hear anywhere else. See how AWS infrastructure adapts as 
+ your work changes\, freeing you to stop engineering around constraints and
+  build anything you can imagine.\n\nAddress: 3355 S Las Vegas Blvd\, Las V
+ egas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Vene
+ tian%2C%203355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\n
+ Source: https://aws.amazon.com/events/reinvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Skipped,Keynote
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aim416-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T153000
+DTEND;TZID=America/Los_Angeles:20261202T173000
+SUMMARY:AIM416-R1 · Scale your coding agents beyond the laptop with AgentC
+ ore [walk-in]
+LOCATION:MGM Grand\, Level 3\, Premier 313\, 3799 S Las Vegas Blvd\, Las Ve
+ gas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: AIM416-R1 · Workshop · 400 – 
+ Expert\nRoom: Level 3\, Premier 313\nReserved seating is FULL. Try the wal
+ k-up line: arrive 30–60 min early. Check the portal for openings morning
+  and evening.\nAlternatives: AWS010 Happy Hour in Expo (12-02 4:30 PM)\n
+ ⚠ Ends 5:30 PM at MGM Grand\; AMPED starts 7:00 PM at AREA15. Under your
+  90-min MGM rule that is exactly 90 min: tight. Expo Happy Hour (Venetian)
+  then AMPED is easier on logistics.\n\nDevelopers want Claude Code\, Codex
+ \, and Kiro with laptop-like feel but without laptop limits: no parallelis
+ m\, no persistence\, no isolation. In this hands-on workshop\, you will de
+ ploy a coding agent to AgentCore's runtime in three commands\, then build 
+ real workflows: a code review agent\, PR automation\, and a repo consolida
+ tion job. You will run agents in parallel across isolated microVMs\, persi
+ st and share state with BYO S3 and EFS\, connect models through Bedrock\, 
+ and wire an agent to wake on GitHub events and work in the background. Lea
+ ve with working code you can drop straight into your own repos.\n\nAddress
+ : 3799 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.co
+ m/maps/search/?api=1&query=MGM%20Grand%2C%203799%20S%20Las%20Vegas%20Blvd%
+ 2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenford.org/reinvent
+ -2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM416-R1 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM416-R1 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-opn304-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T150000
+DTEND;TZID=America/Los_Angeles:20261203T170000
+SUMMARY:OPN304-R1 · Observability for AI agents: Strands\, OpenTelemetry\,
+  and Langfuse [walk-in]
+LOCATION:Wynn/Encore\, Level 1\, Brahms 4\, 3131 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: OPN304-R1 · Workshop · 300 – 
+ Advanced\nRoom: Level 1\, Brahms 4\nReserved seating is FULL. Try the walk
+ -up line: arrive 30–60 min early. Check the portal for openings morning 
+ and evening.\nAlternatives: OPN307-R1 Build multi-agent workflows with Str
+ ands Agents SDK on AWS (12-03 3 PM)\; Redis Agent Arena Partner Happy Hour
+  (Redis\, Baseten & LangChain) (12-03 4 PM)\n\nYou're running AI agents in
+  cloud ops\, but can you see inside them? In this hands-on workshop\, depl
+ oy a Strands Agents SDK agent to Amazon Bedrock AgentCore Runtime\, then 
+ wire up full observability using Strands' built-in OpenTelemetry instrume
+ ntation and Langfuse (open-source) as the backend. Trace every LLM call\,
+  tool invocation\, and reasoning step. Debug failures\, analyze token cost
+ s\, version prompts\, and score output quality — all with open source an
+ d open standards.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109
+ \nMap: https://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%20
+ 3131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: ht
+ tps://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPN304-R1 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPN304-R1 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-dat416-r@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T080000
+DTEND;TZID=America/Los_Angeles:20261130T100000
+SUMMARY:DAT416-R · Build governed agentic AI search with Aurora\, RDS\, & 
+ Bedrock AgentCore [alternative]
+LOCATION:MGM Grand\, Level 1\, Grand 120\, 3799 S Las Vegas Blvd\, Las Vega
+ s\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: DAT416-R · Workshop · 400 – E
+ xpert\nRoom: Level 1\, Grand 120\nReserved seating is FULL. Try the walk-u
+ p line: arrive 30–60 min early. Check the portal for openings morning an
+ d evening.\nAlternative to: AIM401-R Agents that train themselves: autonom
+ ous reinforcement learning on AWS (Mon morning · MGM Grand)\nNote: Altern
+ ate for AIM401-R: same Mon-morning slot\, same building (MGM Grand)\, and 
+ you are already at MGM for DVT337-R1 at 1:30 PM.\n\nBuild an agentic retai
+ l assistant that answers from business facts under explicit controls. Acro
+ ss four connected labs\, combine Aurora PostgreSQL full-text search and pg
+ vector with reciprocal rank fusion and Cohere Rerank on Amazon Bedrock. Co
+ nnect search and inventory tools to specialists built with the Strands Age
+ nts SDK\, then deploy them to Amazon Bedrock AgentCore with Runtime\, Memo
+ ry\, Gateway\, and Policy. Protect customer records with identity binding 
+ and PostgreSQL row-level security\, and enforce Cedar policies on Gateway 
+ tool calls. Approve a store credit\, query the audit records\, and verify 
+ denied calls don't execute and retries don't duplicate credits. Patterns a
+ re reusable across Aurora and RDS for PostgreSQL.\n\nAddress: 3799 S Las V
+ egas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/
+ ?api=1&query=MGM%20Grand%2C%203799%20S%20Las%20Vegas%20Blvd%2C%20Las%20Veg
+ as%2C%20NV%2089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-opn307-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T150000
+DTEND;TZID=America/Los_Angeles:20261203T170000
+SUMMARY:OPN307-R1 · Build multi-agent workflows with Strands Agents SDK on
+  AWS [alternative]
+LOCATION:MGM Grand\, Level 1\, Grand 120\, 3799 S Las Vegas Blvd\, Las Vega
+ s\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: OPN307-R1 · Workshop · 300 – 
+ Advanced\nRoom: Level 1\, Grand 120\nReserved seating is FULL. Try the wal
+ k-up line: arrive 30–60 min early. Check the portal for openings morning
+  and evening.\nAlternative to: OPN304-R1 Observability for AI agents: Stra
+ nds\, OpenTelemetry\, and Langfuse (Thu afternoon)\nNote: Alternate for OP
+ N304-R1: different workshop (Strands multi-agent workflows)\, same 3–5 P
+ M slot. From SEC343 (Wynn\, ends 1 PM) to MGM needs 90 min: OK (120 min ga
+ p).\n\nIn this hands-on workshop\, build a multi-agent system using the St
+ rands Agents open source SDK. You will create specialized agents with dist
+ inct roles\, connect them via MCP for tool access\, implement agent-to-age
+ nt delegation patterns\, and add memory for stateful conversations. Deploy
+  and test your multi-agent workflow end-to-end. Walk away with working cod
+ e and reusable patterns for orchestrating collaborative AI agents using op
+ en source tooling.\n\nAddress: 3799 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=MGM%20Grand%2C%203
+ 799%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: htt
+ ps://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-ind329-r@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T083000
+DTEND;TZID=America/Los_Angeles:20261203T103000
+SUMMARY:IND329-R · Build a multi-agent system for hyper-personalized custo
+ mer journeys [wishlist]
+LOCATION:Wynn/Encore\, Convention Promenade\, Margaux 2\, 3131 S Las Vegas 
+ Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Wishlist\nCode: IND329-R · Workshop · 300 – Advance
+ d\nRoom: Convention Promenade\, Margaux 2\nNote: Kept on the wishlist beca
+ use it fits: same building as your reserved SEC343 (Wynn) with a 90-min ga
+ p\, and you are skipping the Thu keynote. Favourite only\; not reserved.\n
+ \nDelivering personalized experiences across complex customer journeys req
+ uires agents that understand intent\, maintain context\, and coordinate ac
+ ross systems. In this workshop\, build a multi-agent AI personal banker us
+ ing a home buying scenario as the example. Your agents extract intent from
+  natural conversation\, build dynamic customer profiles\, and orchestrate 
+ workflows across internal banking systems and external ecosystem APIs. Imp
+ lement multi-agent patterns for shared memory\, readiness signals\, and co
+ ordinated decisioning using Amazon Bedrock AgentCore\, Strands Agents Fram
+ ework\, and MCP. Walk away with reusable orchestration patterns you can ap
+ ply to any personalized customer experience.\n\nAddress: 3131 S Las Vegas 
+ Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=
+ 1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%
+ 2C%20NV%2089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Wishlist,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IND329-R in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IND329-R in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-key001@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T193000
+DTEND;TZID=America/Los_Angeles:20261130T204500
+SUMMARY:KEY001 · Developer Keynote
+LOCATION:Venetian\, Level 2\, Ballroom E\, Keynote\, 3355 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: KEY001 · Keynote\n
+ Room: Level 2\, Ballroom E\, Keynote\nNo reservation needed.\n\nBuilding s
+ oftware has never moved faster\, and it has never asked more of developers
+ . In this keynote\, AWS Engineers and Heroes from the community tackle wha
+ t's still hard: going from idea to a live app in minutes\, building agents
+  that actually work\, and trusting code you didn't write yourself. Expect 
+ live demos\, hard-won lessons from the AWS team that built a new service w
+ ith an AI software factory\, and an honest look at how the developer's job
+  is changing. Come see how AWS is making it easier to build anything you c
+ an imagine\, then go build it.\n\nAddress: 3355 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Veneti
+ an%2C%203355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSo
+ urce: https://aws.amazon.com/events/reinvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Keynote
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KEY001 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KEY001 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aws009@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T160000
+DTEND;TZID=America/Los_Angeles:20261130T190000
+SUMMARY:★ AWS009 · Expo Welcome Reception
+LOCATION:Venetian\, Level 2\, Hall B (Expo)\, 201 Sands Ave\, Las Vegas\, N
+ V 89169 (Venetian Expo)
+DESCRIPTION:Status: Evening/Social (prospective) ★ Abraham's pick\nCode: 
+ AWS009 · Featured experience\nRoom: Level 2\, Hall B (Expo)\nOfficial re:
+ Invent event. No reservation\; walk up with your badge. Best SWAG night. F
+ ood and drinks.\nAlternatives: House of Kube @ AWS re:Invent (11-30 7 PM)\
+ n\nKick off re:Invent 2026 at Monday's networking event. Meet AWS experts\
+ , discover Partner innovations\, and connect with builders. Sponsored by M
+ ongoDB.\n\nAddress: 201 Sands Ave\, Las Vegas\, NV 89169 (Venetian Expo)\n
+ Map: https://www.google.com/maps/search/?api=1&query=Venetian%20Expo%2C%20
+ 201%20Sands%20Ave%2C%20Las%20Vegas%2C%20NV%2089169%20(Venetian%20Expo)\nSo
+ urce: https://aws.amazon.com/events/reinvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AWS009 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AWS009 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act001@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T190000
+DTEND;TZID=America/Los_Angeles:20261201T210000
+SUMMARY:ACT001 · Trivia Night with Jeff Barr [alternative]
+LOCATION:MGM Grand\, TAP Sports Bar\, 3799 S Las Vegas Blvd\, Las Vegas\, N
+ V 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT001 · Featured 
+ experience\nRoom: TAP Sports Bar\nOfficial re:Invent event. No reservation
+ \; walk up with your badge. Capacity limited.\nAlternative to: ACT055-S Ne
+ tworking Reception at Delmonico\, sponsored by NVIDIA (Tue evening)\n\nJoi
+ n AWS Chief Evangelist Jeff Barr for an unforgettable trivia night where t
+ eams will test their AWS expertise.\n\nAddress: 3799 S Las Vegas Blvd\, La
+ s Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=M
+ GM%20Grand%2C%203799%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%208
+ 9109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act007@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T203000
+SUMMARY:ACT007 · Dungeons and Dragons: Minature Mixer [alternative]
+LOCATION:Caesars Palace\, Emperors Level\, Augustus Ballroom III\, 3570 S L
+ as Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT007 · Featured 
+ experience\nRoom: Emperors Level\, Augustus Ballroom III\nOfficial re:Inve
+ nt event. No reservation\; walk up with your badge.\nAlternative to: ACT05
+ 5-S Networking Reception at Delmonico\, sponsored by NVIDIA (Tue evening)\
+ n\nBring your custom hero to life with hands on miniature painting and cha
+ racter creation. Grab a drink\, grab a brush\, and see if you have what it
+  takes to conquer Faerûn.\n\nAddress: 3570 S Las Vegas Blvd\, Las Vegas\,
+  NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Caesars%20
+ Palace%2C%203570%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+ \nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act006@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T203000
+SUMMARY:ACT006 · Game Night [alternative]
+LOCATION:Caesars Palace\, Emperors Level\, Augustus Ballroom I\, 3570 S Las
+  Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT006 · Featured 
+ experience\nRoom: Emperors Level\, Augustus Ballroom I\nOfficial: "No tour
+ nament structure\, no registration. Just show up and play."\nAlternative t
+ o: ACT055-S Networking Reception at Delmonico\, sponsored by NVIDIA (Tue e
+ vening)\n\nDive into everything from fast paced party games to deep strate
+ gy challenges. Just grab a box\, claim a table\, and play.\n\nAddress: 357
+ 0 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/map
+ s/search/?api=1&query=Caesars%20Palace%2C%203570%20S%20Las%20Vegas%20Blvd%
+ 2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenford.org/reinvent
+ -2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act054-s@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+SUMMARY:ACT054-S · Networking Reception at Canonita\, sponsored by CodeRab
+ bit [alternative]
+LOCATION:Venetian\, Cañonita\, Grand Canal Shoppes\, 3377 S Las Vegas Blvd
+ \, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT054-S · Feature
+ d experience\nRoom: Cañonita\, Grand Canal Shoppes\nOfficial re:Invent ev
+ ent. No reservation\; walk up with your badge.\nAlternative to: ACT055-S N
+ etworking Reception at Delmonico\, sponsored by NVIDIA (Tue evening)\n\nJo
+ in us at Canonita in the Venetian\, Palazzo Grand Canal Shoppes for a netw
+ orking reception sponsored by CodeRabbit! Stop by to pick up a patch and c
+ onnect with sponsors and peers over food and drinks.\n\nAddress: 3377 S La
+ s Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/sear
+ ch/?api=1&query=Venetian%2C%203377%20S%20Las%20Vegas%20Blvd%2C%20Las%20Veg
+ as%2C%20NV%2089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act055-s@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+SUMMARY:★ ACT055-S · Networking Reception at Delmonico\, sponsored by NV
+ IDIA
+LOCATION:Venetian\, Delmonico Steakhouse\, Palazzo Restaurant Row\, 3355 S 
+ Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective) ★ Abraham's pick\nCode: 
+ ACT055-S · Featured experience\nRoom: Delmonico Steakhouse\, Palazzo Rest
+ aurant Row\nOfficial re:Invent event. No reservation\; walk up with your b
+ adge.\nAlternatives: ACT001 Trivia Night with Jeff Barr (12-01 7 PM)\; ACT
+ 056-S Networking Reception at Flight Club\, sponsored by AMD (12-01 6 PM)\
+ ; ACT054-S Networking Reception at Canonita\, sponsored by CodeRabbit (12-
+ 01 6 PM)\; ACT006 Game Night (12-01 6:30 PM)\; ACT007 Dungeons and Dragons
+ : Minature Mixer (12-01 6:30 PM)\; AWS re:Invent Pit Stop (12-01 6 PM)\n\n
+ Join us at Delmonico in the Palazzo\, Restaurant Row for a networking rece
+ ption sponsored by NVIDIA! Stop by to pick up a patch and connect with spo
+ nsors and peers over food and drinks.\n\nAddress: 3355 S Las Vegas Blvd\, 
+ Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query
+ =Venetian%2C%203355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089
+ 109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT055-S in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT055-S in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act056-s@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+SUMMARY:ACT056-S · Networking Reception at Flight Club\, sponsored by AMD 
+ [alternative]
+LOCATION:Venetian\, Flight Club\, Grand Canal Shoppes\, 3327 S Las Vegas Bl
+ vd Ste 2720\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT056-S · Feature
+ d experience\nRoom: Flight Club\, Grand Canal Shoppes\nOfficial re:Invent 
+ event. No reservation\; walk up with your badge.\nAlternative to: ACT055-S
+  Networking Reception at Delmonico\, sponsored by NVIDIA (Tue evening)\n\n
+ Join us at Flight Club in the Venetian\, Palazzo Grand Canal Shoppes for a
+  networking reception sponsored by AMD! Stop by to pick up a patch and con
+ nect with sponsors and peers over food and drinks.\n\nAddress: 3327 S Las 
+ Vegas Blvd Ste 2720\, Las Vegas\, NV 89109\nMap: https://www.google.com/ma
+ ps/search/?api=1&query=Venetian%2C%203327%20S%20Las%20Vegas%20Blvd%20Ste%2
+ 02720%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenford.org/re
+ invent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aws010@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T163000
+DTEND;TZID=America/Los_Angeles:20261202T180000
+SUMMARY:AWS010 · Happy Hour in Expo [alternative]
+LOCATION:Venetian\, Level 2\, Hall B (Expo)\, 201 Sands Ave\, Las Vegas\, N
+ V 89169 (Venetian Expo)
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: AWS010 · Featured 
+ experience\nRoom: Level 2\, Hall B (Expo)\nOfficial re:Invent event. No re
+ servation\; walk up with your badge.\nAlternative to: AIM416-R1 Scale your
+  coding agents beyond the laptop with AgentCore (Wed late afternoon)\n\nTu
+ rn ideas into innovation at the Expo Happy Hour. Meet AWS experts\, see pa
+ rtner demos\, and enjoy complimentary drinks. Sponsored by ResolveAI.\n\nA
+ ddress: 201 Sands Ave\, Las Vegas\, NV 89169 (Venetian Expo)\nMap: https:/
+ /www.google.com/maps/search/?api=1&query=Venetian%20Expo%2C%20201%20Sands%
+ 20Ave%2C%20Las%20Vegas%2C%20NV%2089169%20(Venetian%20Expo)\nSource: https:
+ //aws.amazon.com/events/reinvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act057-s@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T180000
+DTEND;TZID=America/Los_Angeles:20261202T200000
+SUMMARY:ACT057-S · Networking Reception at Canonita\, sponsored by Atos
+LOCATION:Venetian\, Cañonita\, Grand Canal Shoppes\, 3377 S Las Vegas Blvd
+ \, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT057-S · Feature
+ d experience\nRoom: Cañonita\, Grand Canal Shoppes\nOfficial re:Invent ev
+ ent. No reservation\; walk up with your badge. Overlaps AMPED (7 PM).\n\nJ
+ oin us at Canonita in the Venetian\, Palazzo Grand Canal Shoppes for a net
+ working reception sponsored by Atos! Stop by to pick up a patch and connec
+ t with sponsors and peers over food and drinks.\n\nAddress: 3377 S Las Veg
+ as Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?a
+ pi=1&query=Venetian%2C%203377%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C
+ %20NV%2089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT057-S in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT057-S in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act058-s@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T180000
+DTEND;TZID=America/Los_Angeles:20261202T200000
+SUMMARY:ACT058-S · Networking Reception at Flight Club\, sponsored by Cock
+ roachDB
+LOCATION:Venetian\, Flight Club\, Grand Canal Shoppes\, 3327 S Las Vegas Bl
+ vd Ste 2720\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT058-S · Feature
+ d experience\nRoom: Flight Club\, Grand Canal Shoppes\nOfficial re:Invent 
+ event. No reservation\; walk up with your badge. Overlaps AMPED (7 PM).\n\
+ nJoin us at Flight Club in the Venetian\, Palazzo Grand Canal Shoppes for 
+ a networking reception sponsored by CockroachDB! Stop by to pick up a patc
+ h and connect with sponsors and peers over food and drinks.\n\nAddress: 33
+ 27 S Las Vegas Blvd Ste 2720\, Las Vegas\, NV 89109\nMap: https://www.goog
+ le.com/maps/search/?api=1&query=Venetian%2C%203327%20S%20Las%20Vegas%20Blv
+ d%20Ste%202720%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenfo
+ rd.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT058-S in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT058-S in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act015@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T180000
+DTEND;TZID=America/Los_Angeles:20261202T200000
+SUMMARY:ACT015 · Networking reception at Tableau
+LOCATION:Wynn/Encore\, Tableau (in Wynn)\, 3131 S Las Vegas Blvd\, Las Vega
+ s\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT015 · Featured 
+ experience\nRoom: Tableau (in Wynn)\nOfficial re:Invent event. No reservat
+ ion\; walk up with your badge. Overlaps AMPED (7 PM).\n\nJoin us at Tablea
+ u in the Wynn for a networking reception!\n\nAddress: 3131 S Las Vegas Blv
+ d\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&q
+ uery=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%
+ 20NV%2089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT015 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT015 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act002@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T220000
+SUMMARY:ACT002 · Magic the Gathering: Experienced Play
+LOCATION:Caesars Palace\, Emperors Level\, Augustus Ballroom I\, 3570 S Las
+  Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT002 · Featured 
+ experience\nRoom: Emperors Level\, Augustus Ballroom I\nOfficial re:Invent
+  event. No reservation\; walk up with your badge.\n\nJoin us for an exclus
+ ive Magic: The Gathering sealed event tailored for experienced players! Di
+ ve into competitive play and test your skills in this special collaboratio
+ n with Wizards of the Coast. It's an gathering you won’t want to miss.\n
+ \nAddress: 3570 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.
+ google.com/maps/search/?api=1&query=Caesars%20Palace%2C%203570%20S%20Las%2
+ 0Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenfor
+ d.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT002 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT002 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act005@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T220000
+SUMMARY:ACT005 · Magic the Gathering: Learn to Play
+LOCATION:Caesars Palace\, Emperors Level\, Augustus Ballroom III\, 3570 S L
+ as Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT005 · Featured 
+ experience\nRoom: Emperors Level\, Augustus Ballroom III\nOfficial re:Inve
+ nt event. No reservation\; walk up with your badge. Decks and guided instr
+ uction provided.\n\nNew to the game? Join us for an exclusive collaboratio
+ n with Wizards of the Coast! Jump into a dedicated "Learn to Play" session
+  complete with provided decks and expert guided instruction.\n\nAddress: 3
+ 570 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/m
+ aps/search/?api=1&query=Caesars%20Palace%2C%203570%20S%20Las%20Vegas%20Blv
+ d%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenford.org/reinve
+ nt-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT005 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT005 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act017@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T180000
+DTEND;TZID=America/Los_Angeles:20261203T200000
+SUMMARY:ACT017 · Building Together Reception [alternative]
+LOCATION:Venetian\, Madame Tussauds (in the Venetian)\, 3355 S Las Vegas Bl
+ vd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT017 · Featured 
+ experience · 100 – Foundational\nRoom: Madame Tussauds (in the Venetian
+ )\nOfficial re:Invent event. No reservation\; walk up with your badge.\nAl
+ ternative to: ACT066 re:Play (Thu evening)\n⚠ Venue conflict in the cata
+ log: the location field says Madame Tussauds (Venetian)\, but the descript
+ ion says Tableau in the Wynn. Check the AWS Events app.\nSome details unve
+ rified\; check the AWS Events app.\n\nJoin AWS and Amazon Together Communi
+ ty for an evening reception celebrating those who make the world better. C
+ onnect with builders and developers who use AWS AI and cloud technology fo
+ r positive change. Over light bites and beverages at Tableau in the Wynn\,
+  explore skilling and social impact\, spark new ideas\, and celebrate the 
+ work we do best — together. All builders welcome.\n\nAddress: 3355 S Las
+  Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/searc
+ h/?api=1&query=Venetian%2C%203355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vega
+ s%2C%20NV%2089109\nSource: https://stephenford.org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act066@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T183000
+DTEND;TZID=America/Los_Angeles:20261203T223000
+SUMMARY:★ ACT066 · re:Play
+LOCATION:Allegiant Stadium\, Allegiant Stadium\, 3333 Al Davis Way\, Las Ve
+ gas\, NV 89118
+DESCRIPTION:Status: Evening/Social (prospective) ★ Abraham's pick\nCode: 
+ ACT066 · Featured experience\nRoom: Allegiant Stadium\nIncluded with your
+  badge. Shuttles from re:Invent hotels 6:15–11 PM (regular shuttles stop
+  at 5:45 PM). Eat first\; arrive near opening.\nAlternatives: ACT017 Build
+ ing Together Reception (12-03 6 PM)\n\nDon't miss the official party of re
+ :Invent! re:Play is hosted at Allegiant Stadium this year\, bringing an ev
+ en bigger lineup of entertainment and experiences. Catch live performances
+  from St. Vincent with headliner Calvin Harris and explore activations thr
+ oughout the stadium. Join us Thursday\, December 3\, 2026\, for a night of
+  music\, food\, and fun. Shuttles to Allegiant Stadium start at 6:15 PM.\n
+ \nPerformers per the catalog entry (not yet on AWS's public pages): Calvin
+  Harris (headliner) and St. Vincent.\n\nAddress: 3333 Al Davis Way\, Las V
+ egas\, NV 89118\nMap: https://www.google.com/maps/search/?api=1&query=Alle
+ giant%20Stadium%2C%203333%20Al%20Davis%20Way%2C%20Las%20Vegas%2C%20NV%2089
+ 118\nSource: https://aws.amazon.com/events/reinvent/agenda/
+URL:https://aws.amazon.com/events/reinvent/agenda/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT066 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT066 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-act053@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T063000
+DTEND;TZID=America/Los_Angeles:20261202T083000
+SUMMARY:ACT053 · AWS re:Invent 5K Race
+LOCATION:Allegiant Stadium\, Stadium perimeter (6 laps)\, 3333 Al Davis Way
+ \, Las Vegas\, NV 89118
+DESCRIPTION:Status: Evening/Social (prospective)\nCode: ACT053 · Featured 
+ experience\nRoom: Stadium perimeter (6 laps)\nFree. Sign up and pick up yo
+ ur packet at the Attendee Experience Desk\, Venetian L2 Artist Foyer (Sun
+ –Tue).\n\nGet ready for a 5K unlike any other. Skip the traditional poin
+ t to point course. Instead\, you will conquer 3.1 miles in six high energy
+  laps around the perimeter of Allegiant Stadium alongside the global AWS c
+ ommunity. Completely free and open to all paces. This fun run supports AWS
+  customer\, the Michael J. Fox Foundation for Parkinson's Research. Sign u
+ p now at the attendee experience desk located in the artist foyer at Venet
+ ian.\n\nAddress: 3333 Al Davis Way\, Las Vegas\, NV 89118\nMap: https://ww
+ w.google.com/maps/search/?api=1&query=Allegiant%20Stadium%2C%203333%20Al%2
+ 0Davis%20Way%2C%20Las%20Vegas%2C%20NV%2089118\nSource: https://stephenford
+ .org/reinvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Evening/Social (prospective),Activity
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT053 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACT053 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-resolveai@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T130000
+DTEND;TZID=America/Los_Angeles:20261130T160000
+SUMMARY:Engineering pre:Invent Party [RSVP needed]
+LOCATION:Venetian\, SushiSAMBA\, 3327 S Las Vegas Blvd\, Las Vegas\, NV 891
+ 09
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Sush
+ iSAMBA\nRSVP: https://luma.com/sqqi6khx (Approval required · waitlist act
+ ive (Nov 2) ✅)\n\nHosted by ResolveAI. NOT registered. Needs an RSVP und
+ er your name (your approval first).\n\nAddress: 3327 S Las Vegas Blvd\, La
+ s Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=T
+ he%20Venetian%20Resort%2C%20SushiSAMBA%2C%203327%20S%20Las%20Vegas%20Blvd%
+ 2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://conferenceparties.com/re
+ invent2026/
+URL:https://luma.com/sqqi6khx
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Engineering pre:Invent Party in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Engineering pre:Invent Party in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-dd-welcome@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T180000
+DTEND;TZID=America/Los_Angeles:20261130T203000
+SUMMARY:Datadog Welcome Happy Hour [RSVP needed]
+LOCATION:Venetian\, Bazaar Meat\, Palazzo\, 3325 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Baza
+ ar Meat\, Palazzo\nRSVP: https://events.datadoghq.com/aws-reinvent/events-
+ welcome-happy-hour/ (Request an invite (unverified))\nSome details unverif
+ ied\; check the AWS Events app.\n\nHosted by Datadog. NOT registered. Need
+ s an RSVP under your name (your approval first).\n\nAddress: 3325 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?
+ api=1&query=The%20Venetian%20Resort%2C%20Bazaar%20Meat%2C%20Palazzo%2C%203
+ 325%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: htt
+ ps://conferenceparties.com/reinvent2026/
+URL:https://events.datadoghq.com/aws-reinvent/events-welcome-happy-hour/
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Datadog Welcome Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Datadog Welcome Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-housekube@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T190000
+DTEND;TZID=America/Los_Angeles:20261201T010000
+SUMMARY:House of Kube @ AWS re:Invent [alternative]
+LOCATION:the INDUSTRIAL event space\, 2330 S Industrial Rd\, Las Vegas\, NV
+  89102
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: the 
+ INDUSTRIAL event space\nAlternative to: AWS009 Expo Welcome Reception (Mon
+  late afternoon / evening)\nRSVP: https://luma.com/platform-wsip (Open reg
+ istration\, no approval (Nov 2) ✅)\n\nHosted by Platform Engineering\, T
+ ailscale\, Plural Labs\, Qodo. Off-Strip\, so take a rideshare. Platform-e
+ ngineering crowd. Good after the Developer Keynote. NOT registered. Needs 
+ an RSVP under your name (your approval first).\n\nAddress: 2330 S Industri
+ al Rd\, Las Vegas\, NV 89102\nMap: https://www.google.com/maps/search/?api
+ =1&query=the%20INDUSTRIAL%20event%20space%2C%202330%20S%20Industrial%20Rd%
+ 2C%20Las%20Vegas%2C%20NV%2089102\nSource: https://conferenceparties.com/re
+ invent2026/
+URL:https://luma.com/platform-wsip
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-dd-agents@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T070000
+DTEND;TZID=America/Los_Angeles:20261201T082500
+SUMMARY:Breakfast: Move AI Agents at Scale (Datadog\, Anthropic & AWS) [RSV
+ P needed]
+LOCATION:Venetian\, Bazaar Meat\, Palazzo\, 3325 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Baza
+ ar Meat\, Palazzo\nRSVP: https://events.datadoghq.com/aws-reinvent/scaling
+ -your-ai-agents-with-datadog-and-our-partners/ (Request an invite (unverif
+ ied))\nSome details unverified\; check the AWS Events app.\n\nHosted by Da
+ tadog. NOT registered. Needs an RSVP under your name (your approval first)
+ .\n\nAddress: 3325 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://w
+ ww.google.com/maps/search/?api=1&query=The%20Venetian%20Resort%2C%20Bazaar
+ %20Meat%2C%20Palazzo%2C%203325%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2
+ C%20NV%2089109\nSource: https://conferenceparties.com/reinvent2026/
+URL:https://events.datadoghq.com/aws-reinvent/scaling-your-ai-agents-with-d
+ atadog-and-our-partners/
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast: Move AI Agents at Scale (Datadog\, Anthropic & AWS) 
+ in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast: Move AI Agents at Scale (Datadog\, Anthropic & AWS) 
+ in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-render-mastra@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T210000
+SUMMARY:★ AWS re:Invent Pit Stop [pending host approval]
+LOCATION:Caesars Palace\, F1 Arcade Las Vegas\, F1 Arcade Las Vegas\, 3500 
+ Las Vegas Blvd S\, Las Vegas\, NV 89109\, USA
+DESCRIPTION:Status: Request submitted · pending host approval ★ Abraham'
+ s pick\nRoom: F1 Arcade Las Vegas\nRSVP: https://luma.com/ul0tgyw9 (Reques
+ t submitted · pending host approval)\n\nSessions all day\, sim racing all
+  night.\nTake a break from re:Invent and join \nRender \nand \nMastra\n fo
+ r a happy hour at F1 Arcade in The Forum Shops at Caesars Palace. Climb in
+ to a full-motion racing simulator\, go head-to-head with fellow builders\,
+  or just grab a cocktail and enjoy the view of the Strip.\nWhat to expect\
+ n• Head-to-head sim racing (all skill levels\, from rookie to pro)\n• 
+ Drinks and bites on us\n• Good conversations with the cloud and AI crowd
+ \, no slide decks required\nSpace is limited\, so please RSVP. You must be
+  21+ to attend\; please bring a valid ID.\nThank you. Your request has bee
+ n submitted. We’ll let you know if the host approves your registration.\
+ nNot confirmed: awaiting host approval.\n\nAddress: F1 Arcade Las Vegas\, 
+ 3500 Las Vegas Blvd S\, Las Vegas\, NV 89109\, USA\nMap: https://www.googl
+ e.com/maps/search/?api=1&query=F1%20Arcade%20(Forum%20Shops%20at%20Caesars
+ )%2C%203500%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSou
+ rce: https://luma.com/ul0tgyw9
+URL:https://luma.com/ul0tgyw9
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AWS re:Invent Pit Stop in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AWS re:Invent Pit Stop in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-valkey@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T220000
+SUMMARY:House of Valkey 2026: Family Reunion [RSVP needed]
+LOCATION:Venetian\, HaSalon\, Palazzo\, 3325 S Las Vegas Blvd\, Las Vegas\,
+  NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: HaSa
+ lon\, Palazzo\nRSVP: https://luma.com/qi5jgr7d (Approval required · waitl
+ ist enabled (Nov 2) ✅)\n\nHosted by Valkey. NOT registered. Needs an RSV
+ P under your name (your approval first).\n\nAddress: 3325 S Las Vegas Blvd
+ \, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&qu
+ ery=The%20Venetian%20Resort%2C%20HaSalon%2C%20Palazzo%2C%203325%20S%20Las%
+ 20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://conferenc
+ eparties.com/reinvent2026/
+URL:https://luma.com/qi5jgr7d
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:House of Valkey 2026: Family Reunion in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:House of Valkey 2026: Family Reunion in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-hud-sphere@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T213000
+SUMMARY:Somewhere Over the PR: An AI SDLC Evening at Sphere [RSVP needed]
+LOCATION:Sphere\, 255 Sands Ave\, Las Vegas\, NV 89169
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Sphe
+ re\nRSVP: https://luma.com/z7viu4b8 (Approval required (Nov 2) ✅)\n\nHos
+ ted by Hud. NOT registered. Needs an RSVP under your name (your approval f
+ irst).\n\nAddress: 255 Sands Ave\, Las Vegas\, NV 89169\nMap: https://www.
+ google.com/maps/search/?api=1&query=Sphere%2C%20255%20Sands%20Ave%2C%20Las
+ %20Vegas%2C%20NV%2089169\nSource: https://conferenceparties.com/reinvent20
+ 26/
+URL:https://luma.com/z7viu4b8
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Somewhere Over the PR: An AI SDLC Evening at Sphere in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Somewhere Over the PR: An AI SDLC Evening at Sphere in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-dd-offleash@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T190000
+DTEND;TZID=America/Los_Angeles:20261201T220000
+SUMMARY:Datadog Off Leash (Community Appreciation Party) [RSVP needed]
+LOCATION:Brooklyn Bowl\, LINQ Promenade\, 3545 S Las Vegas Blvd\, Las Vegas
+ \, NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Broo
+ klyn Bowl\, LINQ Promenade\nRSVP: https://events.datadoghq.com/aws-reinven
+ t/events-datadog-appreciation-party/ (Request an invite (unverified))\nSom
+ e details unverified\; check the AWS Events app.\n\nHosted by Datadog. NOT
+  registered. Needs an RSVP under your name (your approval first).\n\nAddre
+ ss: 3545 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.
+ com/maps/search/?api=1&query=Brooklyn%20Bowl%2C%20LINQ%20Promenade%2C%2035
+ 45%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: http
+ s://conferenceparties.com/reinvent2026/
+URL:https://events.datadoghq.com/aws-reinvent/events-datadog-appreciation-p
+ arty/
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Datadog Off Leash (Community Appreciation Party) in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Datadog Off Leash (Community Appreciation Party) in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-clickhouse@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T210000
+DTEND;TZID=America/Los_Angeles:20261202T000000
+SUMMARY:ClickHouse House Party feat. The Chainsmokers [RSVP needed]
+LOCATION:Wynn/Encore\, Intrigue Nightclub\, 3131 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Intr
+ igue Nightclub\nRSVP: https://clickhouse.com/houseparty/reinvent (Request 
+ an invite (unverified))\nSome details unverified\; check the AWS Events ap
+ p.\n\nHosted by ClickHouse. NOT registered. Needs an RSVP under your name 
+ (your approval first).\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 
+ 89109\nMap: https://www.google.com/maps/search/?api=1&query=Intrigue%20Nig
+ htclub%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+ \nSource: https://conferenceparties.com/reinvent2026/
+URL:https://clickhouse.com/houseparty/reinvent
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ClickHouse House Party feat. The Chainsmokers in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ClickHouse House Party feat. The Chainsmokers in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-cognition@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T170000
+DTEND;TZID=America/Los_Angeles:20261202T200000
+SUMMARY:Cocktails\, Conversation & the Future of Software Engineering [RSVP
+  needed]
+LOCATION:Wynn/Encore\, Zero Bond\, 3131 S Las Vegas Blvd\, Las Vegas\, NV 8
+ 9109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Zero
+  Bond\nRSVP: https://cognition.com/events/reinvent-after-hours (Request an
+  invite (unverified))\nSome details unverified\; check the AWS Events app.
+ \n\nHosted by Cognition & Infosys. Overlaps AMPED (7 PM)\, but you could l
+ eave by 6:15 PM. NOT registered. Needs an RSVP under your name (your appro
+ val first).\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap:
+  https://www.google.com/maps/search/?api=1&query=Zero%20Bond%2C%203131%20S
+ %20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://co
+ nferenceparties.com/reinvent2026/
+URL:https://cognition.com/events/reinvent-after-hours
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cocktails\, Conversation & the Future of Software Engineering i
+ n 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cocktails\, Conversation & the Future of Software Engineering i
+ n 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-duckbill@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261203T000000
+SUMMARY:Duckbill/Last Week in AWS + Heavybit + RedMonk [RSVP needed]
+LOCATION:Atomic Liquors\, 917 E Fremont St\, Las Vegas\, NV 89101
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Atom
+ ic Liquors\nRSVP: https://luma.com/pre1zzw3 (Open registration\, no approv
+ al (Nov 2) ✅)\n\nHosted by Duckbill (Corey Quinn)\, Heavybit\, RedMonk. 
+ Downtown. Same night as AMPED. NOT registered. Needs an RSVP under your na
+ me (your approval first).\n\nAddress: 917 E Fremont St\, Las Vegas\, NV 89
+ 101\nMap: https://www.google.com/maps/search/?api=1&query=Atomic%20Liquors
+ %2C%20917%20E%20Fremont%20St%2C%20Las%20Vegas%2C%20NV%2089101\nSource: htt
+ ps://conferenceparties.com/reinvent2026/
+URL:https://luma.com/pre1zzw3
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Duckbill/Last Week in AWS + Heavybit + RedMonk in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Duckbill/Last Week in AWS + Heavybit + RedMonk in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-1pw-agents@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T220000
+SUMMARY:Agents After Dark Masquerade [RSVP needed]
+LOCATION:Venetian\, Grand Lux Café\, 3355 S Las Vegas Blvd\, Las Vegas\, N
+ V 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Gran
+ d Lux Café\nRSVP: https://events.1password.io/agentsafterdarkmasquerade (
+ Request an invite (unverified))\nSome details unverified\; check the AWS E
+ vents app.\n\nHosted by 1Password. NOT registered. Needs an RSVP under you
+ r name (your approval first).\n\nAddress: 3355 S Las Vegas Blvd\, Las Vega
+ s\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=The%20V
+ enetian%20Resort%2C%20Grand%20Lux%20Caf%C3%A9%2C%203355%20S%20Las%20Vegas%
+ 20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://conferenceparties
+ .com/reinvent2026/
+URL:https://events.1password.io/agentsafterdarkmasquerade
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Agents After Dark Masquerade in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Agents After Dark Masquerade in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-redis-arena@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T190000
+SUMMARY:Redis Agent Arena Partner Happy Hour (Redis\, Baseten & LangChain) 
+ [alternative]
+LOCATION:Venetian\, Juliet Cocktail Room\, 3355 S Las Vegas Blvd\, Las Vega
+ s\, NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Juli
+ et Cocktail Room\nAlternative to: OPN304-R1 Observability for AI agents: S
+ trands\, OpenTelemetry\, and Langfuse (Thu afternoon)\nRSVP: https://redis
+ .io/events/agent-arena-at-aws-reinvent-2026/ (Request an invite (unverifie
+ d))\nSome details unverified\; check the AWS Events app.\n\nHosted by Redi
+ s\, Baseten & LangChain. Agentic-AI crowd. Leave by ~6 PM for re:Play shut
+ tles. NOT registered. Needs an RSVP under your name (your approval first).
+ \n\nAddress: 3355 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://ww
+ w.google.com/maps/search/?api=1&query=The%20Venetian%20Resort%2C%20Juliet%
+ 20Cocktail%20Room%2C%203355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%2
+ 0NV%2089109\nSource: https://conferenceparties.com/reinvent2026/
+URL:https://redis.io/events/agent-arena-at-aws-reinvent-2026/
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-elastic-preplay@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T160000
+DTEND;TZID=America/Los_Angeles:20261203T173000
+SUMMARY:pre:Play Happy Hour [RSVP needed]
+LOCATION:Venetian\, CUT by Wolfgang Puck\, Palazzo\, 3325 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: CUT 
+ by Wolfgang Puck\, Palazzo\nRSVP: https://events.elastic.co/preplayhappyho
+ urwithelasticata/ConferenceParties (Request an invite (unverified))\nSome 
+ details unverified\; check the AWS Events app.\n\nHosted by Elastic & AWS.
+  NOT registered. Needs an RSVP under your name (your approval first).\n\nA
+ ddress: 3325 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.goo
+ gle.com/maps/search/?api=1&query=The%20Venetian%20Resort%2C%20CUT%20by%20W
+ olfgang%20Puck%2C%20Palazzo%2C%203325%20S%20Las%20Vegas%20Blvd%2C%20Las%20
+ Vegas%2C%20NV%2089109\nSource: https://conferenceparties.com/reinvent2026/
+URL:https://events.elastic.co/preplayhappyhourwithelasticata/ConferencePart
+ ies
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:pre:Play Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:pre:Play Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-selected-n68xcyez@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T170000
+DTEND;TZID=America/Los_Angeles:20261202T190000
+SUMMARY:★ AWS re:Invent: Tailscale Happy Hour [RSVP needed]
+LOCATION:Caesars Palace\, Vista Cocktail Lounge\, Vista Cocktail Lounge\, 3
+ 570 Las Vegas Boulevard South\, Caesars Palace Dr\, Las Vegas\, NV 89109\,
+  USA
+DESCRIPTION:Status: Not registered — awaiting details ★ Abraham's pick\
+ nRoom: Vista Cocktail Lounge\nRSVP: https://luma.com/n68xcyez (Not registe
+ red — awaiting details · free\; host approval required after submission
+ )\n\nYour re:Invent happy hour awaits.\nJoin Tailscale and friends for dri
+ nks\, good company\, and a well-earned break from the re:Invent rush.\nWe'
+ re bringing together engineering\, security\, and infrastructure leaders f
+ or a happy hour away from the busy conference floor. Whether you're lookin
+ g to catch up with familiar faces\, meet new people\, or simply unwind aft
+ er a packed day\, we'd love to see you there.\nSpace is limited. Save your
+  spot and join us for happy hour!\nHosted by Tailscale in partnership with
+  Latacora\, Vercel\, and Fours.\nAbout our sponsors\nVercel\n is agentic i
+ nfrastructure for every AI agent\, app and website. Trusted by teams at so
+ me of the world’s largest companies\, Vercel helps builders ship what's 
+ next and handle deployment\, security\, governance and global delivery.\nL
+ atacora\n builds information security practices for growing tech-forward b
+ usinesses.\nFours\n (formerly Suger) helps software companies sell with an
+ d through cloud marketplaces\, hyperscalers\, and partners\, connecting ev
+ ery indirect deal from the first partner signal to recognized revenue.\nNo
+ t registered — awaiting details\; no RSVP submitted or confirmed. Host d
+ etails checked Nov 8\, 2026.\n\nAddress: Vista Cocktail Lounge\, 3570 Las 
+ Vegas Boulevard South\, Caesars Palace Dr\, Las Vegas\, NV 89109\, USA\nMa
+ p: https://www.google.com/maps/search/?api=1&query=Caesars%20Palace%2C%20V
+ ista%20Cocktail%20Lounge%2C%203570%20Las%20Vegas%20Boulevard%20South%2C%20
+ Caesars%20Palace%20Dr%2C%20Las%20Vegas%2C%20NV%2089109%2C%20USA\nSource: h
+ ttps://luma.com/n68xcyez
+URL:https://luma.com/n68xcyez
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AWS re:Invent: Tailscale Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AWS re:Invent: Tailscale Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-selected-goslojhx@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T203000
+SUMMARY:★ re:Invent After Party with Coder & Together AI [RSVP needed]
+LOCATION:Venetian\, SUSHISAMBA Las Vegas\, SUSHISAMBA Las Vegas\, Venetian 
+ Resort 2nd Level\, 3327 S Las Vegas Blvd\, Las Vegas\, NV 89109\, USA
+DESCRIPTION:Status: Not registered — awaiting details ★ Abraham's pick\
+ nRoom: SUSHISAMBA Las Vegas\nRSVP: https://luma.com/goslojhx (Not register
+ ed — awaiting details · free\; host approval required after submission)
+ \n\nNOTE: re:Invent badge and registration is required to attend\nCoder an
+ d Together AI customers\, partners\, and connections are invited to take a
+  break from the conference rush and join us for an after-hours hangout at 
+ SushiSAMBA in the Venetian. We’re gathering on the second level for a fu
+ n\, easygoing evening with good conversation\, and a lively Vegas atmosphe
+ re. If you want a chance to unwind and enjoy a standout spot on the Strip\
+ , this is a great place to do it.\nTogether AI delivers fast\, cost-effici
+ ent inference and fine-tuning for open-source models\, and Coder gives dev
+ elopers and AI coding agents secure\, self-hosted workspaces to put those 
+ models to work\, so enterprises get model choice and performance without l
+ osing governance over their code and data.\nSpace is limited\, register to
+  attend.\nNot registered — awaiting details\; no RSVP submitted or confi
+ rmed. Host details checked Nov 8\, 2026.\n\nAddress: SUSHISAMBA Las Vegas\
+ , Venetian Resort 2nd Level\, 3327 S Las Vegas Blvd\, Las Vegas\, NV 89109
+ \, USA\nMap: https://www.google.com/maps/search/?api=1&query=Venetian%2C%2
+ 0SUSHISAMBA%20Las%20Vegas%2C%20Venetian%20Resort%202nd%20Level%2C%203327%2
+ 0S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109%2C%20USA\nSource:
+  https://luma.com/goslojhx
+URL:https://luma.com/goslojhx
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:re:Invent After Party with Coder & Together AI in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:re:Invent After Party with Coder & Together AI in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-selected-stripe-at-reinvent2026@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T080000
+DTEND;TZID=America/Los_Angeles:20261130T140000
+SUMMARY:★ Stripe Day Party [RSVP needed]
+LOCATION:Mon Ami Gabi\, Mon Ami Gabi\, 3655 South Las Vegas Boulevard\, Las
+  Vegas\, NV
+DESCRIPTION:Status: Not registered — awaiting details ★ Abraham's pick\
+ nRoom: Mon Ami Gabi\nRSVP: https://stripe.events/stripe-at-reinvent2026 (N
+ ot registered — awaiting details)\n\n\nNot registered — awaiting detai
+ ls\; no RSVP submitted or confirmed. Host details checked Nov 8\, 2026.\n\
+ nAddress: Mon Ami Gabi\, 3655 South Las Vegas Boulevard\, Las Vegas\, NV\n
+ Map: https://www.google.com/maps/search/?api=1&query=Mon%20Ami%20Gabi%2C%2
+ 03655%20South%20Las%20Vegas%20Boulevard%2C%20Las%20Vegas%2C%20NV\nSource: 
+ https://stripe.events/stripe-at-reinvent2026
+URL:https://stripe.events/stripe-at-reinvent2026
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stripe Day Party in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stripe Day Party in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-opsguru-dinner@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T180000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+SUMMARY:★ [Work invite] Startup Executive Dinner — OpsGuru & AWS [regis
+ tered]
+LOCATION:Scarpetta\, Level 3 (The Cosmopolitan)\, Scarpetta\, 3708 Las Vega
+ s Blvd S\, Level 3 (The Cosmopolitan)\, Las Vegas\, NV 89109
+DESCRIPTION:Work event / invite\nStatus: Registered (by Abraham) ★ Abraha
+ m's pick\nRoom: Scarpetta\, Level 3 (The Cosmopolitan)\nRSVP: https://land
+ ing.opsguru.com/opsguru-aws-startup-dinner-26 (Registered (by Abraham))\n\
+ nPrivate dinner hosted by OpsGuru & AWS. Invite via AWS Startups Canada / 
+ boss. Abraham registered using his work email. Keep on the main calendar e
+ ven though it overlaps AWS re:Invent Pit Stop\, re:Invent After Party with
+  Coder & Together AI\, and the NVIDIA reception. Those events are not remo
+ ved.\n\nAddress: Scarpetta\, 3708 Las Vegas Blvd S\, Level 3 (The Cosmopol
+ itan)\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api
+ =1&query=Scarpetta%2C%203708%20Las%20Vegas%20Blvd%20S%2C%20Las%20Vegas%2C%
+ 20NV%2089109\nSource: https://landing.opsguru.com/opsguru-aws-startup-dinn
+ er-26
+URL:https://landing.opsguru.com/opsguru-aws-startup-dinner-26
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party,Work event,Invite
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Startup Executive Dinner — OpsGuru & AWS in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Startup Executive Dinner — OpsGuru & AWS in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

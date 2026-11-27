@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/reinvent-2026-finder/logo.svg" />
+    <link rel="alternate icon" href="/reinvent-2026-finder/favicon.ico" />
+    <link rel="apple-touch-icon" href="/reinvent-2026-finder/icon-192.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="AWS re:Invent 2026 Session Finder & Transit-Aware Schedule Bundler. Search 2,000+ sessions, bundle by campus to eliminate transit conflicts, and export to calendar." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="manifest" href="/reinvent-2026-finder/manifest.json" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="re:Invent '26" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>AWS re:Invent 2026 | Session Finder & Campus Bundler</title>
+    <!-- Prevent FOUC: Light mode by default unless 'dark' is explicitly saved in localStorage -->
+    <script>
+      (function() {
+        try {
+          const theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+            document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#0f172a');
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#ffffff');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- Inter & JetBrains Mono Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N6TKB213YC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // send_page_view: false — our React analytics util fires its own page_view
+      // so it can attach pwa_mode to every hit.
+      gtag('config', 'G-N6TKB213YC', { send_page_view: false });
+    </script>
+    <script type="module" crossorigin src="/reinvent-2026-finder/assets/index-B93V2O2i.js"></script>
+    <link rel="stylesheet" crossorigin href="/reinvent-2026-finder/assets/index-BW3aClJD.css">
+  </head>
+  <body class="h-full bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-amber-500/30 selection:text-amber-900 dark:selection:text-amber-200">
+    <div id="root" class="min-h-full flex flex-col"></div>
+  </body>
+</html>

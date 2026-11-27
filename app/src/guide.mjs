@@ -1,0 +1,97 @@
+// Condensed from /workspace/reinvent-2026/research/first-timer-guide.md (Nov 2, 2026)
+export const SOURCES = {
+  agenda: 'https://aws.amazon.com/events/reinvent/agenda/', faq: 'https://aws.amazon.com/events/reinvent/faqs/',
+  apn: 'https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/', fractivo: 'https://www.fractivo.com/reinvent',
+  mandato: 'https://angelo.mandato.com/2025/08/16/ultimate-tips-aws-re-invent-2025/', planner: 'https://www.reinvent-planner.com/venues',
+  plannerGuide: 'https://www.reinvent-planner.com/guide', msm: 'https://moresmallerthings.com/posts/reinvent-guide/', monorail: 'https://www.lvmonorail.com/stations/',
+  lasRide: 'https://www.harryreidairport.com/taxi-and-ride-share/ride-share', lasTaxi: 'https://www.harryreidairport.com/taxi-and-ride-share/taxis',
+  taxiNV: 'https://www.taxi.nv.gov/siteassets/taxi.nv.gov/content/rider-info/Airport-to-Strip-Tier-1-Zone-Pricing.pdf', gc: 'https://travel.gc.ca/destinations/united-states',
+  cbp: 'https://www.cbp.gov/travel/preclearance', roam: 'https://www.plangenius.ca/cell-phones/cheapest-roaming-plans-by-carrier/', resort: 'https://unleashvegas.com/hotels/caesars-palace',
+  atm: 'https://networkinvegas.com/las-vegas-atm-fees/', tax: 'https://tax.nv.gov/tax-types/sales-tax-use-tax/', reddit: 'https://www.reddit.com/r/LasVegas/comments/124ruct/vegas_etiquette_for_first_time_visitor/',
+  catalog: 'https://stephenford.org/reinvent-2026-finder/', ride: 'https://www.lasvegashowto.com/ride-share-las-vegas',
+};
+const M = q => `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Maps</a>`;
+export const GUIDE = [
+  { title: 'Week at a glance', icon: 'cal', items: [
+    ['<b>Sun Nov 29</b>: fly in, badge at the airport, check in at Caesars Palace. Optional: hackathon finale at Caesars Forum (12–6 PM).', 'agenda'],
+    ['<b>Mon–Thu</b>: sessions 8 AM–5:30 PM. Keynotes at the Venetian: Mon 7:30 PM (Developer), Tue 8:30 AM (CEO), Wed 8:30 AM (Data & AI), Thu 8:30 AM (Tech Innovations). <b>re:Play</b> Thu 6:30–10:30 PM at Allegiant Stadium.', 'agenda'],
+    ['<b>Fri Dec 4</b>: sessions until 12:30 PM, Venetian & Wynn only. Shuttles end at 1 PM. Airport crowds.', 'agenda'],
+    ['All times are Pacific (PST). Las Vegas is on the same clock as Vancouver.', ''] ] },
+  { title: 'Seats: the 10-minute rule & walk-up tactics', icon: 'check', items: [
+    ['<b>Arrive 10+ minutes early or your reserved seat is released</b> to the walk-up line. Aim for 15–20 min; staff go by the wall clock.', 'faq'],
+    ['Walk-up line: 20–30 min early for chalk talks/breakouts, up to 60 min for hot sessions. Workshops are hardest. Monday is the toughest day; MGM lines are shortest.', 'mandato'],
+    ['Repeats have "-R"/"-R1" codes. New sessions appear right after keynotes, so recheck the catalog then.', 'msm'],
+    ['Breakouts & keynotes are recorded. Prioritize chalk talks, builders\' sessions and workshops (in-room only).', 'plannerGuide'],
+    ['Bring a charged laptop to workshops and Jams.', ''] ] },
+  { title: 'Badge pickup', icon: 'ticket', table: [['Where', 'Sun 29', 'Mon 30', 'Tue–Thu'],
+    ['Airport LAS T1 & T3 (2025: baggage claim area <span class="unv">⚠</span>)', '7 AM–11:59 PM', '7 AM–11:59 PM', '—'], ['MGM Grand', '10 AM–8 PM', '6:30 AM–9 PM', '6:30 AM–8 PM'],
+    ['Venetian', '10 AM–8 PM', '6:30 AM–5:30 PM', '6:30 AM–8 PM']], items: [
+    ['Bring government photo ID (passport). Pick up your own badge. Wear badge + lanyard everywhere, on shuttles and at re:Play.', 'faq'],
+    ['Hoodie/SWAG: Venetian L2 Hall C with your badge (Mon–Fri).', 'catalog'] ] },
+  { title: 'Getting around: shuttles, walking, monorail', icon: 'walk', items: [
+    ['<b>Plan rules used by this app:</b> 45 min between rooms in one property · 75 min between Caesars Palace / Caesars Forum / Venetian / Wynn · 90 min for anything with MGM. All of these include a 30-min early arrival.', ''],
+    ['<b>Caesars Forum ≠ Caesars Palace.</b> They\'re on opposite sides of the Strip; the walk goes through the LINQ (~20–25 min).', 'planner', true],
+    ['Venetian Expo ↔ Caesars Forum: covered bridge, ~10 min. Expo → Wynn sessions ~30 min on foot. Venetian → MGM 20–45 min by shuttle.', 'mandato'],
+    ['<b>Shuttles</b> (badge required): Sun 9:30 AM–8:30 PM limited · Mon 6 AM–9:15 PM · Tue/Wed 6 AM–8:30 PM · Thu 6 AM–5:45 PM, re:Play 6:15–11 PM · Fri 6:30 AM–1 PM. Stops & live times are in the <b>AWS Events app</b> only. Queue 15–20 min early.', 'agenda'],
+    ['<b>Monorail free with badge.</b> Stations: MGM Grand → Horseshoe/Paris → Flamingo/Caesars Palace → Harrah\'s/LINQ → LVCC → Westgate → SAHARA. Best way to MGM (no traffic). Closes at midnight Nov 29–Dec 2 and 1 AM Dec 3.', 'faq', true],
+    ['Anchor each half-day to one venue. Treat MGM as a half-day trip.', 'planner'] ] },
+  { title: 'What to pack & wear', icon: 'check', check: true, items: [
+    ['Two pairs of broken-in walking shoes (10+ miles/day)', 'apn'], ['Zip hoodie / light layer (cold session rooms); jacket for evenings (~6°C lows)', 'fractivo'],
+    ['Refillable water bottle (hydration stations on site)', 'apn'], ['Lip balm, lotion, eye drops, saline spray (very dry air)', 'fractivo'],
+    ['Power bank + cable', 'msm'], ['Laptop + charger for workshops/Jams', ''], ['Small day pack (stadium bag rules may apply)', '', true], ['Space for SWAG: half-empty suitcase or packable duffel', 'mandato'],
+    ['Throat lozenges, pain reliever, breath mints, sunglasses', 'fractivo'], ['Business cards or LinkedIn QR code', 'fractivo'],
+    ['Passport (valid for the trip) / NEXUS', 'gc'], ['Prescriptions in original labelled packaging + copy of the prescription', 'gc'], ['Travel medical insurance confirmed', 'gc'],
+    ['AWS Events app installed & logged in (Builder ID)', 'faq'], ['Offline maps of the Strip downloaded', ''] ] },
+  { title: 'Food, water & coffee', icon: 'info', items: [
+    ['Breakfast 7–9 AM (Mon–Fri) and lunch 11 AM–1 PM (Mon–Thu) included. Nearest to you: <b>Caesars Palace Pool Level, Julius 12</b>. Also Forum L1 Lower Plaza Tent, MGM L1 Marquee Ballroom, Venetian L1 Hall G, Wynn Lafite 7.', 'catalog'],
+    ['Grab a boxed lunch when switching venues. Snacks & coffee around 3 PM in session hallways.', 'mandato'],
+    ['Dinner is on you, unless you graze at the Mon Expo reception, the Tue/Wed receptions or re:Play. Eat before re:Play.', 'msm'],
+    ['Buy water/snacks at CVS/Walgreens, not the hotel shop. Drink water constantly.', 'reddit'] ] },
+  { title: 'Money, tips & fees (USD)', icon: 'info', items: [
+    ['Caesars Palace resort fee ≈ US$55/night + 13.38% tax (~$62). Check your folio; there\'s also an incidentals hold at check-in.', 'resort', true],
+    ['Sales tax 8.375% (Clark County).', 'tax'],
+    ['Tips: 18–20% restaurants/bars · $1–2 per drink · housekeeping $2–5/night · rideshare/taxi 15–20% · bell staff $2–5/bag. Carry ~$40–60 in small bills.', 'reddit'],
+    ['Casino ATMs charge ~$7–12 per withdrawal plus your Canadian bank fee. Use a no-FX-fee credit card.', 'atm', true],
+    ['Canadian cash isn\'t accepted. Declare if carrying more than US$10,000.', 'gc'] ] },
+  { title: 'Phone & data (Canada → US)', icon: 'info', items: [
+    ['US roaming day passes: Rogers ~$16/day, Bell ~$13/day, TELUS ~$16/day (charged only on days you use it). A US eSIM may be cheaper. Check your plan.', 'roam', true],
+    ['Conference Wi-Fi is usually strained; no 2026 SSID found. Your hotel resort fee includes in-room Wi-Fi (2 devices).', 'resort', true],
+    ['CBP can search devices at the border. Put your phone in airplane mode while crossing.', 'gc'] ] },
+  { title: 'Airport (LAS), taxis & rideshare', icon: 'walk', items: [
+    ['<b>Rideshare</b> T1: parking garage Level 2 (elevator near Door 2, cross the bridge, go right). T3: garage Valet Level (elevators near Doors 52/54/56).', 'lasRide'],
+    ['<b>Taxis</b>: T1 Doors 1–4, T3 near Door 52. Flat zone fares to the Strip ~$22.25–30.25 + tip. On a busy Sunday the taxi line usually beats rideshare.', 'taxiNV', true],
+    ['At Caesars Palace: rideshare is in the self-parking garage / lower valet area near the Forum Shops. Follow the "Rideshare" signs.', 'ride', true],
+    ['Venetian rideshare: parking ramp, Level 2. MGM: self-park garage, Level 1. When everything lets out, walk to a smaller hotel for pickup. Expect surge pricing.', 'fractivo'],
+    ['Cross the Strip only on pedestrian bridges/crosswalks. Leave extra time on Friday.', 'reddit'] ] },
+  { title: 'Canadian entry & return', icon: 'info', items: [
+    ['Canadian citizens: passport (valid for the stay) or NEXUS at kiosks. No visa. <b>Permanent residents may need a US visa.</b>', 'gc'],
+    ['<b>YVR has US preclearance:</b> you clear US customs in Vancouver before boarding, so allow extra time. You arrive at LAS as a domestic passenger.', 'cbp'],
+    ['CBP may ask your purpose (conference), hotel address, ties to Canada. Have your re:Invent confirmation & return flight handy.', 'gc'],
+    ['Don\'t bring cannabis across the border, even though it\'s legal in Nevada and Canada.', 'gc'],
+    ['Power outlets are the same as Canada (120 V, Type A/B). No adapter needed.', '', true],
+    ['Returning: declare purchases; keep receipts for electronics. CAD $800 exemption after 48h+.', '', true],
+    ['Emergencies: 911 · Canada Emergency Watch and Response Centre 1-888-949-9993 (24/7) · Consulate (Los Angeles district) 1-844-880-6519.', 'gc'] ] },
+  { title: 'Casino smoke, safety & health', icon: 'warn', items: [
+    ['Smoking is allowed on casino floors, and many indoor routes cross them. Route around gaming areas if it bothers you.', 'fractivo'],
+    ['Pickpocketing & card skimming happen. Use ATMs inside businesses and cover your PIN. Never leave a drink unattended.', 'gc'],
+    ['US healthcare is very expensive. Carry travel medical insurance.', 'gc'],
+    ['Reflection rooms (quiet/prayer) at the venues Sun–Fri.', 'catalog'] ] },
+  { title: 'Networking tips', icon: 'star', items: [
+    ['Under-book (~75%). Hallways, the Expo and the Builder Loft (Caesars Forum, Forum 120) are where connections happen.', 'fractivo'],
+    ['Talk to people in lines and at meal tables. 47% of 2025 attendees were first-timers.', 'faq'],
+    ['Bring sharp Strands / AgentCore / MCP / agent-observability questions to AWS Expo booths and the AWS Meetups / Connect Lounge.', 'apn'],
+    ['Booth badge scans share your contact details with vendors. Only let them scan if you\'re OK with that.', ''],
+    ['Pick 1–2 evening events a night. Write action-oriented notes daily.', 'plannerGuide'],
+    ['50% AWS Certification exam voucher in the portal, valid until Jan 31, 2027.', 'faq'] ] },
+  { title: 'Address cheat sheet', icon: 'pin', table: [['Place', 'Address', 'Map'],
+    ['Caesars Palace (hotel)', '3570 S Las Vegas Blvd, 89109', M('Caesars Palace, 3570 S Las Vegas Blvd, Las Vegas, NV 89109')],
+    ['Caesars Forum', '3911 Koval Ln, 89109', M('Caesars Forum, 3911 Koval Ln, Las Vegas, NV 89109')],
+    ['The Venetian', '3355 S Las Vegas Blvd, 89109', M('The Venetian Resort, 3355 S Las Vegas Blvd, Las Vegas, NV 89109')],
+    ['Venetian Expo', '201 Sands Ave, 89169', M('Venetian Expo, 201 Sands Ave, Las Vegas, NV 89169')],
+    ['Wynn / Encore', '3131 S Las Vegas Blvd, 89109', M('Wynn Las Vegas, 3131 S Las Vegas Blvd, Las Vegas, NV 89109')],
+    ['MGM Grand', '3799 S Las Vegas Blvd, 89109', M('MGM Grand, 3799 S Las Vegas Blvd, Las Vegas, NV 89109')],
+    ['Allegiant Stadium (5K, re:Play)', '3333 Al Davis Way, 89118', M('Allegiant Stadium, 3333 Al Davis Way, Las Vegas, NV 89118')],
+    ['AREA15 (AMPED)', '3215 S Rancho Dr, 89102', M('AREA15, 3215 S Rancho Dr, Las Vegas, NV 89102')],
+    ['Harry Reid Airport (LAS)', '5757 Wayne Newton Blvd, 89119', M('Harry Reid International Airport, Las Vegas')]],
+    items: [['Support: awsreinvent-support@amazon.com · App: "AWS Events" (iOS/Android)', 'faq']] },
+];

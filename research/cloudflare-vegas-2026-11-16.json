@@ -1,0 +1,24 @@
+{
+  "checked_on": "2026-11-16",
+  "timezone": "America/Los_Angeles",
+  "tz_note": "Cloudflare lists times as Pacific. December is PST (UTC-8).",
+  "sources": [
+    "https://www.cloudflare.com/events/vegas/",
+    "https://www.cloudflare.com/events/vegas/register/"
+  ],
+  "series": {
+    "name": "Region: Earth · Cloudflare in Las Vegas",
+    "when": "Dec 1–3, 2026",
+    "venue": "Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109",
+    "venue_source": "Official Google Maps directions link on the event page",
+    "after_dark_venue": "Brooklyn Bowl, Las Vegas (street address not listed on Cloudflare's event pages)",
+    "registration": "Workshops and After Dark require registration. Workshop space is limited; Cloudflare reviews every registration and emails to confirm. Expert Bar and happy hours take walk-ins. Meetings can be requested on the same form; exact time is confirmed by email. Specific meeting windows were not visible in the static registration HTML (only a Yes/No 'Would you like to book a meeting?')."
+  },
+  "unknowns": [
+    "Architecture Workshops 1–4 have no topical abstracts beyond the numbered titles.",
+    "Brooklyn Bowl street address was not listed.",
+    "No numeric capacity figures were published.",
+    "Wellness Zone hours and registration rules were not listed.",
+    "Meeting time windows were not listed in the static registration page HTML."
+  ]
+}

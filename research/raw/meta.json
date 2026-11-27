@@ -1,0 +1,78 @@
+{
+  "event": "AWS re:Invent 2026",
+  "lastUpdated": "2026-11-02T14:06:04Z",
+  "totalSessions": 2414,
+  "scheduledTimeSlots": 2414,
+  "campuses": {
+    "MGM Grand Campus": 684,
+    "Wynn Campus": 588,
+    "Caesars Campus": 783,
+    "Venetian Campus": 331,
+    "Allegiant Stadium Campus": 3,
+    "Various Locations Campus": 25
+  },
+  "venues": {
+    "MGM Grand": 684,
+    "Wynn/Encore": 587,
+    "Caesars Palace": 380,
+    "Caesars Forum": 403,
+    "Venetian": 331,
+    "Allegiant Stadium": 3,
+    "Various Locations": 25,
+    "Tableau (located in Wynn)": 1
+  },
+  "levels": {
+    "300 \u2013 Advanced": 1347,
+    "200 \u2013 Intermediate": 365,
+    "100 \u2013 Foundational": 96,
+    "Unspecified": 8,
+    "400 \u2013 Expert": 416,
+    "No Level": 133,
+    "500 \u2013 Distinguished": 49
+  },
+  "sessionTypes": {
+    "Chalk talk": 690,
+    "Breakout session": 526,
+    "Lightning talk": 242,
+    "Gamified learning": 35,
+    "Builders' session": 257,
+    "Workshop": 302,
+    "Code talk": 127,
+    "Bootcamp": 26,
+    "Featured experience": 89,
+    "Expo": 23,
+    "Lab": 45,
+    "Exam prep": 10,
+    "Mainstage": 16,
+    "Event service": 21,
+    "Keynote": 5
+  },
+  "days": {
+    "Monday": 623,
+    "Wednesday": 657,
+    "Tuesday": 479,
+    "Thursday": 586,
+    "Friday": 61,
+    "Sunday": 8
+  },
+  "topics": [
+    "Analytics",
+    "Application Integration",
+    "Architecture",
+    "Artificial Intelligence",
+    "Business Agents",
+    "Cloud Operations",
+    "Compute",
+    "Containers",
+    "Databases",
+    "Developer Tools",
+    "Hybrid Cloud & Multicloud",
+    "Industry Solutions",
+    "Migration & Modernization",
+    "Networking & Content Delivery",
+    "Open Source",
+    "Security & Identity",
+    "Serverless",
+    "Storage"
+  ]
+}

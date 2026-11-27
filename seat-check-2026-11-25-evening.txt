@@ -1,0 +1,15 @@
+Seat check Wed Nov 25 2026 ~6:25 PM PT (UTC-7 box time 6:23 PM at start)
+LOGIN: signed in ("Welcome to your attendee portal, Abraham"); no sign-in page.
+DASHBOARD: "You have an invitation waiting" (ancillary invitation); Hotel Caesars Palace, status Modified; "Reserved seating is open"; "Reserved seating is optional and walk-up seats are available onsite." No session-specific walk-up text.
+PRIORITY
+A) AIM416-R Wed Dec 2 3:30-5:30 PM MGM Grand L3 Premier 313: card "Full". Not reserved.
+B) OPN304-R1 Thu Dec 3 3-5 PM Wynn/Encore L1 Brahms 4: "Full". Not reserved.
+C) AIM401-R Mon Nov 30 8:30-9:30 AM MGM Grand L3 Chairman's 363: "Unreserve a seat" = still reserved (untouched).
+ALTERNATES/SIBLINGS (all "Full" on cards, none reserved)
+AIM416-R1 Thu Dec 3 12:30-2:30 PM MGM Grand L1 Grand 118
+OPN304-R Wed Dec 2 12:30-2:30 PM Caesars Forum 101
+OPN307-R1 Thu Dec 3 3-5 PM MGM Grand 120; OPN307-R Wed Dec 2 12:30-2:30 Caesars Forum Academy 412
+DAT416-R Mon Nov 30 8-10 AM MGM Grand 120; DAT416-R1 Wed Dec 2 8-10 AM MGM Terrace 153
+CON320-R Wed Dec 2 3:30-5:30 Caesars Forum Academy 412; CON320-R1 Thu Dec 3 3:30-5:30 MGM Grand 118
+AIM401-R1 Wed Dec 2 1:30-2:30 PM Wynn/Encore Cristal 2: Full
+No open buttons so no sessions opened, no modals. No held seats changed. No errors/proxy issues; catalog loaded after waiting.

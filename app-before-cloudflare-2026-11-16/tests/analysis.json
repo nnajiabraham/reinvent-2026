@@ -1,0 +1,662 @@
+{
+ "counts": {
+  "reserved": 8,
+  "planned": 2,
+  "skipped": 1,
+  "walkin": 4,
+  "wishlist": 1,
+  "social": 17,
+  "partner": 18,
+  "info": 20
+ },
+ "conflicts": {
+  "dvt337-r1": [
+   "selected-stripe-at-reinvent2026"
+  ],
+  "stg332-r": [
+   "aws009"
+  ],
+  "aim401-r": [
+   "selected-stripe-at-reinvent2026"
+  ],
+  "aim416-r1": [
+   "selected-n68xcyez"
+  ],
+  "aws009": [
+   "stg332-r"
+  ],
+  "act055-s": [
+   "p-render-mastra",
+   "p-opsguru-dinner",
+   "selected-goslojhx"
+  ],
+  "act057-s": [
+   "selected-n68xcyez",
+   "amped"
+  ],
+  "act058-s": [
+   "selected-n68xcyez",
+   "amped"
+  ],
+  "act015": [
+   "selected-n68xcyez",
+   "amped"
+  ],
+  "act002": [
+   "amped"
+  ],
+  "act005": [
+   "amped"
+  ],
+  "p-resolveai": [
+   "selected-stripe-at-reinvent2026",
+   "dvt337-r1"
+  ],
+  "p-dd-welcome": [
+   "aws009"
+  ],
+  "p-render-mastra": [
+   "act055-s",
+   "p-opsguru-dinner",
+   "selected-goslojhx"
+  ],
+  "p-valkey": [
+   "act055-s",
+   "p-render-mastra",
+   "p-opsguru-dinner",
+   "selected-goslojhx"
+  ],
+  "p-hud-sphere": [
+   "act055-s",
+   "p-render-mastra",
+   "p-opsguru-dinner",
+   "selected-goslojhx"
+  ],
+  "p-dd-offleash": [
+   "act055-s",
+   "p-render-mastra",
+   "p-opsguru-dinner",
+   "selected-goslojhx"
+  ],
+  "p-cognition": [
+   "aim416-r1",
+   "selected-n68xcyez",
+   "amped"
+  ],
+  "p-duckbill": [
+   "amped"
+  ],
+  "p-1pw-agents": [
+   "amped"
+  ],
+  "p-elastic-preplay": [
+   "opn304-r1"
+  ],
+  "selected-n68xcyez": [
+   "aim416-r1"
+  ],
+  "selected-goslojhx": [
+   "act055-s",
+   "p-render-mastra",
+   "p-opsguru-dinner"
+  ],
+  "selected-stripe-at-reinvent2026": [
+   "aim401-r",
+   "dvt337-r1"
+  ],
+  "p-opsguru-dinner": [
+   "act055-s",
+   "p-render-mastra",
+   "selected-goslojhx"
+  ]
+ },
+ "legs": [
+  {
+   "from": "selected-stripe-at-reinvent2026",
+   "to": "aim401-r",
+   "gap": -330,
+   "need": 90,
+   "label": "involves MGM Grand",
+   "est": false,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "aim401-r",
+   "to": "dvt337-r1",
+   "gap": 240,
+   "need": 45,
+   "label": "same property",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "dvt337-r1",
+   "to": "stg332-r",
+   "gap": 90,
+   "need": 45,
+   "label": "same property",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "stg332-r",
+   "to": "aws009",
+   "gap": -60,
+   "need": 90,
+   "label": "involves MGM Grand",
+   "est": false,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "key002",
+   "to": "opn309",
+   "gap": 240,
+   "need": 75,
+   "label": "between campus properties",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "opn309",
+   "to": "act055-s",
+   "gap": 150,
+   "need": 75,
+   "label": "between campus properties",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "act055-s",
+   "to": "p-render-mastra",
+   "gap": -120,
+   "need": 75,
+   "label": "between campus properties",
+   "est": false,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "p-render-mastra",
+   "to": "p-opsguru-dinner",
+   "gap": -180,
+   "need": 60,
+   "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+   "est": true,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "p-opsguru-dinner",
+   "to": "selected-goslojhx",
+   "gap": -90,
+   "need": 60,
+   "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+   "est": true,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "key003",
+   "to": "aim407-r1",
+   "gap": 210,
+   "need": 90,
+   "label": "involves MGM Grand",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "aim407-r1",
+   "to": "aim416-r1",
+   "gap": 60,
+   "need": 45,
+   "label": "same property",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "aim416-r1",
+   "to": "selected-n68xcyez",
+   "gap": -30,
+   "need": 90,
+   "label": "involves MGM Grand",
+   "est": false,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "selected-n68xcyez",
+   "to": "amped",
+   "gap": 0,
+   "need": 60,
+   "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+   "est": true,
+   "ok": false,
+   "overlap": false
+  },
+  {
+   "from": "sec343",
+   "to": "opn304-r1",
+   "gap": 120,
+   "need": 45,
+   "label": "same property",
+   "est": false,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "opn304-r1",
+   "to": "act066",
+   "gap": 90,
+   "need": 60,
+   "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+   "est": true,
+   "ok": true,
+   "overlap": false
+  }
+ ],
+ "feas": {
+  "key005": [
+   {
+    "dir": "to",
+    "other": "sec343",
+    "gap": 120,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "ind329-r": [
+   {
+    "dir": "to",
+    "other": "sec343",
+    "gap": 90,
+    "need": 45,
+    "ok": true,
+    "label": "same property",
+    "est": false
+   }
+  ],
+  "key001": [
+   {
+    "dir": "from",
+    "other": "aws009",
+    "gap": 30,
+    "need": 45,
+    "ok": false,
+    "label": "same property",
+    "est": false
+   }
+  ],
+  "act057-s": [
+   {
+    "dir": "from",
+    "other": "aim416-r1",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "act058-s": [
+   {
+    "dir": "from",
+    "other": "aim416-r1",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "act015": [
+   {
+    "dir": "from",
+    "other": "aim416-r1",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "act002": [
+   {
+    "dir": "from",
+    "other": "selected-n68xcyez",
+    "gap": 0,
+    "need": 45,
+    "ok": false,
+    "label": "same property",
+    "est": false
+   }
+  ],
+  "act005": [
+   {
+    "dir": "from",
+    "other": "selected-n68xcyez",
+    "gap": 0,
+    "need": 45,
+    "ok": false,
+    "label": "same property",
+    "est": false
+   }
+  ],
+  "act053": [
+   {
+    "dir": "to",
+    "other": "key003",
+    "gap": 0,
+    "need": 60,
+    "ok": false,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "p-resolveai": [
+   {
+    "dir": "from",
+    "other": "aim401-r",
+    "gap": 210,
+    "need": 90,
+    "ok": true,
+    "label": "involves MGM Grand",
+    "est": false
+   },
+   {
+    "dir": "to",
+    "other": "stg332-r",
+    "gap": 0,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "p-dd-welcome": [
+   {
+    "dir": "from",
+    "other": "stg332-r",
+    "gap": 60,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "p-dd-agents": [
+   {
+    "dir": "to",
+    "other": "key002",
+    "gap": 5,
+    "need": 45,
+    "ok": false,
+    "label": "same property",
+    "est": false
+   }
+  ],
+  "p-valkey": [
+   {
+    "dir": "from",
+    "other": "opn309",
+    "gap": 150,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "p-hud-sphere": [
+   {
+    "dir": "from",
+    "other": "opn309",
+    "gap": 180,
+    "need": 60,
+    "ok": true,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "p-dd-offleash": [
+   {
+    "dir": "from",
+    "other": "opn309",
+    "gap": 210,
+    "need": 60,
+    "ok": true,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "p-clickhouse": [
+   {
+    "dir": "from",
+    "other": "selected-goslojhx",
+    "gap": 30,
+    "need": 75,
+    "ok": false,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "p-cognition": [
+   {
+    "dir": "from",
+    "other": "aim407-r1",
+    "gap": 150,
+    "need": 90,
+    "ok": true,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "p-duckbill": [
+   {
+    "dir": "from",
+    "other": "selected-n68xcyez",
+    "gap": 0,
+    "need": 60,
+    "ok": false,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "p-1pw-agents": [
+   {
+    "dir": "from",
+    "other": "selected-n68xcyez",
+    "gap": 0,
+    "need": 75,
+    "ok": false,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "p-elastic-preplay": [
+   {
+    "dir": "from",
+    "other": "sec343",
+    "gap": 180,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   },
+   {
+    "dir": "to",
+    "other": "act066",
+    "gap": 60,
+    "need": 60,
+    "ok": true,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "i-badge-las": [],
+  "i-badge-ven": [],
+  "i-kickoff": [],
+  "i-hackathon": [],
+  "i-swag": [
+   {
+    "dir": "from",
+    "other": "aim401-r",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "i-5k-desk": [
+   {
+    "dir": "from",
+    "other": "aim401-r",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "i-bfast-Mon": [
+   {
+    "dir": "to",
+    "other": "dvt337-r1",
+    "gap": 270,
+    "need": 90,
+    "ok": true,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "i-lunch-Mon": [
+   {
+    "dir": "from",
+    "other": "aim401-r",
+    "gap": 90,
+    "need": 90,
+    "ok": true,
+    "label": "involves MGM Grand",
+    "est": false
+   },
+   {
+    "dir": "to",
+    "other": "dvt337-r1",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "i-bfast-Tue": [
+   {
+    "dir": "to",
+    "other": "opn309",
+    "gap": 330,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "i-lunch-Tue": [
+   {
+    "dir": "from",
+    "other": "key002",
+    "gap": 30,
+    "need": 75,
+    "ok": false,
+    "label": "between campus properties",
+    "est": false
+   },
+   {
+    "dir": "to",
+    "other": "opn309",
+    "gap": 90,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "i-bfast-Wed": [
+   {
+    "dir": "to",
+    "other": "aim407-r1",
+    "gap": 270,
+    "need": 90,
+    "ok": true,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "i-lunch-Wed": [
+   {
+    "dir": "from",
+    "other": "key003",
+    "gap": 60,
+    "need": 75,
+    "ok": false,
+    "label": "between campus properties",
+    "est": false
+   },
+   {
+    "dir": "to",
+    "other": "aim407-r1",
+    "gap": 30,
+    "need": 90,
+    "ok": false,
+    "label": "involves MGM Grand",
+    "est": false
+   }
+  ],
+  "i-bfast-Thu": [
+   {
+    "dir": "to",
+    "other": "sec343",
+    "gap": 180,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "i-lunch-Thu": [
+   {
+    "dir": "to",
+    "other": "opn304-r1",
+    "gap": 120,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "i-bfast-Fri": [],
+  "i-byteclub": [],
+  "i-loft": [],
+  "i-merch": [],
+  "i-replay-shuttle": [
+   {
+    "dir": "from",
+    "other": "opn304-r1",
+    "gap": 75,
+    "need": 60,
+    "ok": true,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "i-fri-end": []
+ }
+}

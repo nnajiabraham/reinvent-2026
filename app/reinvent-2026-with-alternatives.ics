@@ -811,17 +811,18 @@ LOCATION:Venetian\, Delmonico Steakhouse\, Palazzo Restaurant Row\, 3355 S
 DESCRIPTION:Status: Evening/Social (prospective) ★ Abraham's pick\nCode: 
  ACT055-S · Featured experience\nRoom: Delmonico Steakhouse\, Palazzo Rest
  aurant Row\nOfficial re:Invent event. No reservation\; walk up with your b
- adge.\nAlternatives: ACT001 Trivia Night with Jeff Barr (12-01 7 PM)\; ACT
- 056-S Networking Reception at Flight Club\, sponsored by AMD (12-01 6 PM)\
- ; ACT054-S Networking Reception at Canonita\, sponsored by CodeRabbit (12-
- 01 6 PM)\; ACT006 Game Night (12-01 6:30 PM)\; ACT007 Dungeons and Dragons
- : Minature Mixer (12-01 6:30 PM)\; AWS re:Invent Pit Stop (12-01 6 PM)\n\n
- Join us at Delmonico in the Palazzo\, Restaurant Row for a networking rece
- ption sponsored by NVIDIA! Stop by to pick up a patch and connect with spo
- nsors and peers over food and drinks.\n\nAddress: 3355 S Las Vegas Blvd\, 
- Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query
- =Venetian%2C%203355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089
- 109\nSource: https://stephenford.org/reinvent-2026-finder/
+ adge.\nAlternatives: Tokens & Tempura: Happy Hour with Fireworks (12-01 5 
+ PM)\; ACT001 Trivia Night with Jeff Barr (12-01 7 PM)\; ACT056-S Networkin
+ g Reception at Flight Club\, sponsored by AMD (12-01 6 PM)\; ACT054-S Netw
+ orking Reception at Canonita\, sponsored by CodeRabbit (12-01 6 PM)\; ACT0
+ 06 Game Night (12-01 6:30 PM)\; ACT007 Dungeons and Dragons: Minature Mixe
+ r (12-01 6:30 PM)\; AWS re:Invent Pit Stop (12-01 6 PM)\n\nJoin us at Delm
+ onico in the Palazzo\, Restaurant Row for a networking reception sponsored
+  by NVIDIA! Stop by to pick up a patch and connect with sponsors and peers
+  over food and drinks.\n\nAddress: 3355 S Las Vegas Blvd\, Las Vegas\, NV 
+ 89109\nMap: https://www.google.com/maps/search/?api=1&query=Venetian%2C%20
+ 3355%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: ht
+ tps://stephenford.org/reinvent-2026-finder/
 URL:https://stephenford.org/reinvent-2026-finder/
 CATEGORIES:re:Invent 2026,Evening/Social (prospective),Social
 STATUS:TENTATIVE
@@ -1631,6 +1632,68 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-p-fireworks-tempura@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261201T170000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+SUMMARY:[Tech tweeter] Tokens & Tempura: Happy Hour with Fireworks [alterna
+ tive]
+LOCATION:Venetian\, SUSHISAMBA\, The Venetian Resort 2nd Level\, 3327 S Las
+  Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Cool tech tweeter leaders\nSource tweet: https://x.com/techgirl
+ 1908/status/2126385348653494401\nStatus: Pending host approval\nRoom: SUSH
+ ISAMBA\, The Venetian Resort 2nd Level\nAlternative to: ACT055-S Networkin
+ g Reception at Delmonico\, sponsored by NVIDIA (Tue evening)\nRSVP: https:
+ //luma.com/fireworks-qe9y (Pending host approval)\n\nHappy Hour with Firew
+ orks\, with NVIDIA. Listed by Angie Jones (@techgirl1908). Free on Luma\; 
+ host approval required. Overlaps AWS re:Invent Pit Stop (F1 Arcade\, 6–9
+  PM)\, the OpsGuru & AWS dinner at Scarpetta (6–8 PM)\, and the Coder & 
+ Together AI after party (6:30–8:30 PM)\, which stay on the main calendar
+ . Slotted as a top alternative for Tuesday evening so it can be swapped in
+  on the day.\nRequest submitted Nov 28\, 2026 with nnajiabraham@gmail.com\
+ , company PolicyMe. Awaiting host approval.\nSource tweet: https://x.com/t
+ echgirl1908/status/2126385348653494401\n\nAddress: 3327 S Las Vegas Blvd\,
+  Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&quer
+ y=SUSHISAMBA%2C%20The%20Venetian%20Resort%2C%203327%20S%20Las%20Vegas%20Bl
+ vd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://luma.com/fireworks-qe
+ 9y
+URL:https://luma.com/fireworks-qe9y
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party,Cool tech tweeter leaders
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-p-fireworks-afterparty@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T193000
+DTEND;TZID=America/Los_Angeles:20261202T233000
+SUMMARY:[Tech tweeter] The Afterparty [alternative]
+LOCATION:Allē Lounge on 66\, 111 Resorts World Ave\, Las Vegas\, NV 89109
+DESCRIPTION:Cool tech tweeter leaders\nSource tweet: https://x.com/techgirl
+ 1908/status/2126385348653494401\nStatus: Pending host approval\nRoom: All
+ ē Lounge on 66\nAlternative to: AMPED AMPED: A Startup + Industry Event (
+ Wed evening)\nRSVP: https://luma.com/fireworks-4r1z (Pending host approval
+ )\n\nThe Afterparty hosted by Fireworks and Vercel. Listed by Angie Jones 
+ (@techgirl1908). Free on Luma\; host approval required. Overlaps AMPED (7:
+ 00–10:30 PM at AREA15)\, which stays reserved and locked and is not in t
+ his swap group\, plus other Wednesday evening socials. Slotted as a top al
+ ternative for Wednesday evening so it can be swapped in on the day without
+  changing AMPED.\nRequest submitted Nov 28\, 2026 with nnajiabraham@gmail.
+ com\, company PolicyMe. Awaiting host approval.\nSource tweet: https://x.c
+ om/techgirl1908/status/2126385348653494401\n\nAddress: 111 Resorts World A
+ ve\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&
+ query=All%C4%93%20Lounge%20on%2066%2C%20111%20Resorts%20World%20Ave%2C%20L
+ as%20Vegas%2C%20NV%2089109\nSource: https://luma.com/fireworks-4r1z
+URL:https://luma.com/fireworks-4r1z
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party,Cool tech tweeter leaders
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-selected-n68xcyez@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261202T170000
@@ -1686,30 +1749,31 @@ UID:reinvent2026-selected-goslojhx@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261201T183000
 DTEND;TZID=America/Los_Angeles:20261201T203000
-SUMMARY:★ re:Invent After Party with Coder & Together AI [RSVP needed]
+SUMMARY:★ re:Invent After Party with Coder & Together AI [pending host ap
+ proval]
 LOCATION:Venetian\, SUSHISAMBA Las Vegas\, SUSHISAMBA Las Vegas\, Venetian 
  Resort 2nd Level\, 3327 S Las Vegas Blvd\, Las Vegas\, NV 89109\, USA
-DESCRIPTION:Status: Not registered — awaiting details ★ Abraham's pick\
- nRoom: SUSHISAMBA Las Vegas\nRSVP: https://luma.com/goslojhx (Not register
- ed — awaiting details · free\; host approval required after submission)
- \n\nNOTE: re:Invent badge and registration is required to attend\nCoder an
- d Together AI customers\, partners\, and connections are invited to take a
-  break from the conference rush and join us for an after-hours hangout at 
- SushiSAMBA in the Venetian. We’re gathering on the second level for a fu
- n\, easygoing evening with good conversation\, and a lively Vegas atmosphe
- re. If you want a chance to unwind and enjoy a standout spot on the Strip\
- , this is a great place to do it.\nTogether AI delivers fast\, cost-effici
- ent inference and fine-tuning for open-source models\, and Coder gives dev
- elopers and AI coding agents secure\, self-hosted workspaces to put those 
- models to work\, so enterprises get model choice and performance without l
- osing governance over their code and data.\nSpace is limited\, register to
-  attend.\nNot registered — awaiting details\; no RSVP submitted or confi
- rmed. Host details checked Nov 8\, 2026.\n\nAddress: SUSHISAMBA Las Vegas\
- , Venetian Resort 2nd Level\, 3327 S Las Vegas Blvd\, Las Vegas\, NV 89109
- \, USA\nMap: https://www.google.com/maps/search/?api=1&query=Venetian%2C%2
- 0SUSHISAMBA%20Las%20Vegas%2C%20Venetian%20Resort%202nd%20Level%2C%203327%2
- 0S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109%2C%20USA\nSource:
-  https://luma.com/goslojhx
+DESCRIPTION:Status: Request submitted · pending host approval ★ Abraham'
+ s pick\nRoom: SUSHISAMBA Las Vegas\nRSVP: https://luma.com/goslojhx (Reque
+ st submitted · pending host approval)\n\nNOTE: re:Invent badge and regist
+ ration is required to attend\nCoder and Together AI customers\, partners\,
+  and connections are invited to take a break from the conference rush and 
+ join us for an after-hours hangout at SushiSAMBA in the Venetian. We’re 
+ gathering on the second level for a fun\, easygoing evening with good conv
+ ersation\, and a lively Vegas atmosphere. If you want a chance to unwind a
+ nd enjoy a standout spot on the Strip\, this is a great place to do it.\nT
+ ogether AI delivers fast\, cost-efficient inference and fine-tuning for op
+ en-source models\, and Coder gives developers and AI coding agents secure\
+ , self-hosted workspaces to put those models to work\, so enterprises get 
+ model choice and performance without losing governance over their code and
+  data.\nSpace is limited\, register to attend.\nThank you. Your request ha
+ s been submitted. We’ll let you know if the host approves your registrat
+ ion.\nNot confirmed: awaiting host approval.\n\nAddress: SUSHISAMBA Las Ve
+ gas\, Venetian Resort 2nd Level\, 3327 S Las Vegas Blvd\, Las Vegas\, NV 8
+ 9109\, USA\nMap: https://www.google.com/maps/search/?api=1&query=Venetian%
+ 2C%20SUSHISAMBA%20Las%20Vegas%2C%20Venetian%20Resort%202nd%20Level%2C%2033
+ 27%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109%2C%20USA\nSou
+ rce: https://luma.com/goslojhx
 URL:https://luma.com/goslojhx
 CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
  er party

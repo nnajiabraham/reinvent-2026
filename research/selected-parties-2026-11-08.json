@@ -226,7 +226,7 @@
       },
       "description": "NOTE: re:Invent badge and registration is required to attend\nCoder and Together AI customers, partners, and connections are invited to take a break from the conference rush and join us for an after-hours hangout at SushiSAMBA in the Venetian. We\u2019re gathering on the second level for a fun, easygoing evening with good conversation, and a lively Vegas atmosphere. If you want a chance to unwind and enjoy a standout spot on the Strip, this is a great place to do it.\nTogether AI delivers fast, cost-efficient inference and fine-tuning for open-source models, and Coder gives developers and AI coding agents secure, self-hosted workspaces to put those models to work, so enterprises get model choice and performance without losing governance over their code and data.\nSpace is limited, register to attend.",
       "registration_state": "open_free approval_required",
-      "registration_status": "Not registered \u2014 awaiting details",
+      "registration_status": "Pending Approval",
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -283,7 +283,11 @@
       "live_checked_at": "2026-11-14T08:12-07:00",
       "registration_availability": "open",
       "sold_out": false,
-      "live_note": "Morning recheck: still open; 478 guests; spots_remaining null in API; not near capacity; still awaiting details (company, title)"
+      "live_note": "Morning recheck: still open; 478 guests; spots_remaining null in API; not near capacity; still awaiting details (company, title)",
+      "submission_verified": true,
+      "registration_confirmation": "Thank you. Your request has been submitted. We\u2019ll let you know if the host approves your registration.",
+      "registration_evidence": "Submitted Nov 28, 2026 with nnajiabraham@gmail.com, company PolicyMe; job title Senior Software Engineer.",
+      "registration_submitted_on": "2026-11-28"
     },
     {
       "url": "https://stripe.events/stripe-at-reinvent2026",

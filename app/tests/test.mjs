@@ -69,13 +69,14 @@ const registeredParts = parts.filter(e => /\[registered\]/.test(sum(e)));
 const pendingParts = parts.filter(e => /pending host approval/.test(sum(e)));
 const neededParts = parts.filter(e => /RSVP needed/.test(sum(e)));
 ok(neededParts.length && neededParts.every(e => e.props.includes('STATUS:TENTATIVE') && !e.props.includes('STATUS:CONFIRMED')), 'unregistered partner parties TENTATIVE + [RSVP needed]');
-ok(pendingParts.length === 1 && pendingParts.every(e => e.props.includes('STATUS:TENTATIVE')), 'Pit Stop remains pending host approval, not confirmed');
+ok(pendingParts.length === 2 && pendingParts.every(e => e.props.includes('STATUS:TENTATIVE')), 'Pit Stop and Coder remain pending host approval, not confirmed');
+  ok(pendingParts.every(e => /p-render-mastra|selected-goslojhx/.test(e.props.find(l => l.startsWith('UID:')) || '')), 'pending-in-all.ics events are Pit Stop and Coder');
 ok(registeredParts.length === 1 && registeredParts.every(e => /p-opsguru-dinner/.test(e.props.find(l => l.startsWith('UID:')) || '') && e.props.includes('STATUS:CONFIRMED')), 'OpsGuru dinner is the only confirmed partner event');
 const wl = evs.filter(e => /\[wishlist\]/.test(sum(e)));
 ok(wl.length && wl.every(e => e.props.includes('STATUS:TENTATIVE') && e.props.includes('TRANSP:TRANSPARENT') && !sum(e).includes('✓')), 'wishlist tentative/transparent, no ✓');
 console.log('  VEVENTs in all.ics:', evs.length);
 const uidOf = e => (e.props.find(l => l.startsWith('UID:')) || '').slice(4);
-const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'p-housekube', 'opn307-r1', 'p-redis-arena', 'act017'];
+const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'p-housekube', 'opn307-r1', 'p-redis-arena', 'act017', 'p-fireworks-tempura', 'p-fireworks-afterparty'];
 const uidsAll = new Set(evs.map(uidOf));
 ok(ALTS.every(id => !uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: alternatives excluded (main picks only)');
 ok(['act055-s', 'aim401-r', 'aws009', 'aim416-r1', 'opn304-r1', 'act066', 'amped'].every(id => uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: main picks present');
@@ -124,6 +125,8 @@ for (const c of ['AIM416-R1', 'OPN304-R1', 'OPN307-R1', 'DAT416-R']) ok(E.find(e
 const GRP = JSON.parse(html.match(/window\.__GROUPS__=(.*?);window\.__PARTIES__/s)[1]);
 const PT = JSON.parse(html.match(/window\.__PARTIES__=(.*?);window\.__BUILT__/s)[1]);
 ok(GRP['g-tue-eve'].primary === 'act055-s' && GRP['g-tue-eve'].members.includes('act001'), 'Tue group: NVIDIA main, Trivia alternative');
+ok(GRP['g-tue-eve'].members[1] === 'p-fireworks-tempura', 'Tue group: Tokens & Tempura is the top alternative');
+ok(GRP['g-wed-eve'] && GRP['g-wed-eve'].anchor === 'amped' && GRP['g-wed-eve'].members.join() === 'p-fireworks-afterparty' && !GRP['g-wed-eve'].members.includes('amped'), 'Wed evening: Afterparty is an alternative; AMPED is the anchor, not a member');
 ok(GRP['g-wed-pm'].primary === 'aim416-r1' && GRP['g-wed-pm'].members.includes('aws010'), 'Wed group: AIM416-R1 ⇄ Expo Happy Hour');
 ok(GRP['g-mon-am'].members.join() === 'aim401-r,dat416-r' && GRP['g-thu-pm'].members.includes('opn307-r1') && GRP['g-thu-pm'].members.includes('p-redis-arena') && GRP['g-thu-eve'].members.includes('act017') && GRP['g-mon-eve'].members.includes('p-housekube'), 'Mon/Thu groups seeded');
 ok(!Object.values(GRP).some(g => g.members.includes('amped')), 'AMPED in no swap group');
@@ -150,7 +153,7 @@ const css = fs.readFileSync(D + '/src/app.css', 'utf8');
 const pairs = [['#1f1f1f', '#F6BF26', 'text on banana'], ['#8a6500', '#ffffff', 'banana-deep on white'], ['#8a6500', '#f7f6f2', 'banana-deep on light bg'], ['#F6BF26', '#121212', 'banana on dark bg']];
 const vars = (blk) => Object.fromEntries([...blk.matchAll(/--([\w-]+):\s*(#[0-9a-fA-F]{6})/g)].map(x => [x[1], x[2]]));
 const light = vars(css.split('\n').slice(0, 3).join('\n'));
-pairs.push(['#b3261e', '#ffffff', 'danger on white'], ['#ff8a80', '#1b1c1f', 'danger on dark surface'], ['#1f1f1f', '#FDF0C2', 'text on banana-tint'], ['#1f1f1f', '#eceae4', 'text on info-bg']);
+pairs.push(['#b3261e', '#ffffff', 'danger on white'], ['#ff8a80', '#1b1c1f', 'danger on dark surface'], ['#1f1f1f', '#FDF0C2', 'text on banana-tint'], ['#1f1f1f', '#eceae4', 'text on info-bg'], ['#8a104e', '#fce4f0', 'tech-tweeter badge text on bg'], ['#6e0d3e', '#f8d7e8', 'tech-tweeter card text on bg']);
 if (light.text && light.bg) pairs.push([light.text, light.bg, 'light text/bg']);
 if (light.muted && light.bg) pairs.push([light.muted, light.bg, 'light muted/bg']);
 if (light.muted && light.surface) pairs.push([light.muted, light.surface, 'light muted/surface']);
@@ -243,7 +246,12 @@ else {
     await b.eval(`document.querySelector('[data-close]').click(); document.querySelector('.altbar .chip').click()`); await W(200);
     ok(await b.eval(`!!document.querySelector('.ev.ghost[data-id="act001"]') || [].some.call(document.querySelectorAll('.ev.more'), function(m){return m.dataset.more.indexOf('act001')>=0})`) && await b.eval(`__RI_APP__.ui.showAlts && (document.querySelectorAll('.ev.ghost').length>0 || document.querySelectorAll('.ev.more').length>0)`), 'toggle shows alternatives ghosted on grid');
     await b.shot(D + '/shots/mobile-alts-on-grid.png');
-    await b.eval(`document.querySelector('.altbar .chip').click()`); await W(150);
+    ok(await b.eval(`!!document.querySelector('.ev.ghost[data-id="p-fireworks-tempura"]') || [].some.call(document.querySelectorAll('.ev.more'), function(m){return (m.dataset.more||'').indexOf('p-fireworks-tempura')>=0})`), 'Tokens & Tempura appears as an alternative on the Tue grid');
+    await b.eval(`__RI_APP__.openEvent('p-fireworks-tempura')`); await W(200);
+    ok(await b.eval(`/Cool tech tweeter leaders/.test(document.querySelector('#sheet').innerText) && /\[Tech tweeter\]/.test(document.querySelector('#sheetTitle').innerText) && !!document.querySelector('#sheet .badge.source-tweeter')`), 'Tokens & Tempura sheet shows Cool tech tweeter leaders badge');
+    ok(await b.eval(`/Pending host approval/.test(document.querySelector('#sheet').innerText) && !!document.querySelector('#sheet [data-swap="g-tue-eve|p-fireworks-tempura"]')`), 'Tokens & Tempura can be swapped in as main; status is pending host approval');
+    await b.shot(D + '/shots/mobile-tech-tweeter-badge.png');
+    await b.eval(`document.querySelector('[data-close]').click(); document.querySelector('.altbar .chip').click()`); await W(150);
     // Wed: AIM416-R1 ⇄ Happy Hour
     await b.eval(`__RI_APP__.openEvent('aim416-r1')`); await W(200);
     ok(await b.eval(`!!document.querySelector('#sheet .alts [data-open="aws010"]') && /AMPED/.test(document.querySelector('#sheet .alts').innerText)`), 'AIM416-R1 shows Expo Happy Hour alternative + AMPED note');
@@ -317,7 +325,7 @@ else {
 }
 const oldEvents = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/app-before-selected-parties-2026-11-08/data.json', 'utf8'));
 for (const old of oldEvents.filter(e => e.status === 'reserved')) { const now = E.find(e => e.id === old.id); ok(now && now.status === old.status && now.start === old.start && now.end === old.end, 'held event preserved: ' + old.id); }
-for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : e.rsvp === 'https://luma.com/ul0tgyw9' ? 'Pending Approval' : 'Not registered — awaiting details';
+for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : (e.rsvp === 'https://luma.com/ul0tgyw9' || (e.rsvp || '').includes('goslojhx')) ? 'Pending Approval' : 'Not registered — awaiting details';
   ok(e.registrationStatus === expectedReg, 'selected RSVP accurate: ' + e.id); }
 
 
@@ -343,6 +351,52 @@ ok(dinnerGcal.searchParams.get('text').includes('[Work invite]'), 'OpsGuru dinne
 ok(/Work event \/ invite/.test(RI.describe(dinner, dinner.status, {})), 'OpsGuru dinner ICS/describe text includes Work event / invite');
 const onlyDinnerWork = E.filter(e => e.workInvite);
 ok(onlyDinnerWork.length === 1 && onlyDinnerWork[0].id === 'p-opsguru-dinner', 'only the OpsGuru dinner is tagged as a work invite');
+
+
+section('Cool tech tweeter leaders (Fireworks) + Coder pending');
+const tempura = E.find(e => e.id === 'p-fireworks-tempura');
+const afterparty = E.find(e => e.id === 'p-fireworks-afterparty');
+ok(tempura && afterparty && tempura.techTweeter && afterparty.techTweeter && tempura.techTweeterLabel === 'Cool tech tweeter leaders' && afterparty.tags.includes('Cool tech tweeter leaders'), 'both Fireworks events tagged Cool tech tweeter leaders');
+ok(tempura.start === '2026-12-01T17:00' && tempura.end === '2026-12-01T20:00' && /SUSHISAMBA/i.test(tempura.room) && tempura.rsvp === 'https://luma.com/fireworks-qe9y', 'Tokens & Tempura time, venue, Luma link');
+ok(afterparty.start === '2026-12-02T19:30' && afterparty.end === '2026-12-02T23:30' && /Allē Lounge on 66|Alle Lounge on 66/.test(afterparty.room) && afterparty.rsvp === 'https://luma.com/fireworks-4r1z', 'The Afterparty time, venue, Luma link');
+ok(tempura.rsvpStatus === 'Pending host approval' && afterparty.rsvpStatus === 'Pending host approval' && tempura.registrationStatus === 'Pending Approval' && afterparty.registrationStatus === 'Pending Approval', 'Fireworks RSVP status is Pending host approval');
+ok(/PolicyMe/.test(tempura.desc) && /nnajiabraham@gmail.com/.test(tempura.desc) && /Nov 28, 2026/.test(tempura.desc), 'Fireworks description records Nov 28 submission, email, company');
+ok(tempura.tweetSource === 'https://x.com/techgirl1908/status/2126385348653494401' && afterparty.tweetSource === tempura.tweetSource, 'source tweet recorded');
+const tempuraPlan = PLAN.find(e => e.id === 'p-fireworks-tempura');
+const afterPlan = PLAN.find(e => e.id === 'p-fireworks-afterparty');
+const ampedPlan = PLAN.find(e => e.id === 'amped');
+ok(tempuraPlan._role === 'alt' && tempuraPlan._group === 'g-tue-eve' && tempuraPlan._mainId === 'act055-s', 'Tokens & Tempura is a Tue evening alternative to NVIDIA');
+ok(afterPlan._role === 'alt' && afterPlan._group === 'g-wed-eve' && afterPlan._mainId === 'amped', 'The Afterparty is a Wed evening alternative to AMPED');
+ok(ampedPlan._role !== 'alt' && ampedPlan.lock === true && !ampedPlan._group, 'AMPED stays reserved, locked, and outside the swap group');
+ok(!uidsAll.has('reinvent2026-p-fireworks-tempura@abraham-trip.local') && !uidsAll.has('reinvent2026-p-fireworks-afterparty@abraham-trip.local'), 'Fireworks events are not in all.ics (alternatives)');
+const coder = E.find(e => (e.rsvp || '').includes('goslojhx'));
+const stripe = E.find(e => (e.rsvp || '').includes('stripe'));
+const tailscale = E.find(e => (e.rsvp || '').includes('n68xcyez'));
+ok(coder && coder.registrationStatus === 'Pending Approval' && /Pending host approval/i.test(coder.rsvpStatus || coder.statusLabel) && PLAN.find(p => p.id === coder.id)._role !== 'alt', 'Coder after party is pending host approval and stays on the main calendar');
+ok(stripe && stripe.registrationStatus === 'Not registered — awaiting details' && tailscale && tailscale.registrationStatus === 'Not registered — awaiting details', 'Stripe and Tailscale remain not registered, awaiting details');
+ok(/source-tweeter/.test(css) && /tech-tweeter-swatch/.test(css) && /Cool tech tweeter leaders/.test(html), 'app has tech-tweeter badge, swatch, and legend');
+ok(!/#d7efe8/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]) && !/#e5d7f4/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]) && !/#cce8f5/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]) && !/#EB5729/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]), 'tech-tweeter color is distinct from work, partner, AWS, and Cloudflare colors');
+for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ics']) {
+  const raw = fs.readFileSync(D + '/' + file, 'utf8').replace(/\r?\n /g, '');
+  const tev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-fireworks-tempura@'));
+  const aev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-fireworks-afterparty@'));
+  const cev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-selected-goslojhx@') || x.includes('goslojhx'));
+  if (file.includes('with-alternatives')) {
+    ok(!!tev && tev.includes('[Tech tweeter]') && tev.includes('[alternative]') && /CATEGORIES:.*Cool tech tweeter leaders/.test(tev), 'Tokens & Tempura tagged in ' + file);
+    ok(tev.includes('https://x.com/techgirl1908/status/2126385348653494401') && tev.includes('https://luma.com/fireworks-qe9y') && /Pending host approval/.test(tev), 'Tokens & Tempura ICS description has tweet, Luma, RSVP status');
+    ok(!!aev && aev.includes('[Tech tweeter]') && aev.includes('[alternative]') && /CATEGORIES:.*Cool tech tweeter leaders/.test(aev) && aev.includes('https://luma.com/fireworks-4r1z'), 'The Afterparty tagged in ' + file);
+    ok(/Pending host approval/.test(aev), 'The Afterparty ICS description has pending status');
+  } else {
+    ok(!tev && !aev, 'Fireworks alternatives excluded from ' + file);
+  }
+  ok(!!cev && /pending host approval/i.test(cev), 'Coder pending host approval in ' + file);
+}
+const tempuraGcal = new URL(RI.gcalUrl(tempuraPlan, {}));
+ok(tempuraGcal.searchParams.get('ctz') === 'America/Los_Angeles' && tempuraGcal.searchParams.get('dates') === '20261201T170000/20261201T200000' && tempuraGcal.searchParams.get('text').includes('[Tech tweeter]'), 'Tokens & Tempura Google quick-add uses America/Los_Angeles and [Tech tweeter]');
+const afterGcal = new URL(RI.gcalUrl(afterPlan, {}));
+ok(afterGcal.searchParams.get('ctz') === 'America/Los_Angeles' && afterGcal.searchParams.get('dates') === '20261202T193000/20261202T233000' && afterGcal.searchParams.get('text').includes('[Tech tweeter]'), 'The Afterparty Google quick-add uses America/Los_Angeles and [Tech tweeter]');
+const swappedEve = RI.plan(E, GRP, { 'g-wed-eve': 'p-fireworks-afterparty' }, {});
+ok(swappedEve.find(e => e.id === 'p-fireworks-afterparty')._role === 'main' && swappedEve.find(e => e.id === 'amped')._role !== 'alt' && swappedEve.find(e => e.id === 'amped').status === 'reserved' && swappedEve.find(e => e.id === 'amped').lock === true, 'swapping Afterparty in as main does not demote or unlock AMPED');
 
 section('Cloudflare Region: Earth (separate view)');
 const CF = JSON.parse(html.match(/window\.__CLOUDFLARE__=(.*?);\s*<\/script>/s)[1]);

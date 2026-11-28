@@ -132,6 +132,29 @@ party('1pw-agents', 'Agents After Dark Masquerade', '1Password', '2026-12-02T19:
 party('redis-arena', 'Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain)', 'Redis, Baseten & LangChain', '2026-12-03T16:00', '2026-12-03T19:00', 'VEN', 'Juliet Cocktail Room', '3355 S Las Vegas Blvd, Las Vegas, NV 89109', 'https://redis.io/events/agent-arena-at-aws-reinvent-2026/', 'Request an invite (unverified)', 'Agentic-AI crowd. Leave by ~6 PM for re:Play shuttles.');
 party('elastic-preplay', 'pre:Play Happy Hour', 'Elastic & AWS', '2026-12-03T16:00', '2026-12-03T17:30', 'VEN', 'CUT by Wolfgang Puck, Palazzo', '3325 S Las Vegas Blvd, Las Vegas, NV 89109', 'https://events.elastic.co/preplayhappyhourwithelasticata/ConferenceParties', 'Request an invite (unverified)');
 
+// ---------- FIREWORKS (Cool tech tweeter leaders). Status is data-driven: flip registration.state in the research file. ----------
+const fireworksResearch = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/research/fireworks-events-2026-11-28.json', 'utf8'));
+const FIREWORKS_LABELS = fireworksResearch.registration.status_labels;
+const fireworksRsvpText = FIREWORKS_LABELS[fireworksResearch.registration.state] || FIREWORKS_LABELS.not_submitted;
+const fireworksPending = fireworksResearch.registration.state === 'pending';
+const fireworksRegStatus = fireworksPending ? 'Pending Approval' : fireworksRsvpText;
+for (const fw of fireworksResearch.events) {
+  events.push({
+    id: fw.id, code: '', title: fw.name, host: fw.host,
+    status: 'partner', statusLabel: fireworksRsvpText, registrationStatus: fireworksRegStatus,
+    sourceCategory: 'partner-party', type: 'Partner party',
+    start: fw.start_local.slice(0, 16), end: fw.end_local.slice(0, 16),
+    timezone: fw.timezone, venue: fw.venue, room: fw.room, address: fw.address,
+    mapsQuery: fw.mapsQuery, rsvp: fw.rsvp, rsvpStatus: fireworksRsvpText,
+    source: fw.rsvp, tweetSource: fireworksResearch.source_tweet,
+    desc: fw.description + '\n' + fireworksResearch.registration.confirmation + '\nSource tweet: ' + fireworksResearch.source_tweet,
+    tags: ['Cool tech tweeter leaders', fireworksRsvpText],
+    unverified: false, picks: false,
+    techTweeter: true, techTweeterLabel: fireworksResearch.tag,
+    registrationEvidence: fireworksResearch.registration.confirmation,
+  });
+}
+
 // ---------- INFO / TIPS layer ----------
 function info(id, title, start, end, venue, room, desc, source, extra = {}) {
   events.push({ id: 'i-' + id, code: extra.code || '', title, status: 'info', type: extra.type || 'Logistics', start, end, venue, room,
@@ -160,15 +183,18 @@ export const GROUPS = {
     note: 'Same MGM Grand slot. AIM401-R is a 1-hour builders\' session (8:30–9:30 AM); DAT416-R a 2-hour workshop (8–10 AM). Either leaves plenty of time before DVT337-R1 (1:30 PM, MGM).' },
   'g-mon-eve': { label: 'Mon late afternoon / evening', primary: 'aws009', members: ['aws009', 'p-housekube'], star: true,
     note: 'Expo Welcome Reception (4–7 PM, Venetian Expo) overlaps your reserved STG332-R (4–5 PM, MGM): go after STG332-R (MGM → Venetian ≈ 90-min rule, so arrive ~6:30 PM) or skip part of it. House of Kube is open registration (not registered), off-Strip, 7 PM–1 AM, and overlaps the Developer Keynote (7:30 PM).' },
-  'g-tue-eve': { label: 'Tue evening', primary: 'act055-s', members: ['act055-s', 'act001', 'act056-s', 'act054-s', 'act006', 'act007', 'p-render-mastra'], star: true,
-    note: 'All between 6 and 9 PM: pick one. NVIDIA (Delmonico, Venetian/Palazzo) is the main pick. Trivia Night with Jeff Barr is at MGM Grand: Venetian ↔ MGM counts 90 min under your rule (incl. 30-min early arrival), so NVIDIA (ends 8 PM) → Trivia (7–9 PM) does not work; choose one. Game Night and D&D are in your hotel (Caesars Palace). Render & Mastra needs host approval (not registered).' },
+  'g-tue-eve': { label: 'Tue evening', primary: 'act055-s', members: ['act055-s', 'p-fireworks-tempura', 'act001', 'act056-s', 'act054-s', 'act006', 'act007', 'p-render-mastra'], star: true,
+    note: 'All between 5 and 9 PM: pick one. NVIDIA (Delmonico, Venetian/Palazzo) is the main pick. Tokens & Tempura (Fireworks with NVIDIA, 5–8 PM at SUSHISAMBA) is the top alternative; it overlaps Pit Stop, the OpsGuru dinner, and the Coder after party, which stay on the main calendar. Trivia Night with Jeff Barr is at MGM Grand: Venetian ↔ MGM counts 90 min under your rule (incl. 30-min early arrival), so NVIDIA (ends 8 PM) → Trivia (7–9 PM) does not work; choose one. Game Night and D&D are in your hotel (Caesars Palace). Render & Mastra is pending host approval and stays on the main calendar.' },
   'g-wed-pm': { label: 'Wed late afternoon', primary: 'aim416-r1', members: ['aim416-r1', 'aws010'],
     note: 'AIM416-R1 (walk-in, 3:30–5:30 PM, MGM Grand) and Expo Happy Hour (4:30–6 PM, Venetian) clash. AIM416-R1 ends 5:30 PM, AMPED starts 7:00 PM at AREA15: 90 min, exactly your MGM rule, so tight. Happy Hour then AMPED is easier on logistics. CON320-R was dropped (fails the 90-min rule after AIM407-R1).' },
   'g-thu-pm': { label: 'Thu afternoon', primary: 'opn304-r1', members: ['opn304-r1', 'opn307-r1', 'p-redis-arena'],
     note: 'OPN304-R1 is at the Wynn, same building as your reserved SEC343 (ends 1 PM). OPN307-R1 is at MGM Grand (Wynn → MGM needs 90 min; you would have 120). Redis Agent Arena (Venetian, 4–7 PM) needs host approval (not registered); leave by ~6 PM for re:Play.' },
   'g-thu-eve': { label: 'Thu evening', primary: 'act066', members: ['act066', 'act017'], star: true,
     note: 'Building Together Reception (6–8 PM; venue unverified: Madame Tussauds (Venetian) vs Tableau (Wynn)) overlaps the start of re:Play (6:30–10:30 PM). re:Play shuttles run 6:15–11 PM, so the reception first, then re:Play, is possible.' },
+  'g-wed-eve': { label: 'Wed evening', primary: 'amped', anchor: 'amped', members: ['p-fireworks-afterparty'],
+    note: 'AMPED (7:00–10:30 PM, AREA15) is the reserved, locked commitment for this block and is not a member of this swap group; the app never offers swaps that replace it. The Afterparty (Fireworks and Vercel, 7:30–11:30 PM at Allē Lounge on 66) is the top alternative if you change your mind on the day.' },
 };
+
 
 // User-selected partner events stay on the main calendar, even with conflicts.
 const selectedResearch = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/research/selected-parties-2026-11-08.json', 'utf8'));

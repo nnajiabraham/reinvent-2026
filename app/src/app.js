@@ -106,9 +106,9 @@ function evIcons(e) {
   if (state.an.conflicts[e.id]) x += '<span class="warn" title="Conflict">' + ic('warn') + '</span>';
   return x;
 }
-function srLabel(e) { var s = st(e); return (e.code ? e.code + ', ' : '') + e.title + ', ' + LABEL[s] + (e.workInvite ? ', Work event / invite' : '') + (e._role === 'alt' ? ', alternative' : e._group ? ', has alternatives' : '') + (e.picks ? ', Abraham\'s pick' : '') + (state.an.conflicts[e.id] ? ', has conflict' : '') + (e.start ? ', ' + dayLabel(e.start.slice(0, 10), true) + ' ' + (e.allDay ? 'all day' : RI.fmtTime(e.start) + ' to ' + RI.fmtTime(e.end)) : ''); }
-function workClass(e) { return e && e.workInvite ? ' work-invite' : ''; }
-function workBadge(e) { return e && e.workInvite ? '<span class="badge source-work">Work event / invite</span>' : ''; }
+function srLabel(e) { var s = st(e); return (e.code ? e.code + ', ' : '') + e.title + ', ' + LABEL[s] + (e.workInvite ? ', Work event / invite' : '') + (e.techTweeter ? ', ' + (e.techTweeterLabel || 'Cool tech tweeter leaders') : '') + (e._role === 'alt' ? ', alternative' : e._group ? ', has alternatives' : '') + (e.picks ? ', Abraham\'s pick' : '') + (state.an.conflicts[e.id] ? ', has conflict' : '') + (e.start ? ', ' + dayLabel(e.start.slice(0, 10), true) + ' ' + (e.allDay ? 'all day' : RI.fmtTime(e.start) + ' to ' + RI.fmtTime(e.end)) : ''); }
+function workClass(e) { return e && e.techTweeter ? ' tech-tweeter' : e && e.workInvite ? ' work-invite' : ''; }
+function workBadge(e) { return e && e.techTweeter ? '<span class="badge source-tweeter">' + (e.techTweeterLabel || 'Cool tech tweeter leaders') + '</span>' : e && e.workInvite ? '<span class="badge source-work">Work event / invite</span>' : ''; }
 function venueText(e) { return [e.venue && e.venue !== 'OTHER' ? RI.VENUE_NAMES[e.venue] : '', e.room].filter(Boolean).join(' · '); }
 
 // ---------- timeline (day/week) ----------
@@ -203,7 +203,7 @@ function altBar() {
 }
 function shortName(e) { return e ? (e.code || e.title) : '?'; }
 function legend() {
-  return '<details class="legendwrap"' + (wide() ? ' open' : '') + '><summary>Legend · ◆ Partner party / ■ Official AWS / ▣ Work event</summary><div class="legend" aria-label="Legend">' + ['reserved', 'planned', 'walkin', 'wishlist', 'social', 'partner', 'info'].map(function (s) { return '<span><i class="st-' + s + '"></i>' + ic(ICON[s]) + ' ' + LABEL[s].split(' ·')[0] + '</span>'; }).join('') + '<span><i class="st-stillres"></i>' + ic('check') + ' Still reserved</span><span><i class="work-invite-swatch"></i> Work event / invite</span><span>' + ic('star') + ' Pick</span><span>⇄ Alternatives</span><span class="warn">' + ic('warn') + ' Conflict</span></div></details>';
+  return '<details class="legendwrap"' + (wide() ? ' open' : '') + '><summary>Legend · ◆ Partner party / ■ Official AWS / ▣ Work event / ◉ Tech tweeter</summary><div class="legend" aria-label="Legend">' + ['reserved', 'planned', 'walkin', 'wishlist', 'social', 'partner', 'info'].map(function (s) { return '<span><i class="st-' + s + '"></i>' + ic(ICON[s]) + ' ' + LABEL[s].split(' ·')[0] + '</span>'; }).join('') + '<span><i class="st-stillres"></i>' + ic('check') + ' Still reserved</span><span><i class="work-invite-swatch"></i> Work event / invite</span><span><i class="tech-tweeter-swatch"></i> Cool tech tweeter leaders</span><span>' + ic('star') + ' Pick</span><span>⇄ Alternatives</span><span class="warn">' + ic('warn') + ' Conflict</span></div></details>';
 }
 
 // ---------- agenda ----------
@@ -211,7 +211,7 @@ function card(e) {
   var s = st(e);
   var tags = [];
   tags.push('<span class="badge source-' + (e.sourceCategory === 'partner-party' ? 'partner' : 'aws') + '">' + (e.sourceCategory === 'partner-party' ? '◆ Partner party' : '■ Official AWS / trip') + '</span>');
-  if (e.workInvite) tags.push(workBadge(e));
+  if (e.workInvite || e.techTweeter) tags.push(workBadge(e));
   tags.push('<span class="badge">' + ic(ICON[s] || 'cal') + ' ' + h(e.statusLabel && s === e.status ? e.statusLabel : LABEL[s]) + '</span>');
   if (e.picks) tags.push('<span class="badge">' + ic('star') + ' Pick' + (e.pickNote ? ': ' + h(e.pickNote) : '') + '</span>');
   if (state.an.conflicts[e.id]) tags.push('<span class="badge warn">' + ic('warn') + ' Conflict: ' + state.an.conflicts[e.id].map(function (id) { var c = byId(id); return h(c.code || c.title); }).join(', ') + '</span>');
@@ -353,8 +353,8 @@ function openEvent(id, push) {
   state.cur = id;
   var o = '';
   if (state.stack.length) { var prev = byId(state.stack[state.stack.length - 1]); o += '<nav class="crumb" aria-label="Breadcrumb"><button type="button" class="btn sm" data-back="1">' + ic('left') + ' Back to ' + h(shortName(prev)) + '</button>' + (state.stack.length > 1 ? '<span class="foot"> ' + state.stack.map(function (x) { return h(shortName(byId(x))); }).join(' › ') + ' › ' + h(shortName(e)) + '</span>' : '') + '</nav>'; }
-  o += '<div class="badge" style="margin-bottom:6px">' + ic(ICON[s] || 'cal') + ' ' + h(e.statusLabel && s === e.status ? e.statusLabel : LABEL[s]) + '</div>' + (e.workInvite ? ' ' + workBadge(e) : '') + (e.picks ? ' <span class="badge">' + ic('star') + ' Abraham\'s pick</span>' : '') + (e._role === 'main' ? ' <span class="badge">⇄ Main pick · ' + e._alts.length + ' alt.</span>' : e._role === 'alt' ? ' <span class="badge">⇄ Alternative</span>' : '') + (OV[id] && OV[id].rsvpd ? ' <span class="badge">You marked: RSVP\'d</span>' : '');
-  o += '<h2 id="sheetTitle">' + (e.workInvite ? '[Work invite] ' : '') + h(e.title) + '</h2>';
+  o += '<div class="badge" style="margin-bottom:6px">' + ic(ICON[s] || 'cal') + ' ' + h(e.statusLabel && s === e.status ? e.statusLabel : LABEL[s]) + '</div>' + (e.workInvite || e.techTweeter ? ' ' + workBadge(e) : '') + (e.picks ? ' <span class="badge">' + ic('star') + ' Abraham\'s pick</span>' : '') + (e._role === 'main' ? ' <span class="badge">⇄ Main pick · ' + e._alts.length + ' alt.</span>' : e._role === 'alt' ? ' <span class="badge">⇄ Alternative</span>' : '') + (OV[id] && OV[id].rsvpd ? ' <span class="badge">You marked: RSVP\'d</span>' : '');
+  o += '<h2 id="sheetTitle">' + (e.techTweeter ? '[Tech tweeter] ' : e.workInvite ? '[Work invite] ' : '') + h(e.title) + '</h2>';
   o += '<div class="row">' + (e.start ? link(RI.gcalUrl(e, OV), ic('cal') + ' Add to Google Calendar', 'primary big') : '') + link(RI.mapsUrl(e), ic('pin') + ' Maps') + link(RI.dirUrl(e), ic('walk') + ' Directions') + '</div>';
   if (e.start) o += '<p class="foot">Opens Google Calendar\'s "new event" page for this one event (date, time in Los Angeles time, place and notes pre-filled). It goes to your <b>default</b> calendar unless you pick "AWS re:Invent 2026" in the calendar menu before saving. On Android it may open in the browser or the Calendar app (unverified).</p>';
   o += '<dl>' + (e.code ? '<dt>Code</dt><dd>' + h(e.code) + '</dd>' : '') + '<dt>Type</dt><dd>' + h([e.catType || e.type, e.level].filter(Boolean).join(' · ')) + '</dd>';
@@ -593,8 +593,8 @@ function partiesView() {
     var eid = partyEid(p), inCal = partyInCal(p), ev = byId(eid), clash = partyClash(p), rs = OV[eid] && OV[eid].rsvpd;
     var isPick = ev ? ev.picks : false;
     var time = p.start ? (f.sort === 'time' ? '' : dayLabel(p.day) + ' ') + RI.fmtTime(p.start) + (p.end && !p.noEnd ? '–' + RI.fmtTime(p.end) : ' (end not listed)') : h(p.timeText || 'Time not listed');
-    o += '<article class="pcard' + (p.star ? ' star' : '') + '" aria-label="' + h(p.title) + '">';
-    o += '<div class="ptop"><span class="ptime">' + time + '</span>' + (p.workInvite ? workBadge(p) : '') + (p.star ? '<span class="badge">' + ic('star') + ' Recommended</span>' : '') + (isPick ? '<span class="badge">' + ic('star') + ' My pick</span>' : '') + '</div>';
+    o += '<article class="pcard' + (p.star ? ' star' : '') + workClass(p) + '" aria-label="' + h(p.title) + '">';
+    o += '<div class="ptop"><span class="ptime">' + time + '</span>' + (p.workInvite || p.techTweeter ? workBadge(p) : '') + (p.star ? '<span class="badge">' + ic('star') + ' Recommended</span>' : '') + (isPick ? '<span class="badge">' + ic('star') + ' My pick</span>' : '') + '</div>';
     o += '<h4>' + h(p.title) + '</h4><div class="meta">' + h(p.host) + ' · ' + ic('pin') + ' ' + h(p.location || 'Location not listed') + (p.mapsQuery ? ' · <a href="' + h(RI.mapsUrl({ mapsQuery: p.mapsQuery })) + '" target="_blank" rel="noopener noreferrer">Maps</a>' : '') + '</div>';
     o += '<div class="tags"><span class="badge reg-' + p.reg + '">' + ic('ticket') + ' ' + h(REG[p.reg] || p.reg) + '</span><span class="badge">' + h(/confirmed|checked/.test(p.confirmed) ? '✓ ' + p.confirmed : p.confirmed) + '</span>' + (rs ? '<span class="badge">You marked: RSVP\'d</span>' : '') + (inCal ? '<span class="badge">' + ic('cal') + ' In my calendar</span>' : '') + '</div>';
     o += '<div class="fit">Fit ' + '<span aria-label="' + p.fit + ' of 3">' + '●●●'.slice(0, p.fit) + '○○○'.slice(0, 3 - p.fit) + '</span> ' + h(p.why) + '</div>';

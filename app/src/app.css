@@ -220,3 +220,11 @@ ol.qa{list-style:none;padding:0;margin:6px 0}
 .pcard.fit-clash-optional{border-left-color:#c27a00}
 .cfcard .fit{margin-top:4px}
 @media (max-width:719px){nav.views button{font-size:10px;gap:0;padding:0 1px}nav.views button svg{font-size:18px}}
+
+/* Cool tech tweeter leaders (Fireworks events): distinct from AWS blue, partner purple, work teal, Cloudflare orange */
+.source-tweeter{background:#fce4f0!important;color:#8a104e!important;border:2px solid #c91d6e!important}
+.tech-tweeter-swatch{display:inline-block;width:22px;height:14px;border-radius:4px;background:#fce4f0;border:2px solid #c91d6e;vertical-align:middle}
+.ev.tech-tweeter,.card.tech-tweeter,.mini.tech-tweeter,.st-partner.tech-tweeter,.pcard.tech-tweeter{
+  background:#f8d7e8!important;color:#6e0d3e!important;
+  border:2px solid #c91d6e!important;border-left:6px solid #6e0d3e!important
+}

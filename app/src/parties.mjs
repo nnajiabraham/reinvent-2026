@@ -156,7 +156,16 @@ export function buildParties(EVENTS) {
   for (const e of EVENTS.filter(e => e.selectedParty)) {
     let p = out.find(p => p.rsvp === e.rsvp);
     if (!p) { p = {id: 'pp-' + e.id, official: false, fit: 2, why: 'Selected by Abraham', host: e.host || '', noEnd: false}; out.push(p); }
-    Object.assign(p, {calId:e.id, title:e.title, day:e.start.slice(0,10), start:e.start, end:e.end, timeText:'', location:e.room, venue:e.venue, mapsQuery:e.mapsQuery, rsvp:e.rsvp, reg: e.registered ? 'registered' : (e.registrationStatus === 'Pending Approval' ? 'pending' : 'approval'), regText:e.rsvpStatus, source:e.source, confirmed: e.registered ? 'Registered by Abraham' : (e.unverified ? 'third-party listing' : 'host page checked Nov 8'), star:true, official:false, workInvite: !!e.workInvite, workLabel: e.workLabel || (e.workInvite ? 'Work event / invite' : '')});
+    Object.assign(p, {calId:e.id, title:e.title, day:e.start.slice(0,10), start:e.start, end:e.end, timeText:'', location:e.room, venue:e.venue, mapsQuery:e.mapsQuery, rsvp:e.rsvp, reg: e.registered ? 'registered' : (e.registrationStatus === 'Pending Approval' ? 'pending' : 'approval'), regText:e.rsvpStatus, source:e.source, confirmed: e.registered ? 'Registered by Abraham' : (e.registrationStatus === 'Pending Approval' ? (e.registrationEvidence || 'Request submitted, pending host approval') : (e.unverified ? 'third-party listing' : 'host page checked Nov 8')), star:true, official:false, workInvite: !!e.workInvite, workLabel: e.workLabel || (e.workInvite ? 'Work event / invite' : '')});
+  }
+  for (const e of EVENTS.filter(e => e.status === 'partner')) {
+    let p = out.find(p => p.calId === e.id || (e.rsvp && p.rsvp === e.rsvp && p.start && e.start && p.start.slice(0,10) === e.start.slice(0,10)));
+    if (!p) {
+      p = {id: 'pp-' + e.id, official: false, fit: 3, why: e.techTweeter ? 'Listed by Angie Jones (@techgirl1908); Fireworks event.' : 'On the trip calendar.', host: e.host || '', noEnd: false, star: !!e.techTweeter, confirmed: 'host page / tweet Nov 28'};
+      out.push(p);
+    }
+    if (!p.calId) p.calId = e.id;
+    if (e.techTweeter) Object.assign(p, {calId:e.id, title:e.title, day:e.start.slice(0,10), start:e.start, end:e.end, timeText:'', location:e.room, venue:e.venue, mapsQuery:e.mapsQuery, rsvp:e.rsvp, reg: e.registrationStatus === 'Pending Approval' ? 'pending' : 'approval', regText:e.rsvpStatus, source:e.source, confirmed: e.registrationEvidence || 'Request submitted, pending host approval', star:true, official:false, techTweeter:true, techTweeterLabel: e.techTweeterLabel || 'Cool tech tweeter leaders'});
   }
   return out;
 }

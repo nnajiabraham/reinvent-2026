@@ -1,0 +1,50 @@
+{
+  "checked_on": "2026-11-28",
+  "source_tweet": "https://x.com/techgirl1908/status/2126385348653494401",
+  "source_tweet_author": "Angie Jones (@techgirl1908)",
+  "tag": "Cool tech tweeter leaders",
+  "ics_prefix": "[Tech tweeter]",
+  "registration": {
+    "state": "pending",
+    "submitted_on": "2026-11-28",
+    "submitted_at": "2026-11-28T07:36:00-08:00",
+    "email": "nnajiabraham@gmail.com",
+    "company": "PolicyMe",
+    "job_title": "Senior Software Engineer",
+    "status_labels": {
+      "not_submitted": "RSVP not yet submitted (needs host approval)",
+      "pending": "Pending host approval"
+    },
+    "confirmation": "Request submitted Nov 28, 2026 with nnajiabraham@gmail.com, company PolicyMe. Awaiting host approval."
+  },
+  "events": [
+    {
+      "id": "p-fireworks-tempura",
+      "name": "Tokens & Tempura: Happy Hour with Fireworks",
+      "host": "Fireworks (with NVIDIA)",
+      "start_local": "2026-12-01T17:00:00-08:00",
+      "end_local": "2026-12-01T20:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "venue": "VEN",
+      "room": "SUSHISAMBA, The Venetian Resort 2nd Level",
+      "address": "3327 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "mapsQuery": "SUSHISAMBA, The Venetian Resort, 3327 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "rsvp": "https://luma.com/fireworks-qe9y",
+      "description": "Happy Hour with Fireworks, with NVIDIA. Listed by Angie Jones (@techgirl1908). Free on Luma; host approval required. Overlaps AWS re:Invent Pit Stop (F1 Arcade, 6–9 PM), the OpsGuru & AWS dinner at Scarpetta (6–8 PM), and the Coder & Together AI after party (6:30–8:30 PM), which stay on the main calendar. Slotted as a top alternative for Tuesday evening so it can be swapped in on the day."
+    },
+    {
+      "id": "p-fireworks-afterparty",
+      "name": "The Afterparty",
+      "host": "Fireworks and Vercel",
+      "start_local": "2026-12-02T19:30:00-08:00",
+      "end_local": "2026-12-02T23:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "venue": "OTHER",
+      "room": "Allē Lounge on 66",
+      "address": "111 Resorts World Ave, Las Vegas, NV 89109",
+      "mapsQuery": "Allē Lounge on 66, 111 Resorts World Ave, Las Vegas, NV 89109",
+      "rsvp": "https://luma.com/fireworks-4r1z",
+      "description": "The Afterparty hosted by Fireworks and Vercel. Listed by Angie Jones (@techgirl1908). Free on Luma; host approval required. Overlaps AMPED (7:00–10:30 PM at AREA15), which stays reserved and locked and is not in this swap group, plus other Wednesday evening socials. Slotted as a top alternative for Wednesday evening so it can be swapped in on the day without changing AMPED."
+    }
+  ]
+}

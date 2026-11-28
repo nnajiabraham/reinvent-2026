@@ -45,8 +45,10 @@ var RI = (function () {
     var gOf = {}, mainOf = {};
     Object.keys(groups || {}).forEach(function (gid) {
       var g = groups[gid]; var mem = g.members.filter(function (id) { return byId[id]; });
-      if (mem.length < 2) return;
-      var p = prim && prim[gid] && mem.indexOf(prim[gid]) >= 0 ? prim[gid] : (mem.indexOf(g.primary) >= 0 ? g.primary : mem[0]);
+      var anchor = g.anchor && byId[g.anchor] ? g.anchor : null;
+      if (mem.length < 2 && !(anchor && mem.length >= 1 && mem.indexOf(anchor) < 0)) return;
+      var p = prim && prim[gid] && (mem.indexOf(prim[gid]) >= 0 || prim[gid] === anchor) ? prim[gid]
+        : ((mem.indexOf(g.primary) >= 0 || g.primary === anchor) ? g.primary : (anchor || mem[0]));
       mainOf[gid] = p; mem.forEach(function (id) { if (!gOf[id]) gOf[id] = gid; });
     });
     return events.map(function (e) {
@@ -125,9 +127,17 @@ var RI = (function () {
   function dt(s) { return s.replace(/[-:]/g, '').slice(0, 13) + '00'; } // 2026-11-30T13:30 -> 20261130T133000
   function stamp() { var d = new Date(); return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); }
   var STATUS_LABEL = { reserved: 'Reserved', planned: 'Planned (no reservation)', walkin: 'Walk-in target', wishlist: 'Wishlist', social: 'Evening/Social (prospective)', partner: 'Partner party (needs RSVP; not registered)', info: 'Info', skipped: 'Skipped', going: 'Going (my plan)', custom: 'Custom', stillres: 'Still reserved in the portal (not my main pick)' };
+  function titlePrefix(e) {
+    var p = '';
+    if (e.workInvite) p += '[Work invite] ';
+    if (e.techTweeter) p += '[Tech tweeter] ';
+    return p;
+  }
   function describe(e, st, ov) {
     var parts = [];
     if (e.workInvite) parts.push('Work event / invite');
+    if (e.techTweeter) parts.push(e.techTweeterLabel || 'Cool tech tweeter leaders');
+    if (e.tweetSource) parts.push('Source tweet: ' + e.tweetSource);
     parts.push('Status: ' + (e.statusLabel && st === e.status ? e.statusLabel : STATUS_LABEL[st] || st) + (e.picks ? ' ★ Abraham\'s pick' : ''));
     if (e.code) parts.push('Code: ' + e.code + (e.catType ? ' · ' + e.catType : '') + (e.level ? ' · ' + e.level : ''));
     if (e.room) parts.push('Room: ' + e.room);
@@ -154,6 +164,8 @@ var RI = (function () {
   function gcalDetails(e, ov) {
     var st = effStatus(e, ov), p = [];
     if (e.workInvite) p.push('Work event / invite');
+    if (e.techTweeter) p.push(e.techTweeterLabel || 'Cool tech tweeter leaders');
+    if (e.tweetSource) p.push('Source tweet: ' + e.tweetSource);
     p.push((e.code ? e.code + ' · ' : '') + (e.statusLabel && st === e.status ? e.statusLabel : STATUS_LABEL[st] || st) + (e.picks ? ' · ★ pick' : ''));
     if (e.room) p.push('Room: ' + e.room);
     if (e.reminder) p.push(e.reminder);
@@ -171,7 +183,7 @@ var RI = (function () {
     var dates;
     if (e.allDay) dates = e.start.replace(/-/g, '') + '/' + e.end.replace(/-/g, '');
     else dates = dt(e.start) + '/' + dt(e.end);
-    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent((e.picks ? '★ ' : '') + (e.workInvite ? '[Work invite] ' : '') + (e.code ? e.code + ' · ' : '') + e.title) +
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent((e.picks ? '★ ' : '') + titlePrefix(e) + (e.code ? e.code + ' · ' : '') + e.title) +
       '&dates=' + dates + '&ctz=' + encodeURIComponent(TZ) + '&details=' + encodeURIComponent(gcalDetails(e, ov)) + '&location=' + encodeURIComponent(locationOf(e));
   }
   function subscribeUrl(httpsUrl) { return 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(String(httpsUrl).replace(/^https?:\/\//i, 'webcal://')); }
@@ -188,9 +200,9 @@ var RI = (function () {
     events.forEach(function (e) {
       if (!e.start || !e.end) return; // untimed entries are not exported
       var st = effStatus(e, ov);
-      var sum = (st === 'reserved' ? '✓ ' : e.picks ? '★ ' : '') + (e.workInvite ? '[Work invite] ' : '') + (e.code ? e.code + ' · ' : '') + e.title;
-      if (st === 'stillres') sum = '✓ ' + (e.workInvite ? '[Work invite] ' : '') + (e.code ? e.code + ' · ' : '') + e.title + ' [still reserved, not main pick]';
-      else if (e._role === 'alt') sum = (e.workInvite ? '[Work invite] ' : '') + (e.code ? e.code + ' · ' : '') + e.title + ' [alternative]';
+      var sum = (st === 'reserved' ? '✓ ' : e.picks ? '★ ' : '') + titlePrefix(e) + (e.code ? e.code + ' · ' : '') + e.title;
+      if (st === 'stillres') sum = '✓ ' + titlePrefix(e) + (e.code ? e.code + ' · ' : '') + e.title + ' [still reserved, not main pick]';
+      else if (e._role === 'alt') sum = titlePrefix(e) + (e.code ? e.code + ' · ' : '') + e.title + ' [alternative]';
       else if (st === 'partner' && isRegistered(e)) sum += ' [registered]';
       else if (st === 'partner' && e.registrationStatus === 'Pending Approval') sum += ' [pending host approval]';
       else if (st === 'partner') sum += (ov[e.id] && ov[e.id].rsvpd) ? ' [I RSVP\'d]' : ' [RSVP needed]'; else if (st === 'walkin') sum += ' [walk-in]'; else if (st === 'wishlist') sum += ' [wishlist]';
@@ -205,6 +217,7 @@ var RI = (function () {
       var url = e.rsvp || e.source; if (url) L.push('URL:' + url);
       var cats = ['re:Invent 2026', STATUS_LABEL[st] || st, e.type];
       if (e.workInvite) cats.push('Work event', 'Invite');
+      if (e.techTweeter) cats.push(e.techTweeterLabel || 'Cool tech tweeter leaders');
       L.push('CATEGORIES:' + esc(cats.filter(Boolean).join(',')).replace(/\\,/g, ','));
       var alt = e._role === 'alt';
       L.push('STATUS:' + (alt ? 'TENTATIVE' : (st === 'reserved' || isRegistered(e)) ? 'CONFIRMED' : st === 'skipped' ? 'CANCELLED' : 'TENTATIVE'));
@@ -337,6 +350,6 @@ var RI = (function () {
   }
 
   return { TZ: TZ, VENUE_NAMES: VENUE_NAMES, STATUS_LABEL: STATUS_LABEL, toMin: toMin, fmtTime: fmtTime, travelRule: travelRule, effStatus: effStatus,
-    analyze: analyze, plan: plan, active: active, isCommitted: isCommitted, gcalDetails: gcalDetails, subscribeUrl: subscribeUrl, overlaps: overlaps, buildICS: buildICS, gcalUrl: gcalUrl, mapsUrl: mapsUrl, dirUrl: dirUrl, locationOf: locationOf, describe: describe, esc: esc, fold: fold, COMMITTED: COMMITTED, fitAgainst: fitAgainst };
+    analyze: analyze, plan: plan, active: active, isCommitted: isCommitted, gcalDetails: gcalDetails, subscribeUrl: subscribeUrl, overlaps: overlaps, buildICS: buildICS, gcalUrl: gcalUrl, mapsUrl: mapsUrl, dirUrl: dirUrl, locationOf: locationOf, describe: describe, titlePrefix: titlePrefix, esc: esc, fold: fold, COMMITTED: COMMITTED, fitAgainst: fitAgainst };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = RI;

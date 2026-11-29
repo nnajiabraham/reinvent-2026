@@ -69,14 +69,14 @@ const registeredParts = parts.filter(e => /\[registered\]/.test(sum(e)));
 const pendingParts = parts.filter(e => /pending host approval/.test(sum(e)));
 const neededParts = parts.filter(e => /RSVP needed/.test(sum(e)));
 ok(neededParts.length && neededParts.every(e => e.props.includes('STATUS:TENTATIVE') && !e.props.includes('STATUS:CONFIRMED')), 'unregistered partner parties TENTATIVE + [RSVP needed]');
-ok(pendingParts.length === 2 && pendingParts.every(e => e.props.includes('STATUS:TENTATIVE')), 'Pit Stop and Coder remain pending host approval, not confirmed');
-  ok(pendingParts.every(e => /p-render-mastra|selected-goslojhx/.test(e.props.find(l => l.startsWith('UID:')) || '')), 'pending-in-all.ics events are Pit Stop and Coder');
-ok(registeredParts.length === 1 && registeredParts.every(e => /p-opsguru-dinner/.test(e.props.find(l => l.startsWith('UID:')) || '') && e.props.includes('STATUS:CONFIRMED')), 'OpsGuru dinner is the only confirmed partner event');
+ok(pendingParts.length === 3 && pendingParts.every(e => e.props.includes('STATUS:TENTATIVE')), 'Pit Stop, Coder, and Tailscale remain pending host approval, not confirmed');
+  ok(pendingParts.every(e => /p-render-mastra|selected-goslojhx|selected-n68xcyez/.test(e.props.find(l => l.startsWith('UID:')) || '')), 'pending-in-all.ics events are Pit Stop, Coder, and Tailscale');
+ok(registeredParts.length === 2 && registeredParts.every(e => /p-opsguru-dinner|selected-stripe-at-reinvent2026/.test(e.props.find(l => l.startsWith('UID:')) || '') && e.props.includes('STATUS:CONFIRMED')), 'OpsGuru dinner and Stripe Day Party are the confirmed partner events on the main calendar');
 const wl = evs.filter(e => /\[wishlist\]/.test(sum(e)));
 ok(wl.length && wl.every(e => e.props.includes('STATUS:TENTATIVE') && e.props.includes('TRANSP:TRANSPARENT') && !sum(e).includes('✓')), 'wishlist tentative/transparent, no ✓');
 console.log('  VEVENTs in all.ics:', evs.length);
 const uidOf = e => (e.props.find(l => l.startsWith('UID:')) || '').slice(4);
-const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'p-housekube', 'opn307-r1', 'p-redis-arena', 'act017', 'p-fireworks-tempura', 'p-fireworks-afterparty'];
+const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'p-housekube', 'opn307-r1', 'p-redis-arena', 'act017', 'p-fireworks-tempura', 'p-fireworks-afterparty', 'p-cloudflare-after-dark'];
 const uidsAll = new Set(evs.map(uidOf));
 ok(ALTS.every(id => !uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: alternatives excluded (main picks only)');
 ok(['act055-s', 'aim401-r', 'aws009', 'aim416-r1', 'opn304-r1', 'act066', 'amped'].every(id => uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: main picks present');
@@ -126,7 +126,7 @@ const GRP = JSON.parse(html.match(/window\.__GROUPS__=(.*?);window\.__PARTIES__/
 const PT = JSON.parse(html.match(/window\.__PARTIES__=(.*?);window\.__BUILT__/s)[1]);
 ok(GRP['g-tue-eve'].primary === 'act055-s' && GRP['g-tue-eve'].members.includes('act001'), 'Tue group: NVIDIA main, Trivia alternative');
 ok(GRP['g-tue-eve'].members[1] === 'p-fireworks-tempura', 'Tue group: Tokens & Tempura is the top alternative');
-ok(GRP['g-wed-eve'] && GRP['g-wed-eve'].anchor === 'amped' && GRP['g-wed-eve'].members.join() === 'p-fireworks-afterparty' && !GRP['g-wed-eve'].members.includes('amped'), 'Wed evening: Afterparty is an alternative; AMPED is the anchor, not a member');
+ok(GRP['g-wed-eve'] && GRP['g-wed-eve'].anchor === 'amped' && GRP['g-wed-eve'].members.join() === 'p-fireworks-afterparty,p-cloudflare-after-dark' && !GRP['g-wed-eve'].members.includes('amped'), 'Wed evening: Afterparty is the top alternative, Cloudflare After Dark is lowest; AMPED is the anchor, not a member');
 ok(GRP['g-wed-pm'].primary === 'aim416-r1' && GRP['g-wed-pm'].members.includes('aws010'), 'Wed group: AIM416-R1 ⇄ Expo Happy Hour');
 ok(GRP['g-mon-am'].members.join() === 'aim401-r,dat416-r' && GRP['g-thu-pm'].members.includes('opn307-r1') && GRP['g-thu-pm'].members.includes('p-redis-arena') && GRP['g-thu-eve'].members.includes('act017') && GRP['g-mon-eve'].members.includes('p-housekube'), 'Mon/Thu groups seeded');
 ok(!Object.values(GRP).some(g => g.members.includes('amped')), 'AMPED in no swap group');
@@ -136,10 +136,11 @@ ok(E.find(e => e.id === 'act055-s').alternatives.includes('act001') && E.find(e 
 ok(PT.length >= 100, 'parties list complete (' + PT.length + ')');
 ok(PT.every(p => p.day && p.host && p.title && p.reg && p.confirmed && typeof p.fit === 'number' && p.why), 'party fields present');
 ok(new Set(PT.map(p => p.id)).size === PT.length, 'party ids unique');
-ok(!PT.some(p => p.calId !== 'p-opsguru-dinner' && /registered/i.test(p.regText) && !/not/i.test(p.regText)), 'no unregistered party marked registered');
+const REGISTERED_IDS = new Set(['p-opsguru-dinner', 'selected-stripe-at-reinvent2026', 'p-cloudflare-after-dark']);
+ok(!PT.some(p => !REGISTERED_IDS.has(p.calId) && /registered/i.test(p.regText) && !/not/i.test(p.regText)), 'no unregistered party marked registered');
 ok(E.filter(e => e.status === 'partner').every(e => PT.some(p => p.calId === e.id)), 'calendar partner events linked to Parties list');
 ok(PT.find(p => /House of Kube @/.test(p.title)).reg === 'open' && PT.find(p => /Duckbill/.test(p.title)).reg === 'open', 'open registrations flagged');
-ok(!E.some(e => e.id !== 'p-opsguru-dinner' && ['partner', 'social'].includes(e.status) && /(?<!not )registered|(?<!not )confirmed|you're going|rsvp'd|accepted/i.test((e.rsvpStatus || '') + ' ' + (e.statusLabel || ''))), 'no other party/social marked registered');
+ok(!E.some(e => !REGISTERED_IDS.has(e.id) && ['partner', 'social'].includes(e.status) && /(?<!not )registered|(?<!not )confirmed|you're going|rsvp'd|accepted/i.test((e.rsvpStatus || '') + ' ' + (e.statusLabel || ''))), 'no other party/social marked registered');
 ok(E.filter(e => e.status === 'partner').every(e => /^https:\/\//.test(e.rsvp || '')), 'every partner party has an RSVP link');
 const play = E.find(e => e.code === 'ACT066'); ok(play && /Allegiant/i.test(play.room + play.title + (play.address || '')) && !/Festival Grounds/.test(play.room || ''), 're:Play at Allegiant Stadium');
 const counts = {}; E.forEach(e => counts[e.status] = (counts[e.status] || 0) + 1);
@@ -325,7 +326,7 @@ else {
 }
 const oldEvents = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/app-before-selected-parties-2026-11-08/data.json', 'utf8'));
 for (const old of oldEvents.filter(e => e.status === 'reserved')) { const now = E.find(e => e.id === old.id); ok(now && now.status === old.status && now.start === old.start && now.end === old.end, 'held event preserved: ' + old.id); }
-for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : (e.rsvp === 'https://luma.com/ul0tgyw9' || (e.rsvp || '').includes('goslojhx')) ? 'Pending Approval' : 'Not registered — awaiting details';
+for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : (e.rsvp || '').includes('stripe') ? 'Registered' : (e.rsvp === 'https://luma.com/ul0tgyw9' || /goslojhx|n68xcyez/.test(e.rsvp || '')) ? 'Pending Approval' : 'Not registered — awaiting details';
   ok(e.registrationStatus === expectedReg, 'selected RSVP accurate: ' + e.id); }
 
 
@@ -373,7 +374,11 @@ const coder = E.find(e => (e.rsvp || '').includes('goslojhx'));
 const stripe = E.find(e => (e.rsvp || '').includes('stripe'));
 const tailscale = E.find(e => (e.rsvp || '').includes('n68xcyez'));
 ok(coder && coder.registrationStatus === 'Pending Approval' && /Pending host approval/i.test(coder.rsvpStatus || coder.statusLabel) && PLAN.find(p => p.id === coder.id)._role !== 'alt', 'Coder after party is pending host approval and stays on the main calendar');
-ok(stripe && stripe.registrationStatus === 'Not registered — awaiting details' && tailscale && tailscale.registrationStatus === 'Not registered — awaiting details', 'Stripe and Tailscale remain not registered, awaiting details');
+ok(stripe && stripe.registered && stripe.registrationStatus === 'Registered' && PLAN.find(p => p.id === stripe.id)._role !== 'alt' && uidsAll.has('reinvent2026-' + stripe.id + '@abraham-trip.local'), 'Stripe Day Party is registered and stays on the main calendar');
+ok(tailscale && !tailscale.registered && tailscale.registrationStatus === 'Pending Approval' && /Pending host approval/i.test(tailscale.rsvpStatus || tailscale.statusLabel) && PLAN.find(p => p.id === tailscale.id)._role !== 'alt' && uidsAll.has('reinvent2026-' + tailscale.id + '@abraham-trip.local'), 'Tailscale Happy Hour is pending host approval and stays on the main calendar');
+ok(stripe.start === '2026-11-30T08:00' && stripe.end === '2026-11-30T14:00' && /Mon Ami Gabi/i.test((stripe.room || '') + ' ' + (stripe.address || '')), 'Stripe Day Party time and venue');
+ok(tailscale.start === '2026-12-02T17:00' && tailscale.end === '2026-12-02T19:00' && /Vista Cocktail Lounge/i.test((tailscale.room || '') + ' ' + (tailscale.address || '')), 'Tailscale Happy Hour time and venue');
+ok(E.find(e => e.id === 'aim401-r')?.status === 'reserved' && E.find(e => e.id === 'dat416-r')?.status === 'walkin', 'AIM401-R stays reserved and DAT416-R stays a walk-in alternative alongside Stripe');
 ok(/source-tweeter/.test(css) && /tech-tweeter-swatch/.test(css) && /Cool tech tweeter leaders/.test(html), 'app has tech-tweeter badge, swatch, and legend');
 ok(!/#d7efe8/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]) && !/#e5d7f4/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]) && !/#cce8f5/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]) && !/#EB5729/.test(css.match(/\.source-tweeter\{[^}]+\}/)[0]), 'tech-tweeter color is distinct from work, partner, AWS, and Cloudflare colors');
 for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ics']) {
@@ -381,15 +386,23 @@ for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ic
   const tev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-fireworks-tempura@'));
   const aev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-fireworks-afterparty@'));
   const cev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-selected-goslojhx@') || x.includes('goslojhx'));
+  const cfev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-cloudflare-after-dark@'));
+  const sev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-selected-stripe-at-reinvent2026@') || x.includes('stripe-at-reinvent2026'));
+  const tsev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-selected-n68xcyez@') || x.includes('n68xcyez'));
   if (file.includes('with-alternatives')) {
     ok(!!tev && tev.includes('[Tech tweeter]') && tev.includes('[alternative]') && /CATEGORIES:.*Cool tech tweeter leaders/.test(tev), 'Tokens & Tempura tagged in ' + file);
     ok(tev.includes('https://x.com/techgirl1908/status/2126385348653494401') && tev.includes('https://luma.com/fireworks-qe9y') && /Pending host approval/.test(tev), 'Tokens & Tempura ICS description has tweet, Luma, RSVP status');
     ok(!!aev && aev.includes('[Tech tweeter]') && aev.includes('[alternative]') && /CATEGORIES:.*Cool tech tweeter leaders/.test(aev) && aev.includes('https://luma.com/fireworks-4r1z'), 'The Afterparty tagged in ' + file);
     ok(/Pending host approval/.test(aev), 'The Afterparty ICS description has pending status');
+    ok(!!cfev && cfev.includes('[alternative]') && cfev.includes('DTSTART;TZID=America/Los_Angeles:20261202T190000') && cfev.includes('DTEND;TZID=America/Los_Angeles:20261202T223000') && cfev.includes('STATUS:TENTATIVE') && cfev.includes('https://luma.com/1g0gnk5e'), 'Cloudflare After Dark is an alternative in ' + file);
+    ok(/You're In|You.re In|Registered/.test(cfev) && /Brooklyn Bowl/.test(cfev) && /3545 S Las Vegas Blvd/.test(cfev), 'Cloudflare After Dark ICS has registration and venue in ' + file);
+    ok(!/Region: Earth/.test(cfev) && !/UID:reinvent2026-cf-/.test(cfev), 'Cloudflare After Dark ICS is the trip-calendar event, not a Region: Earth catalog UID');
   } else {
-    ok(!tev && !aev, 'Fireworks alternatives excluded from ' + file);
+    ok(!tev && !aev && !cfev, 'Fireworks and Cloudflare After Dark alternatives excluded from ' + file);
   }
   ok(!!cev && /pending host approval/i.test(cev), 'Coder pending host approval in ' + file);
+  ok(!!sev && sev.includes('[registered]') && sev.includes('STATUS:CONFIRMED') && sev.includes('DTSTART;TZID=America/Los_Angeles:20261130T080000') && sev.includes('DTEND;TZID=America/Los_Angeles:20261130T140000'), 'Stripe Day Party registered on the main calendar in ' + file);
+  ok(!!tsev && /pending host approval/i.test(tsev) && tsev.includes('STATUS:TENTATIVE') && tsev.includes('DTSTART;TZID=America/Los_Angeles:20261202T170000') && tsev.includes('DTEND;TZID=America/Los_Angeles:20261202T190000'), 'Tailscale Happy Hour pending host approval on the main calendar in ' + file);
 }
 const tempuraGcal = new URL(RI.gcalUrl(tempuraPlan, {}));
 ok(tempuraGcal.searchParams.get('ctz') === 'America/Los_Angeles' && tempuraGcal.searchParams.get('dates') === '20261201T170000/20261201T200000' && tempuraGcal.searchParams.get('text').includes('[Tech tweeter]'), 'Tokens & Tempura Google quick-add uses America/Los_Angeles and [Tech tweeter]');
@@ -397,6 +410,20 @@ const afterGcal = new URL(RI.gcalUrl(afterPlan, {}));
 ok(afterGcal.searchParams.get('ctz') === 'America/Los_Angeles' && afterGcal.searchParams.get('dates') === '20261202T193000/20261202T233000' && afterGcal.searchParams.get('text').includes('[Tech tweeter]'), 'The Afterparty Google quick-add uses America/Los_Angeles and [Tech tweeter]');
 const swappedEve = RI.plan(E, GRP, { 'g-wed-eve': 'p-fireworks-afterparty' }, {});
 ok(swappedEve.find(e => e.id === 'p-fireworks-afterparty')._role === 'main' && swappedEve.find(e => e.id === 'amped')._role !== 'alt' && swappedEve.find(e => e.id === 'amped').status === 'reserved' && swappedEve.find(e => e.id === 'amped').lock === true, 'swapping Afterparty in as main does not demote or unlock AMPED');
+
+const cfAfter = E.find(e => e.id === 'p-cloudflare-after-dark');
+ok(cfAfter && cfAfter.registered && cfAfter.registrationStatus === 'Registered' && cfAfter.rsvp === 'https://luma.com/1g0gnk5e', 'Cloudflare After Dark is registered via Luma');
+ok(cfAfter.start === '2026-12-02T19:00' && cfAfter.end === '2026-12-02T22:30' && /Brooklyn Bowl/i.test(cfAfter.room) && /3545 S Las Vegas Blvd/.test(cfAfter.address), 'Cloudflare After Dark is Wed 7:00–10:30 PM PST at Brooklyn Bowl');
+ok(!String(cfAfter.id).startsWith('cf-') && cfAfter.sourceCategory === 'partner-party', 'Cloudflare After Dark on the trip calendar is a partner event, not a Region: Earth catalog id');
+const cfAfterPlan = PLAN.find(e => e.id === 'p-cloudflare-after-dark');
+ok(cfAfterPlan._role === 'alt' && cfAfterPlan._group === 'g-wed-eve' && cfAfterPlan._mainId === 'amped', 'Cloudflare After Dark is a Wed evening alternative to AMPED');
+ok(GRP['g-wed-eve'].members[0] === 'p-fireworks-afterparty' && GRP['g-wed-eve'].members[1] === 'p-cloudflare-after-dark', 'Cloudflare After Dark is ranked below The Afterparty');
+ok(!uidsAll.has('reinvent2026-p-cloudflare-after-dark@abraham-trip.local'), 'Cloudflare After Dark is not in all.ics (alternative)');
+ok(E.find(e => e.id === 'amped').lock === true && E.find(e => e.id === 'amped').status === 'reserved' && !Object.values(GRP).some(g => g.members.includes('amped')), 'AMPED stays reserved, locked, and outside every swap group');
+const cfAfterGcal = new URL(RI.gcalUrl(cfAfterPlan, {}));
+ok(cfAfterGcal.searchParams.get('ctz') === 'America/Los_Angeles' && cfAfterGcal.searchParams.get('dates') === '20261202T190000/20261202T223000', 'Cloudflare After Dark Google quick-add uses America/Los_Angeles and 7:00–10:30 PM');
+const swappedCf = RI.plan(E, GRP, { 'g-wed-eve': 'p-cloudflare-after-dark' }, {});
+ok(swappedCf.find(e => e.id === 'p-cloudflare-after-dark')._role === 'main' && swappedCf.find(e => e.id === 'p-fireworks-afterparty')._role === 'alt' && swappedCf.find(e => e.id === 'amped')._role !== 'alt' && swappedCf.find(e => e.id === 'amped').status === 'reserved' && swappedCf.find(e => e.id === 'amped').lock === true, 'swapping Cloudflare After Dark in as main does not demote or unlock AMPED');
 
 section('Cloudflare Region: Earth (separate view)');
 const CF = JSON.parse(html.match(/window\.__CLOUDFLARE__=(.*?);\s*<\/script>/s)[1]);
@@ -408,7 +435,8 @@ ok(/data-view="cloudflare"/.test(html), 'Cloudflare view tab is in the nav');
 const mainIcsAll = fs.readFileSync(D + '/reinvent-2026-all.ics', 'utf8');
 const mainIcsAlt = fs.readFileSync(D + '/reinvent-2026-with-alternatives.ics', 'utf8');
 ok(!/UID:reinvent2026-cf-/.test(mainIcsAll) && !/Region: Earth/.test(mainIcsAll) && !/Category 10/.test(mainIcsAll) && !/Cloudflare OS/.test(mainIcsAll), 'main all.ics has no Cloudflare events');
-ok(!/UID:reinvent2026-cf-/.test(mainIcsAlt) && !/Region: Earth/.test(mainIcsAlt) && !/Category 10/.test(mainIcsAlt), 'alternatives ICS has no Cloudflare events');
+ok(!/UID:reinvent2026-cf-/.test(mainIcsAlt) && !/Region: Earth/.test(mainIcsAlt) && !/Cloudflare OS/.test(mainIcsAlt), 'alternatives ICS has no Region: Earth catalog events');
+ok(/UID:reinvent2026-p-cloudflare-after-dark@/.test(mainIcsAlt) && /Cloudflare After Dark with Steve Aoki and the Spazmatics \[alternative\]/.test(mainIcsAlt.replace(/\r?\n /g, '')), 'alternatives ICS includes Cloudflare After Dark as an alternative');
 
 const cfIcsPath = D + '/reinvent-2026-cloudflare.ics';
 ok(fs.existsSync(cfIcsPath), 'separate reinvent-2026-cloudflare.ics exists');
@@ -417,7 +445,7 @@ const cfEvs = checkICS(cfIcsRaw, 'reinvent-2026-cloudflare.ics', { calName: 'X-W
 const cfUid = e => (e.props.find(l => l.startsWith('UID:')) || '');
 ok(cfEvs.every(e => /UID:reinvent2026-cf-/.test(cfUid(e))), 'Cloudflare ICS UIDs are namespaced cf-');
 ok(cfEvs.some(e => /DTSTART;TZID=America\/Los_Angeles:20261201T113000/.test(e.props.join('\n'))), 'CF ICS has Tue 11:30 AM PST Build It / Architecture start');
-ok(cfEvs.some(e => /DTSTART;TZID=America\/Los_Angeles:20261202T190000/.test(e.props.join('\n')) && /DTEND;TZID=America\/Los_Angeles:20261202T220000/.test(e.props.join('\n'))), 'After Dark is Wed 7–10 PM PST');
+ok(cfEvs.some(e => /DTSTART;TZID=America\/Los_Angeles:20261202T190000/.test(e.props.join('\n')) && /DTEND;TZID=America\/Los_Angeles:20261202T223000/.test(e.props.join('\n'))), 'After Dark is Wed 7:00–10:30 PM PST');
 const cfIcsFlat = cfIcsRaw.replace(/\r?\n /g, '');
 ok(/calendar\.google\.com\/calendar\/render\?action=TEMPLATE/.test(cfIcsFlat) && /ctz=America%2FLos_Angeles|ctz=America\/Los_Angeles/.test(cfIcsFlat), 'Cloudflare ICS descriptions include Google quick-add links with America/Los_Angeles');
 ok(!/UID:reinvent2026-p-opsguru-dinner@/.test(cfIcsRaw) && !/UID:reinvent2026-amped@/.test(cfIcsRaw) && !/UID:reinvent2026-opn309@/.test(cfIcsRaw), 'Cloudflare ICS does not include main-calendar commitments');
@@ -437,6 +465,7 @@ ok(byCf['cf-dec-2-build-it-deploy-your-own-ai-workspace-with-cloudflare-os']?.fi
 ok(byCf['cf-dec-2-architecture-workshop-3']?.fitVerdict === 'tight', 'Wed Architecture Workshop 3 Tight before AIM407-R1');
 ok(byCf['cf-dec-2-build-it-secure-code-execution-with-cloudflare-sandboxes']?.fitVerdict === 'clash-hard', 'Wed Sandboxes clashes with AIM407-R1');
 ok(byCf['cf-dec-2-after-dark']?.fitVerdict === 'clash-hard' && /AMPED/i.test(byCf['cf-dec-2-after-dark'].fitReason), 'After Dark clashes with reserved AMPED');
+ok(byCf['cf-dec-2-after-dark']?.start === '2026-12-02T19:00' && byCf['cf-dec-2-after-dark']?.end === '2026-12-02T22:30' && /3545 S Las Vegas Blvd/.test(byCf['cf-dec-2-after-dark']?.address || '') && byCf['cf-dec-2-after-dark']?.rsvp === 'https://luma.com/1g0gnk5e', 'Cloudflare catalog After Dark ends 10:30 PM at Brooklyn Bowl and links to Luma');
 ok(byCf['cf-happy-hour-2026-12-02']?.fitVerdict === 'tight' || byCf['cf-happy-hour-2026-12-02']?.fitVerdict === 'clash-hard', 'Wed Happy Hour is Tight or clashes because of AMPED');
 ok(byCf['cf-expert-bar-2026-12-03']?.fitVerdict === 'fits', 'Thu Expert Bar Fits after SEC343: ' + (byCf['cf-expert-bar-2026-12-03']?.fitReason || ''));
 ok(byCf['cf-happy-hour-2026-12-03']?.fitVerdict === 'clash-optional', 'Thu Happy Hour clashes only with unregistered/optional parties: ' + (byCf['cf-happy-hour-2026-12-03']?.fitReason || ''));

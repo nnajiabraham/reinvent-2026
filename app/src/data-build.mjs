@@ -155,6 +155,24 @@ for (const fw of fireworksResearch.events) {
   });
 }
 
+// ---------- CLOUDFLARE AFTER DARK (Luma). Registered; low-ranked Wed evening alternative to AMPED. ----------
+const cfAfterDarkResearch = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/research/cloudflare-after-dark-2026-11-29.json', 'utf8'));
+events.push({
+  id: cfAfterDarkResearch.id, code: '', title: cfAfterDarkResearch.name, host: cfAfterDarkResearch.host,
+  status: 'partner', statusLabel: cfAfterDarkResearch.registration.status,
+  registrationStatus: cfAfterDarkResearch.registration.status,
+  registered: true, sourceCategory: 'partner-party', type: 'Partner party',
+  start_at: cfAfterDarkResearch.start_at, end_at: cfAfterDarkResearch.end_at, timezone: cfAfterDarkResearch.timezone,
+  start: cfAfterDarkResearch.start_local.slice(0, 16), end: cfAfterDarkResearch.end_local.slice(0, 16),
+  venue: cfAfterDarkResearch.venue, room: cfAfterDarkResearch.room, address: cfAfterDarkResearch.address,
+  mapsQuery: cfAfterDarkResearch.mapsQuery, rsvp: cfAfterDarkResearch.rsvp,
+  rsvpStatus: cfAfterDarkResearch.registration.status, source: cfAfterDarkResearch.rsvp,
+  desc: cfAfterDarkResearch.description + '\n' + cfAfterDarkResearch.registration.evidence,
+  tags: ['Partner party', 'Registered'],
+  unverified: false, picks: false,
+  registrationEvidence: cfAfterDarkResearch.registration.evidence,
+});
+
 // ---------- INFO / TIPS layer ----------
 function info(id, title, start, end, venue, room, desc, source, extra = {}) {
   events.push({ id: 'i-' + id, code: extra.code || '', title, status: 'info', type: extra.type || 'Logistics', start, end, venue, room,
@@ -191,8 +209,8 @@ export const GROUPS = {
     note: 'OPN304-R1 is at the Wynn, same building as your reserved SEC343 (ends 1 PM). OPN307-R1 is at MGM Grand (Wynn → MGM needs 90 min; you would have 120). Redis Agent Arena (Venetian, 4–7 PM) needs host approval (not registered); leave by ~6 PM for re:Play.' },
   'g-thu-eve': { label: 'Thu evening', primary: 'act066', members: ['act066', 'act017'], star: true,
     note: 'Building Together Reception (6–8 PM; venue unverified: Madame Tussauds (Venetian) vs Tableau (Wynn)) overlaps the start of re:Play (6:30–10:30 PM). re:Play shuttles run 6:15–11 PM, so the reception first, then re:Play, is possible.' },
-  'g-wed-eve': { label: 'Wed evening', primary: 'amped', anchor: 'amped', members: ['p-fireworks-afterparty'],
-    note: 'AMPED (7:00–10:30 PM, AREA15) is the reserved, locked commitment for this block and is not a member of this swap group; the app never offers swaps that replace it. The Afterparty (Fireworks and Vercel, 7:30–11:30 PM at Allē Lounge on 66) is the top alternative if you change your mind on the day.' },
+  'g-wed-eve': { label: 'Wed evening', primary: 'amped', anchor: 'amped', members: ['p-fireworks-afterparty', 'p-cloudflare-after-dark'],
+    note: 'AMPED (7:00–10:30 PM, AREA15) is the reserved, locked commitment for this block and is not a member of this swap group; the app never offers swaps that replace it. The Afterparty (Fireworks and Vercel, 7:30–11:30 PM at Allē Lounge on 66) is the top alternative if you change your mind on the day. Cloudflare After Dark (7:00–10:30 PM at Brooklyn Bowl) is registered but ranked below The Afterparty, because Abraham says he likely will not go.' },
 };
 
 
@@ -206,9 +224,13 @@ for (const p of selectedResearch.events) {
   const loc = typeof p.location === 'object' ? p.location : null;
   Object.assign(e, {host: (p.hosts || []).filter(Boolean).join(', ') || (stripe ? 'Stripe' : p.name), title: p.name, status: 'partner', statusLabel: 'Not registered — awaiting details', registrationStatus: 'Not registered — awaiting details', start_at: p.start_at || null, end_at: p.end_at || null, timezone: p.timezone || 'America/Los_Angeles', sourceCategory: 'partner-party', selectedParty: true, type: 'Partner party', start: p.start_local.slice(0,16), end: p.end_local.slice(0,16), venue: e.venue || (p.url.endsWith('goslojhx') ? 'VEN' : p.url.endsWith('n68xcyez') ? 'CP' : 'OTHER'), room: loc?.address || p.location, address: loc?.full_address || '', rsvp: p.url, rsvpStatus: stripe ? 'Not registered — awaiting details' : verified ? 'Not registered — awaiting details · free; host approval required after submission' : 'Not registered — awaiting details', source: verified ? p.url : p.source, desc: (p.description || '') + '\nNot registered — awaiting details; no RSVP submitted or confirmed. ' + (verified ? 'Host details checked Nov 8, 2026.' : 'Time/location from existing third-party listing ONLY; host page blocked HTTP 403. Verify before attending.'), tags: ['Partner party', 'Not registered — awaiting details', verified ? 'Host details verified Nov 8' : 'Third-party details unverified'], unverified: !verified, picks: true});
 }
-for (const p of selectedResearch.events.filter(p => p.submission_verified)) {
+for (const p of selectedResearch.events.filter(p => p.submission_verified && !p.registered && !/^Registered/i.test(p.registration_status || ''))) {
   const e = events.find(e => e.rsvp === p.url);
   if (e) Object.assign(e, {registrationStatus: p.registration_status, statusLabel: 'Request submitted · pending host approval', rsvpStatus: 'Request submitted · pending host approval', desc: (p.description || '') + '\n' + p.registration_confirmation + '\nNot confirmed: awaiting host approval.', tags: ['Partner party', 'Request submitted', 'Pending host approval'], registrationEvidence: p.registration_evidence});
+}
+for (const p of selectedResearch.events.filter(p => p.registered || /^Registered/i.test(p.registration_status || ''))) {
+  const e = events.find(e => e.rsvp === p.url);
+  if (e) Object.assign(e, {registered: true, registrationStatus: p.registration_status, statusLabel: p.registration_status, rsvpStatus: p.registration_status, desc: (p.description || '') + '\n' + (p.registration_confirmation || '') + '\n' + (p.registration_evidence || 'Registered.'), tags: ['Partner party', 'Registered'], registrationEvidence: p.registration_evidence});
 }
 const dinnerResearch = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/research/opsguru-dinner-2026-11-16.json', 'utf8')).event;
 events.push({

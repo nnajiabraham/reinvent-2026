@@ -1694,39 +1694,67 @@ TRANSP:TRANSPARENT
 COLOR:banana
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-p-cloudflare-after-dark@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T190000
+DTEND;TZID=America/Los_Angeles:20261202T223000
+SUMMARY:Cloudflare After Dark with Steve Aoki and the Spazmatics [alternati
+ ve]
+LOCATION:The Linq / Category 10\, Brooklyn Bowl\, 3545 S Las Vegas Blvd\, L
+ as Vegas\, NV 89109
+DESCRIPTION:Status: Registered\nRoom: Brooklyn Bowl\nAlternative to: AMPED 
+ AMPED: A Startup + Industry Event (Wed evening)\nRSVP: https://luma.com/1g
+ 0gnk5e (Registered)\n\nCloudflare After Dark at Brooklyn Bowl. Live perfor
+ mances by Steve Aoki and the Spazmatics\, bowling\, food\, and an open bar
+ . Registered Nov 29\, 2026 (Luma confirmation: You're In). Abraham says he
+  likely won't go\, so this is a low-ranked Wednesday-evening alternative t
+ o AMPED (7:00–10:30 PM at AREA15)\, which stays reserved and locked and 
+ is not in this swap group. The Afterparty remains the top alternative.\nRe
+ gistered Nov 29\, 2026. Luma confirmation: You're In.\n\nAddress: 3545 S L
+ as Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/sea
+ rch/?api=1&query=Brooklyn%20Bowl%2C%203545%20S%20Las%20Vegas%20Blvd%2C%20L
+ as%20Vegas%2C%20NV%2089109\nSource: https://luma.com/1g0gnk5e
+URL:https://luma.com/1g0gnk5e
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-selected-n68xcyez@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261202T170000
 DTEND;TZID=America/Los_Angeles:20261202T190000
-SUMMARY:★ AWS re:Invent: Tailscale Happy Hour [RSVP needed]
+SUMMARY:★ AWS re:Invent: Tailscale Happy Hour [pending host approval]
 LOCATION:Caesars Palace\, Vista Cocktail Lounge\, Vista Cocktail Lounge\, 3
  570 Las Vegas Boulevard South\, Caesars Palace Dr\, Las Vegas\, NV 89109\,
   USA
-DESCRIPTION:Status: Not registered — awaiting details ★ Abraham's pick\
- nRoom: Vista Cocktail Lounge\nRSVP: https://luma.com/n68xcyez (Not registe
- red — awaiting details · free\; host approval required after submission
- )\n\nYour re:Invent happy hour awaits.\nJoin Tailscale and friends for dri
- nks\, good company\, and a well-earned break from the re:Invent rush.\nWe'
- re bringing together engineering\, security\, and infrastructure leaders f
- or a happy hour away from the busy conference floor. Whether you're lookin
- g to catch up with familiar faces\, meet new people\, or simply unwind aft
- er a packed day\, we'd love to see you there.\nSpace is limited. Save your
-  spot and join us for happy hour!\nHosted by Tailscale in partnership with
-  Latacora\, Vercel\, and Fours.\nAbout our sponsors\nVercel\n is agentic i
- nfrastructure for every AI agent\, app and website. Trusted by teams at so
- me of the world’s largest companies\, Vercel helps builders ship what's 
- next and handle deployment\, security\, governance and global delivery.\nL
- atacora\n builds information security practices for growing tech-forward b
- usinesses.\nFours\n (formerly Suger) helps software companies sell with an
- d through cloud marketplaces\, hyperscalers\, and partners\, connecting ev
- ery indirect deal from the first partner signal to recognized revenue.\nNo
- t registered — awaiting details\; no RSVP submitted or confirmed. Host d
- etails checked Nov 8\, 2026.\n\nAddress: Vista Cocktail Lounge\, 3570 Las 
- Vegas Boulevard South\, Caesars Palace Dr\, Las Vegas\, NV 89109\, USA\nMa
- p: https://www.google.com/maps/search/?api=1&query=Caesars%20Palace%2C%20V
- ista%20Cocktail%20Lounge%2C%203570%20Las%20Vegas%20Boulevard%20South%2C%20
- Caesars%20Palace%20Dr%2C%20Las%20Vegas%2C%20NV%2089109%2C%20USA\nSource: h
- ttps://luma.com/n68xcyez
+DESCRIPTION:Status: Request submitted · pending host approval ★ Abraham'
+ s pick\nRoom: Vista Cocktail Lounge\nRSVP: https://luma.com/n68xcyez (Requ
+ est submitted · pending host approval)\n\nYour re:Invent happy hour await
+ s.\nJoin Tailscale and friends for drinks\, good company\, and a well-earn
+ ed break from the re:Invent rush.\nWe're bringing together engineering\, s
+ ecurity\, and infrastructure leaders for a happy hour away from the busy c
+ onference floor. Whether you're looking to catch up with familiar faces\, 
+ meet new people\, or simply unwind after a packed day\, we'd love to see y
+ ou there.\nSpace is limited. Save your spot and join us for happy hour!\nH
+ osted by Tailscale in partnership with Latacora\, Vercel\, and Fours.\nAbo
+ ut our sponsors\nVercel\n is agentic infrastructure for every AI agent\, a
+ pp and website. Trusted by teams at some of the world’s largest companie
+ s\, Vercel helps builders ship what's next and handle deployment\, securit
+ y\, governance and global delivery.\nLatacora\n builds information securit
+ y practices for growing tech-forward businesses.\nFours\n (formerly Suger)
+  helps software companies sell with and through cloud marketplaces\, hyper
+ scalers\, and partners\, connecting every indirect deal from the first par
+ tner signal to recognized revenue.\nThank you. Your request has been submi
+ tted. We'll let you know if the host approves your registration.\nNot conf
+ irmed: awaiting host approval.\n\nAddress: Vista Cocktail Lounge\, 3570 La
+ s Vegas Boulevard South\, Caesars Palace Dr\, Las Vegas\, NV 89109\, USA\n
+ Map: https://www.google.com/maps/search/?api=1&query=Caesars%20Palace%2C%2
+ 0Vista%20Cocktail%20Lounge%2C%203570%20Las%20Vegas%20Boulevard%20South%2C%
+ 20Caesars%20Palace%20Dr%2C%20Las%20Vegas%2C%20NV%2089109%2C%20USA\nSource:
+  https://luma.com/n68xcyez
 URL:https://luma.com/n68xcyez
 CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
  er party
@@ -1796,21 +1824,25 @@ UID:reinvent2026-selected-stripe-at-reinvent2026@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261130T080000
 DTEND;TZID=America/Los_Angeles:20261130T140000
-SUMMARY:★ Stripe Day Party [RSVP needed]
+SUMMARY:★ Stripe Day Party [registered]
 LOCATION:Mon Ami Gabi\, Mon Ami Gabi\, 3655 South Las Vegas Boulevard\, Las
   Vegas\, NV
-DESCRIPTION:Status: Not registered — awaiting details ★ Abraham's pick\
- nRoom: Mon Ami Gabi\nRSVP: https://stripe.events/stripe-at-reinvent2026 (N
- ot registered — awaiting details)\n\n\nNot registered — awaiting detai
- ls\; no RSVP submitted or confirmed. Host details checked Nov 8\, 2026.\n\
- nAddress: Mon Ami Gabi\, 3655 South Las Vegas Boulevard\, Las Vegas\, NV\n
- Map: https://www.google.com/maps/search/?api=1&query=Mon%20Ami%20Gabi%2C%2
- 03655%20South%20Las%20Vegas%20Boulevard%2C%20Las%20Vegas%2C%20NV\nSource: 
- https://stripe.events/stripe-at-reinvent2026
+DESCRIPTION:Status: Registered ★ Abraham's pick\nRoom: Mon Ami Gabi\nRSVP
+ : https://stripe.events/stripe-at-reinvent2026 (Registered)\n\nStripe Day 
+ Party at Mon Ami Gabi\, 3655 S Las Vegas Blvd. 8:00 AM–2:00 PM PST on Mo
+ nday Nov 30. A re:Invent pass is required. Stays on the main calendar even
+  though it overlaps reserved AIM401-R (Mon 8:30–9:30 AM) and the DAT416-
+ R alternative\; those reservations are not removed.\nYou've successfully r
+ egistered\nRegistered Nov 29\, 2026. Stripe confirmation: You've successfu
+ lly registered. re:Invent pass required.\n\nAddress: Mon Ami Gabi\, 3655 S
+ outh Las Vegas Boulevard\, Las Vegas\, NV\nMap: https://www.google.com/map
+ s/search/?api=1&query=Mon%20Ami%20Gabi%2C%203655%20South%20Las%20Vegas%20B
+ oulevard%2C%20Las%20Vegas%2C%20NV\nSource: https://stripe.events/stripe-at
+ -reinvent2026
 URL:https://stripe.events/stripe-at-reinvent2026
 CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
  er party
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 COLOR:banana
 BEGIN:VALARM

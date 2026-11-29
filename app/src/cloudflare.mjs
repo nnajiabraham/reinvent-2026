@@ -52,7 +52,7 @@ function ev(partial) {
 }
 
 const WORKSHOP_NOTE = 'Registration required. Workshop space is limited; Cloudflare reviews every registration and emails to confirm. Overlapping workshops cannot be selected together on the form. Bring a laptop; Cloudflare will provide an account if needed.';
-const AFTER_DARK_NOTE = 'Registration required for After Dark. Cloudflare reviews every registration and emails to confirm. Capacity was not listed. Street address for Brooklyn Bowl was not listed on Cloudflare’s event pages.';
+const AFTER_DARK_NOTE = 'After Dark was registered Nov 29, 2026 via Luma (confirmation: You\'re In). Capacity was not listed. Brooklyn Bowl is at 3545 S Las Vegas Blvd. The Luma listing runs until 10:30 PM Pacific (Cloudflare\'s event pages previously listed 10:00 PM).';
 const WALKIN_NOTE = 'Walk-ins welcome. Nothing to pick on the registration form.';
 const ARCH_NOTE = 'Cloudflare lists only this numbered title; no further session abstract was published on the event or registration pages.';
 
@@ -125,20 +125,20 @@ function buildRaw() {
   }
   out.push(ev({
     id: 'cf-dec-2-after-dark',
-    slug: 'dec-2-after-dark',
     title: 'After Dark',
     type: 'Social',
-    start: '2026-12-02T19:00', end: '2026-12-02T22:00',
+    start: '2026-12-02T19:00', end: '2026-12-02T22:30',
     venue: 'LINQ',
     room: 'Brooklyn Bowl',
-    address: 'Brooklyn Bowl, Las Vegas (street address not listed on Cloudflare’s event pages)',
-    mapsQuery: 'Brooklyn Bowl, Las Vegas',
-    statusLabel: 'Registration required',
+    address: 'Brooklyn Bowl, 3545 S Las Vegas Blvd, Las Vegas, NV 89109',
+    mapsQuery: 'Brooklyn Bowl, 3545 S Las Vegas Blvd, Las Vegas, NV 89109',
+    rsvp: 'https://luma.com/1g0gnk5e',
+    statusLabel: 'Registered Nov 29 (Luma)',
     registrationRequired: true,
     registrationMode: 'review-and-confirm',
-    capacityNote: 'Registration required. Capacity was not listed. Cloudflare reviews every registration and emails you to confirm.',
-    desc: AFTER_DARK_NOTE + ' Cloudflare describes bowling, music, food, an open bar and curated food stations, live entertainment, and a dedicated partner lounge. Doors 7:00 PM, until 10:00 PM Pacific.',
-    tags: ['Cloudflare', 'Region: Earth', 'After Dark', 'Registration required'],
+    capacityNote: 'Registered Nov 29, 2026 via Luma. Capacity was not listed.',
+    desc: AFTER_DARK_NOTE + ' Luma lists live performances by Steve Aoki and the Spazmatics, bowling, food, and an open bar. Doors 7:00 PM, until 10:30 PM Pacific. On the trip calendar this is a low-ranked Wednesday-evening alternative to AMPED, which stays reserved and locked.',
+    tags: ['Cloudflare', 'Region: Earth', 'After Dark', 'Registered'],
     track: 'after-dark',
   }));
   out.push({
@@ -242,12 +242,12 @@ export function buildCloudflare(EVENTS, PARTIES, RI) {
     meta: {
       name: 'Region: Earth · Cloudflare in Las Vegas',
       when: 'Dec 1–3, 2026',
-      where: 'Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109 (everything except After Dark). After Dark is at Brooklyn Bowl, Wed Dec 2, 7:00–10:00 PM Pacific.',
+      where: 'Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109 (everything except After Dark). After Dark is at Brooklyn Bowl, 3545 S Las Vegas Blvd, Wed Dec 2, 7:00–10:30 PM Pacific.',
       times: CF_SOURCES.tzNote,
       register: CF_SOURCES.register,
       page: CF_SOURCES.page,
       checkedOn: CF_SOURCES.checkedOn,
-      note: 'These events are listed here only. They are not on the main calendar and are not in reinvent-2026-all.ics. Nothing has been registered. Workshops and After Dark need registration (limited workshop space; Cloudflare emails to confirm). The Expert Bar and happy hours take walk-ins. Meetings can be requested on the same form; exact times are confirmed by email.',
+      note: 'Workshops and most of these events are listed here only and are not on the main calendar or in reinvent-2026-all.ics. After Dark was registered Nov 29 via Luma (You\'re In) and also appears on the trip calendar as a low-ranked Wednesday-evening alternative to AMPED; AMPED stays reserved and locked. Workshops still need registration (limited workshop space; Cloudflare emails to confirm). The Expert Bar and happy hours take walk-ins. Meetings can be requested on the same form; exact times are confirmed by email.',
     },
     groups: {
       hard: groups.hard.map(e => e.id),

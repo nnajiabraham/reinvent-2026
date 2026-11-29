@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-11-29",
+  "source": "https://luma.com/1g0gnk5e",
+  "official_page": "https://www.cloudflare.com/events/vegas/",
+  "id": "p-cloudflare-after-dark",
+  "name": "Cloudflare After Dark with Steve Aoki and the Spazmatics",
+  "host": "Cloudflare",
+  "start_at": "2026-12-03T03:00:00.000Z",
+  "end_at": "2026-12-03T06:30:00.000Z",
+  "timezone": "America/Los_Angeles",
+  "start_local": "2026-12-02T19:00:00-08:00",
+  "end_local": "2026-12-02T22:30:00-08:00",
+  "venue": "LINQ",
+  "room": "Brooklyn Bowl",
+  "address": "3545 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "mapsQuery": "Brooklyn Bowl, 3545 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "rsvp": "https://luma.com/1g0gnk5e",
+  "registration": {
+    "state": "registered",
+    "submitted_on": "2026-11-29",
+    "status": "Registered",
+    "confirmation": "You're In",
+    "evidence": "Registered Nov 29, 2026. Luma confirmation: You're In."
+  },
+  "description": "Cloudflare After Dark at Brooklyn Bowl. Live performances by Steve Aoki and the Spazmatics, bowling, food, and an open bar. Registered Nov 29, 2026 (Luma confirmation: You're In). Abraham says he likely won't go, so this is a low-ranked Wednesday-evening alternative to AMPED (7:00–10:30 PM at AREA15), which stays reserved and locked and is not in this swap group. The Afterparty remains the top alternative."
+}

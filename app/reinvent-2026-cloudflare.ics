@@ -481,49 +481,6 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:reinvent2026-cf-happy-hour-2026-12-02@abraham-trip.local
-DTSTAMP:20261116T230000Z
-DTSTART;TZID=America/Los_Angeles:20261202T170000
-DTEND;TZID=America/Los_Angeles:20261202T193000
-SUMMARY:Happy Hour
-LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
- gas Blvd\, Las Vegas\, NV 89109
-DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
- cloudflare.com/events/vegas/register/ ()\n\nDaily happy hour at Category 1
- 0. Network with peers over drinks. Walk-ins welcome. Nothing to pick on th
- e registration form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las
-  Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Ca
- tegory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%20
- 89109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cal
- endar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ha
- ppy%20Hour&dates=20261202T170000/20261202T193000&ctz=America%2FLos_Angeles
- &details=Walk-ins%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20regi
- stered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%
- 2F%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%
- 3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DC
- ategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las
- %2520Vegas%252C%2520NV%252089109%0A%0ADaily%20happy%20hour%20at%20Category
- %2010.%20Network%20with%20peers%20over%20drinks.%20Walk-ins%20welcome.%20N
- othing%20to%20pick%20on%20the%20registration%20form.&location=The%20Linq%2
- 0%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%2
- 0Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
-URL:https://www.cloudflare.com/events/vegas/register/
-CATEGORIES:re:Invent 2026,cloudflare,Walk-in
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-COLOR:banana
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Happy Hour in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Happy Hour in 10 min
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:reinvent2026-cf-happy-hour-2026-12-03@abraham-trip.local
 DTSTAMP:20261116T230000Z
 DTSTART;TZID=America/Los_Angeles:20261203T170000
@@ -932,42 +889,85 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-cf-happy-hour-2026-12-02@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261202T170000
+DTEND;TZID=America/Los_Angeles:20261202T193000
+SUMMARY:Happy Hour
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nDaily happy hour at Category 1
+ 0. Network with peers over drinks. Walk-ins welcome. Nothing to pick on th
+ e registration form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las
+  Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Ca
+ tegory%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%20
+ 89109\nSource: https://www.cloudflare.com/events/vegas/\nAdd to Google Cal
+ endar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ha
+ ppy%20Hour&dates=20261202T170000/20261202T193000&ctz=America%2FLos_Angeles
+ &details=Walk-ins%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20regi
+ stered)%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%
+ 2F%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%
+ 3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DC
+ ategory%252010%252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las
+ %2520Vegas%252C%2520NV%252089109%0A%0ADaily%20happy%20hour%20at%20Category
+ %2010.%20Network%20with%20peers%20over%20drinks.%20Walk-ins%20welcome.%20N
+ othing%20to%20pick%20on%20the%20registration%20form.&location=The%20Linq%2
+ 0%2F%20Category%2010%2C%20Category%2010%2C%20Category%2010%2C%203555%20S%2
+ 0Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Hour in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-cf-dec-2-after-dark@abraham-trip.local
 DTSTAMP:20261116T230000Z
 DTSTART;TZID=America/Los_Angeles:20261202T190000
-DTEND;TZID=America/Los_Angeles:20261202T220000
+DTEND;TZID=America/Los_Angeles:20261202T223000
 SUMMARY:After Dark
-LOCATION:The Linq / Category 10\, Brooklyn Bowl\, Brooklyn Bowl\, Las Vegas
-  (street address not listed on Cloudflare’s event pages)
-DESCRIPTION:Status: Registration required\nRoom: Brooklyn Bowl\nRSVP: https
- ://www.cloudflare.com/events/vegas/register/?session=dec-2-after-dark ()\n
- \nRegistration required for After Dark. Cloudflare reviews every registrat
- ion and emails to confirm. Capacity was not listed. Street address for Bro
- oklyn Bowl was not listed on Cloudflare’s event pages. Cloudflare descri
- bes bowling\, music\, food\, an open bar and curated food stations\, live 
- entertainment\, and a dedicated partner lounge. Doors 7:00 PM\, until 10:0
- 0 PM Pacific.\n\nAddress: Brooklyn Bowl\, Las Vegas (street address not li
- sted on Cloudflare’s event pages)\nMap: https://www.google.com/maps/sear
- ch/?api=1&query=Brooklyn%20Bowl%2C%20Las%20Vegas\nSource: https://www.clou
- dflare.com/events/vegas/\nAdd to Google Calendar: https://calendar.google.
- com/calendar/render?action=TEMPLATE&text=After%20Dark&dates=20261202T19000
- 0/20261202T220000&ctz=America%2FLos_Angeles&details=Registration%20require
- d%0ARoom%3A%20Brooklyn%20Bowl%0ARSVP%20(not%20registered)%3A%20https%3A%2F
- %2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%3Fsession%3Ddec-2-aft
- er-dark%0ALink%3A%20https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0
- AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26quer
- y%3DBrooklyn%2520Bowl%252C%2520Las%2520Vegas%0A%0ARegistration%20required%
- 20for%20After%20Dark.%20Cloudflare%20reviews%20every%20registration%20and%
- 20emails%20to%20confirm.%20Capacity%20was%20not%20listed.%20Street%20addre
- ss%20for%20Brooklyn%20Bowl%20was%20not%20listed%20on%20Cloudflare%E2%80%99
- s%20event%20pages.%20Cloudflare%20describes%20bowling%2C%20music%2C%20food
- %2C%20an%20open%20bar%20and%20curated%20food%20stations%2C%20live%20entert
- ainment%2C%20and%20a%20dedicated%20partner%20lounge.%20Doors%207%3A00%20PM
- %2C%20%E2%80%A6&location=The%20Linq%20%2F%20Category%2010%2C%20Brooklyn%20
- Bowl%2C%20Brooklyn%20Bowl%2C%20Las%20Vegas%20(street%20address%20not%20lis
- ted%20on%20Cloudflare%E2%80%99s%20event%20pages)
-URL:https://www.cloudflare.com/events/vegas/register/?session=dec-2-after-d
- ark
+LOCATION:The Linq / Category 10\, Brooklyn Bowl\, Brooklyn Bowl\, 3545 S La
+ s Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Registered Nov 29 (Luma)\nRoom: Brooklyn Bowl\nRSVP: ht
+ tps://luma.com/1g0gnk5e ()\n\nAfter Dark was registered Nov 29\, 2026 via 
+ Luma (confirmation: You're In). Capacity was not listed. Brooklyn Bowl is 
+ at 3545 S Las Vegas Blvd. The Luma listing runs until 10:30 PM Pacific (Cl
+ oudflare's event pages previously listed 10:00 PM). Luma lists live perfor
+ mances by Steve Aoki and the Spazmatics\, bowling\, food\, and an open bar
+ . Doors 7:00 PM\, until 10:30 PM Pacific. On the trip calendar this is a l
+ ow-ranked Wednesday-evening alternative to AMPED\, which stays reserved an
+ d locked.\n\nAddress: Brooklyn Bowl\, 3545 S Las Vegas Blvd\, Las Vegas\, 
+ NV 89109\nMap: https://www.google.com/maps/search/?api=1&query=Brooklyn%20
+ Bowl%2C%203545%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\n
+ Source: https://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: 
+ https://calendar.google.com/calendar/render?action=TEMPLATE&text=After%20D
+ ark&dates=20261202T190000/20261202T223000&ctz=America%2FLos_Angeles&detail
+ s=Registered%20Nov%2029%20(Luma)%0ARoom%3A%20Brooklyn%20Bowl%0ARSVP%20(not
+ %20registered)%3A%20https%3A%2F%2Fluma.com%2F1g0gnk5e%0ALink%3A%20https%3A
+ %2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%3A%20https%3A%2F%2Fwww.
+ google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DBrooklyn%2520Bowl%252C%2
+ 5203545%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las%2520Vegas%252C%2520N
+ V%252089109%0A%0AAfter%20Dark%20was%20registered%20Nov%2029%2C%202026%20vi
+ a%20Luma%20(confirmation%3A%20You're%20In).%20Capacity%20was%20not%20liste
+ d.%20Brooklyn%20Bowl%20is%20at%203545%20S%20Las%20Vegas%20Blvd.%20The%20Lu
+ ma%20listing%20runs%20until%2010%3A30%20PM%20Pacific%20(Cloudflare's%20eve
+ nt%20pages%20previously%20listed%2010%3A00%20PM).%20Luma%20lists%20live%20
+ performances%20by%20Steve%20Aoki%20and%20the%20Spazmatics%2C%20bowling%2C%
+ 20food%2C%20and%20an%20open%20bar.%20Doors%207%3A00%20P%E2%80%A6&location=
+ The%20Linq%20%2F%20Category%2010%2C%20Brooklyn%20Bowl%2C%20Brooklyn%20Bowl
+ %2C%203545%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
+URL:https://luma.com/1g0gnk5e
 CATEGORIES:re:Invent 2026,cloudflare,Social
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

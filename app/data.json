@@ -1338,7 +1338,45 @@
   "techTweeterLabel": "Cool tech tweeter leaders",
   "registrationEvidence": "Request submitted Nov 28, 2026 with nnajiabraham@gmail.com, company PolicyMe. Awaiting host approval.",
   "altGroup": "g-wed-eve",
-  "alternatives": []
+  "alternatives": [
+   "p-cloudflare-after-dark"
+  ]
+ },
+ {
+  "id": "p-cloudflare-after-dark",
+  "code": "",
+  "title": "Cloudflare After Dark with Steve Aoki and the Spazmatics",
+  "host": "Cloudflare",
+  "status": "partner",
+  "statusLabel": "Registered",
+  "registrationStatus": "Registered",
+  "registered": true,
+  "sourceCategory": "partner-party",
+  "type": "Partner party",
+  "start_at": "2026-12-03T03:00:00.000Z",
+  "end_at": "2026-12-03T06:30:00.000Z",
+  "timezone": "America/Los_Angeles",
+  "start": "2026-12-02T19:00",
+  "end": "2026-12-02T22:30",
+  "venue": "LINQ",
+  "room": "Brooklyn Bowl",
+  "address": "3545 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "mapsQuery": "Brooklyn Bowl, 3545 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "rsvp": "https://luma.com/1g0gnk5e",
+  "rsvpStatus": "Registered",
+  "source": "https://luma.com/1g0gnk5e",
+  "desc": "Cloudflare After Dark at Brooklyn Bowl. Live performances by Steve Aoki and the Spazmatics, bowling, food, and an open bar. Registered Nov 29, 2026 (Luma confirmation: You're In). Abraham says he likely won't go, so this is a low-ranked Wednesday-evening alternative to AMPED (7:00–10:30 PM at AREA15), which stays reserved and locked and is not in this swap group. The Afterparty remains the top alternative.\nRegistered Nov 29, 2026. Luma confirmation: You're In.",
+  "tags": [
+   "Partner party",
+   "Registered"
+  ],
+  "unverified": false,
+  "picks": false,
+  "registrationEvidence": "Registered Nov 29, 2026. Luma confirmation: You're In.",
+  "altGroup": "g-wed-eve",
+  "alternatives": [
+   "p-fireworks-afterparty"
+  ]
  },
  {
   "id": "i-badge-las",
@@ -1788,8 +1826,8 @@
   "host": "Fours (Formerly Suger), Tailscale",
   "title": "AWS re:Invent: Tailscale Happy Hour",
   "status": "partner",
-  "statusLabel": "Not registered — awaiting details",
-  "registrationStatus": "Not registered — awaiting details",
+  "statusLabel": "Request submitted · pending host approval",
+  "registrationStatus": "Pending Approval",
   "start_at": "2026-12-03T01:00:00.000Z",
   "end_at": "2026-12-03T03:00:00.000Z",
   "timezone": "America/Los_Angeles",
@@ -1802,16 +1840,17 @@
   "room": "Vista Cocktail Lounge",
   "address": "Vista Cocktail Lounge, 3570 Las Vegas Boulevard South, Caesars Palace Dr, Las Vegas, NV 89109, USA",
   "rsvp": "https://luma.com/n68xcyez",
-  "rsvpStatus": "Not registered — awaiting details · free; host approval required after submission",
+  "rsvpStatus": "Request submitted · pending host approval",
   "source": "https://luma.com/n68xcyez",
-  "desc": "Your re:Invent happy hour awaits.\nJoin Tailscale and friends for drinks, good company, and a well-earned break from the re:Invent rush.\nWe're bringing together engineering, security, and infrastructure leaders for a happy hour away from the busy conference floor. Whether you're looking to catch up with familiar faces, meet new people, or simply unwind after a packed day, we'd love to see you there.\nSpace is limited. Save your spot and join us for happy hour!\nHosted by Tailscale in partnership with Latacora, Vercel, and Fours.\nAbout our sponsors\nVercel\n is agentic infrastructure for every AI agent, app and website. Trusted by teams at some of the world’s largest companies, Vercel helps builders ship what's next and handle deployment, security, governance and global delivery.\nLatacora\n builds information security practices for growing tech-forward businesses.\nFours\n (formerly Suger) helps software companies sell with and through cloud marketplaces, hyperscalers, and partners, connecting every indirect deal from the first partner signal to recognized revenue.\nNot registered — awaiting details; no RSVP submitted or confirmed. Host details checked Nov 8, 2026.",
+  "desc": "Your re:Invent happy hour awaits.\nJoin Tailscale and friends for drinks, good company, and a well-earned break from the re:Invent rush.\nWe're bringing together engineering, security, and infrastructure leaders for a happy hour away from the busy conference floor. Whether you're looking to catch up with familiar faces, meet new people, or simply unwind after a packed day, we'd love to see you there.\nSpace is limited. Save your spot and join us for happy hour!\nHosted by Tailscale in partnership with Latacora, Vercel, and Fours.\nAbout our sponsors\nVercel\n is agentic infrastructure for every AI agent, app and website. Trusted by teams at some of the world’s largest companies, Vercel helps builders ship what's next and handle deployment, security, governance and global delivery.\nLatacora\n builds information security practices for growing tech-forward businesses.\nFours\n (formerly Suger) helps software companies sell with and through cloud marketplaces, hyperscalers, and partners, connecting every indirect deal from the first partner signal to recognized revenue.\nThank you. Your request has been submitted. We'll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
   "tags": [
    "Partner party",
-   "Not registered — awaiting details",
-   "Host details verified Nov 8"
+   "Request submitted",
+   "Pending host approval"
   ],
   "unverified": false,
   "picks": true,
+  "registrationEvidence": "Submitted Nov 29, 2026; company PolicyMe; job title Senior Software Engineer. Awaiting host approval.",
   "mapsQuery": "Caesars Palace, Vista Cocktail Lounge, 3570 Las Vegas Boulevard South, Caesars Palace Dr, Las Vegas, NV 89109, USA"
  },
  {
@@ -1857,8 +1896,8 @@
   "host": "Stripe",
   "title": "Stripe Day Party",
   "status": "partner",
-  "statusLabel": "Not registered — awaiting details",
-  "registrationStatus": "Not registered — awaiting details",
+  "statusLabel": "Registered",
+  "registrationStatus": "Registered",
   "start_at": null,
   "end_at": null,
   "timezone": "America/Los_Angeles",
@@ -1871,16 +1910,17 @@
   "room": "Mon Ami Gabi",
   "address": "Mon Ami Gabi, 3655 South Las Vegas Boulevard, Las Vegas, NV",
   "rsvp": "https://stripe.events/stripe-at-reinvent2026",
-  "rsvpStatus": "Not registered — awaiting details",
+  "rsvpStatus": "Registered",
   "source": "https://stripe.events/stripe-at-reinvent2026",
-  "desc": "\nNot registered — awaiting details; no RSVP submitted or confirmed. Host details checked Nov 8, 2026.",
+  "desc": "Stripe Day Party at Mon Ami Gabi, 3655 S Las Vegas Blvd. 8:00 AM–2:00 PM PST on Monday Nov 30. A re:Invent pass is required. Stays on the main calendar even though it overlaps reserved AIM401-R (Mon 8:30–9:30 AM) and the DAT416-R alternative; those reservations are not removed.\nYou've successfully registered\nRegistered Nov 29, 2026. Stripe confirmation: You've successfully registered. re:Invent pass required.",
   "tags": [
    "Partner party",
-   "Not registered — awaiting details",
-   "Host details verified Nov 8"
+   "Registered"
   ],
   "unverified": false,
   "picks": true,
+  "registered": true,
+  "registrationEvidence": "Registered Nov 29, 2026. Stripe confirmation: You've successfully registered. re:Invent pass required.",
   "mapsQuery": "Mon Ami Gabi, 3655 South Las Vegas Boulevard, Las Vegas, NV"
  },
  {

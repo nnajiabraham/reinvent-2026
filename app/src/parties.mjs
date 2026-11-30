@@ -133,6 +133,9 @@ rows.push({ day: '2026-12-03', start: '2026-12-03T18:45', end: '2026-12-03T19:15
 export function buildParties(EVENTS) {
   const norm = u => (u || '').split('?')[0].replace(/\/$/, '').toLowerCase();
   const out = rows.map((r, i) => ({ id: 'pp-' + String(i + 1).padStart(3, '0'), ...r }));
+  for (const r of out) {
+    if (norm(r.rsvp) === 'https://clickhouse.com/houseparty/reinvent') r.rsvp = 'https://luma.com/85fo8u3e';
+  }
   // link to calendar partner events
   for (const r of out) {
     const ev = EVENTS.find(e => e.rsvp && norm(e.rsvp) === norm(r.rsvp) && e.start && e.start.slice(0, 10) === r.day);

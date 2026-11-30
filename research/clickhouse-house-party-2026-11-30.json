@@ -1,0 +1,118 @@
+{
+  "checked_on": "2026-11-30",
+  "source": "https://luma.com/85fo8u3e",
+  "official_page": "https://clickhouse.com/houseparty/reinvent",
+  "api": "https://api.luma.com/url?url=85fo8u3e",
+  "event_api_id": "evt-8PHpZiVTF1cMWW5",
+  "id": "p-clickhouse",
+  "name": "ClickHouse House Party feat. The Chainsmokers",
+  "luma_name": "House Party",
+  "host": "ClickHouse",
+  "hosts": [
+    "ClickHouse Events"
+  ],
+  "calendar": "ClickHouse Events",
+  "start_at": "2026-12-02T05:00:00.000Z",
+  "end_at": "2026-12-02T08:00:00.000Z",
+  "timezone": "America/Los_Angeles",
+  "start_local": "2026-12-01T21:00:00-08:00",
+  "end_local": "2026-12-02T00:00:00-08:00",
+  "venue": "WYNN",
+  "room": "Intrigue Nightclub",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "location": {
+    "address": "Intrigue Nightclub",
+    "full_address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+    "city_state": "Las Vegas, NV"
+  },
+  "rsvp": "https://luma.com/85fo8u3e",
+  "ticket_info": {
+    "is_free": true,
+    "is_sold_out": false,
+    "require_approval": true,
+    "spots_remaining": 140,
+    "is_near_capacity": false
+  },
+  "registration_availability": "open",
+  "sold_out": false,
+  "waitlist_active": false,
+  "guest_count": 2860,
+  "name_requirement": "first-last",
+  "phone_number_requirement": null,
+  "ticket_types": [
+    {
+      "name": "General Admission",
+      "type": "free",
+      "require_approval": true,
+      "num_guests": 747
+    }
+  ],
+  "registration_questions": [
+    {
+      "label": "What company do you work for?",
+      "required": true,
+      "question_type": "company",
+      "job_title_label": "What is your job title?",
+      "collect_job_title": true
+    },
+    {
+      "label": "Are you registered for AWS re:Invent?",
+      "required": true,
+      "question_type": "dropdown",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "label": "Use Case",
+      "required": true,
+      "question_type": "multi-select",
+      "options": [
+        "Real-time analytics",
+        "Observability",
+        "Data warehousing",
+        "AI and agentic applications",
+        "LLM observability and evals (Langfuse)",
+        "Postgres plus analytics",
+        "Migrating or comparing",
+        "other"
+      ]
+    },
+    {
+      "label": "Want to tell us more about how you use ClickHouse?",
+      "required": false,
+      "question_type": "text"
+    },
+    {
+      "label": "What is your LinkedIn profile?",
+      "required": false,
+      "question_type": "linkedin"
+    },
+    {
+      "label": "Were you referred by someone for this ticket?",
+      "required": false,
+      "question_type": "text"
+    },
+    {
+      "label": "Terms and Conditions (ClickHouse Event Terms and Privacy Policy)",
+      "required": true,
+      "question_type": "terms"
+    }
+  ],
+  "registration": {
+    "state": "pending",
+    "status": "Pending Approval",
+    "submitted_on": "2026-11-30",
+    "submitted_at_local": "2026-11-30T15:41:00-08:00",
+    "confirmation": "Request submitted \u00b7 pending host approval",
+    "evidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted \u00b7 pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo."
+  },
+  "clashes": [
+    "Does not overlap the registered OpsGuru dinner (Tue 6:00\u20138:00 PM at Scarpetta, The Cosmopolitan).",
+    "Touches pending AWS re:Invent Pit Stop, which ends Tue 9:00 PM at F1 Arcade, Caesars Palace, as this event starts 9:00 PM at the Wynn.",
+    "Overlaps unconfirmed House of Valkey (6:00\u201310:00 PM, Palazzo), Somewhere Over the PR (6:30\u20139:30 PM, Sphere), and Datadog Off Leash (7:00\u201310:00 PM, Brooklyn Bowl)."
+  ],
+  "description": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00\u20138:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed."
+}

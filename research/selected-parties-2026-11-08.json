@@ -391,6 +391,86 @@
       "registration_submitted_on": "2026-11-30",
       "description": "House of Kube at the INDUSTRIAL event space, 2330 S Industrial Rd, Las Vegas. 7:00 PM Monday Nov 30 through 1:00 AM Tuesday Dec 1 PST. Hosted by Platform Engineering with Tailscale, Plural Labs, Qodo, Temporal, and Palo Alto Networks. Free entry; no re:Invent ticket required. Off-Strip, so take a rideshare. Stays on the main calendar even though it overlaps the Developer Keynote (KEY001, 7:30\u20138:45 PM at Venetian Ballroom E) and Datadog Welcome Happy Hour (6:00\u20138:30 PM at Bazaar Meat, Palazzo). The Expo Welcome Reception ends at 7:00 PM. Those events and reservations are not removed.",
       "live_note": "Public Luma API on Nov 30, 2026: registration_availability open, require_approval false, Standard ticket free, guest_count 3392, not sold out. Individual guest status is not visible without a Luma session. Invite or tracking query parameters are not stored in this repo."
+    },
+    {
+      "url": "https://luma.com/85fo8u3e",
+      "name": "ClickHouse House Party feat. The Chainsmokers",
+      "registration_status": "Pending Approval",
+      "start_at": "2026-12-02T05:00:00.000Z",
+      "end_at": "2026-12-02T08:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2026-12-01T21:00:00-08:00",
+      "end_local": "2026-12-02T00:00:00-08:00",
+      "location": {
+        "address": "Intrigue Nightclub",
+        "full_address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+        "city_state": "Las Vegas, NV"
+      },
+      "source": "https://luma.com/85fo8u3e",
+      "registration_questions": [
+        {
+          "label": "What company do you work for?",
+          "required": true,
+          "question_type": "company",
+          "job_title_label": "What is your job title?",
+          "collect_job_title": true
+        },
+        {
+          "label": "Are you registered for AWS re:Invent?",
+          "required": true,
+          "question_type": "dropdown",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "label": "Use Case",
+          "required": true,
+          "question_type": "multi-select",
+          "options": [
+            "Real-time analytics",
+            "Observability",
+            "Data warehousing",
+            "AI and agentic applications",
+            "LLM observability and evals (Langfuse)",
+            "Postgres plus analytics",
+            "Migrating or comparing",
+            "other"
+          ]
+        },
+        {
+          "label": "Want to tell us more about how you use ClickHouse?",
+          "required": false,
+          "question_type": "text"
+        },
+        {
+          "label": "What is your LinkedIn profile?",
+          "required": false,
+          "question_type": "linkedin"
+        },
+        {
+          "label": "Were you referred by someone for this ticket?",
+          "required": false,
+          "question_type": "text"
+        },
+        {
+          "label": "Terms and Conditions (ClickHouse Event Terms and Privacy Policy)",
+          "required": true,
+          "question_type": "terms"
+        }
+      ],
+      "verified_via": "Luma public API (api.luma.com/url?url=85fo8u3e) on Nov 30, 2026; Abraham approved and submitted the invite request",
+      "registration_state": "open_free approval_required",
+      "hosts": [
+        "ClickHouse Events"
+      ],
+      "submission_verified": true,
+      "registration_confirmation": "Request submitted. We\u2019ll let you know if the host approves your registration.",
+      "registration_evidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted \u00b7 pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+      "registration_submitted_on": "2026-11-30",
+      "description": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00\u20138:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.",
+      "live_note": "Public Luma API on Nov 30, 2026: registration_availability open, require_approval true, General Admission free, spots_remaining 140, not sold out. Individual guest status is not visible without a Luma session. Personal email and LinkedIn are not stored in this repo."
     }
   ],
   "live_recheck": {
@@ -413,6 +493,7 @@
     "stripe": "Registered Nov 29, 2026. Stripe confirmation: You've successfully registered.",
     "coder": "Still Pending Approval from the Nov 28 submission.",
     "pit_stop": "Still Pending Approval from the Nov 8 submission.",
-    "house_of_kube": "Registered. Abraham confirmed on Nov 30, 2026 that he already registered."
+    "house_of_kube": "Registered. Abraham confirmed on Nov 30, 2026 that he already registered.",
+    "clickhouse": "Submitted Nov 30, 2026 at 3:41 PM PT; Pending Approval (host approval required)."
   }
 }

@@ -68,19 +68,22 @@
    "act055-s",
    "p-render-mastra",
    "p-opsguru-dinner",
-   "selected-goslojhx"
+   "selected-goslojhx",
+   "p-clickhouse"
   ],
   "p-hud-sphere": [
    "act055-s",
    "p-render-mastra",
    "p-opsguru-dinner",
-   "selected-goslojhx"
+   "selected-goslojhx",
+   "p-clickhouse"
   ],
   "p-dd-offleash": [
    "act055-s",
    "p-render-mastra",
    "p-opsguru-dinner",
-   "selected-goslojhx"
+   "selected-goslojhx",
+   "p-clickhouse"
   ],
   "p-cognition": [
    "aim416-r1",
@@ -214,6 +217,16 @@
    "est": true,
    "ok": false,
    "overlap": true
+  },
+  {
+   "from": "selected-goslojhx",
+   "to": "p-clickhouse",
+   "gap": 30,
+   "need": 75,
+   "label": "between campus properties",
+   "est": false,
+   "ok": false,
+   "overlap": false
   },
   {
    "from": "key003",
@@ -449,17 +462,6 @@
     "ok": true,
     "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
     "est": true
-   }
-  ],
-  "p-clickhouse": [
-   {
-    "dir": "from",
-    "other": "selected-goslojhx",
-    "gap": 30,
-    "need": 75,
-    "ok": false,
-    "label": "between campus properties",
-    "est": false
    }
   ],
   "p-cognition": [

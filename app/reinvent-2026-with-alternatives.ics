@@ -1455,22 +1455,32 @@ UID:reinvent2026-p-clickhouse@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261201T210000
 DTEND;TZID=America/Los_Angeles:20261202T000000
-SUMMARY:ClickHouse House Party feat. The Chainsmokers [RSVP needed]
+SUMMARY:★ ClickHouse House Party feat. The Chainsmokers [pending host app
+ roval]
 LOCATION:Wynn/Encore\, Intrigue Nightclub\, 3131 S Las Vegas Blvd\, Las Veg
  as\, NV 89109
-DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: Intr
- igue Nightclub\nRSVP: https://clickhouse.com/houseparty/reinvent (Request 
- an invite (unverified))\nSome details unverified\; check the AWS Events ap
- p.\n\nHosted by ClickHouse. NOT registered. Needs an RSVP under your name 
- (your approval first).\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 
- 89109\nMap: https://www.google.com/maps/search/?api=1&query=Intrigue%20Nig
- htclub%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109
- \nSource: https://conferenceparties.com/reinvent2026/
-URL:https://clickhouse.com/houseparty/reinvent
+DESCRIPTION:Status: Request submitted · pending host approval ★ Abraham'
+ s pick\nRoom: Intrigue Nightclub\nRSVP: https://luma.com/85fo8u3e (Request
+  submitted · pending host approval)\n\nClickHouse House Party feat. The C
+ hainsmokers at Intrigue Nightclub\, Wynn\, 3131 S Las Vegas Blvd. 9:00 PM 
+ Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (h
+ ttps://luma.com/85fo8u3e)\; host approval required and General Admission d
+ oes not guarantee entry because capacity is limited. Request submitted Nov
+  30\, 2026 at 3:41 PM PT\; pending host approval. Stays on the main calend
+ ar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It
+  starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overl
+ aps unconfirmed House of Valkey\, Somewhere Over the PR\, and Datadog Off 
+ Leash\; those events are not removed.\nRequest submitted. We’ll let you 
+ know if the host approves your registration.\nNot confirmed: awaiting host
+  approval.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: 
+ https://www.google.com/maps/search/?api=1&query=Intrigue%20Nightclub%2C%20
+ 3131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: ht
+ tps://luma.com/85fo8u3e
+URL:https://luma.com/85fo8u3e
 CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
  er party
 STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+TRANSP:OPAQUE
 COLOR:banana
 BEGIN:VALARM
 ACTION:DISPLAY

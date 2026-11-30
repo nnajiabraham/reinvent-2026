@@ -22,6 +22,7 @@
   ],
   "pending": [
    "p-render-mastra",
+   "p-clickhouse",
    "p-fireworks-tempura",
    "p-fireworks-afterparty",
    "selected-n68xcyez",
@@ -200,6 +201,49 @@
      },
      {
       "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 240,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
+     },
+     {
+      "other": {
        "id": "p-fireworks-tempura",
        "code": "",
        "title": "Tokens & Tempura: Happy Hour with Fireworks",
@@ -338,7 +382,7 @@
    "fit": {
     "verdict": "fits",
     "label": "Fits",
-    "reason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (90 min before OPN309, need 45; 300 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 300 min before AWS re:Invent Pit Stop, need 45; 240 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 330 min before re:Invent After Party with Coder & Together AI, need 75).",
+    "reason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (90 min before OPN309, need 45; 300 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 300 min before AWS re:Invent Pit Stop, need 45; 480 min before ClickHouse House Party feat. The Chainsmokers, need 75; 240 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 330 min before re:Invent After Party with Coder & Together AI, need 75).",
     "clashes": {
      "hard": [],
      "pending": [],
@@ -477,6 +521,49 @@
      },
      {
       "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 480,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
+     },
+     {
+      "other": {
        "id": "p-fireworks-tempura",
        "code": "",
        "title": "Tokens & Tempura: Happy Hour with Fireworks",
@@ -573,7 +660,7 @@
     "longest": 0
    },
    "fitLabel": "Fits",
-   "fitReason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (90 min before OPN309, need 45; 300 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 300 min before AWS re:Invent Pit Stop, need 45; 240 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 330 min before re:Invent After Party with Coder & Together AI, need 75).",
+   "fitReason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (90 min before OPN309, need 45; 300 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 300 min before AWS re:Invent Pit Stop, need 45; 480 min before ClickHouse House Party feat. The Chainsmokers, need 75; 240 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 330 min before re:Invent After Party with Coder & Together AI, need 75).",
    "fitVerdict": "fits"
   },
   {
@@ -613,7 +700,7 @@
    "fit": {
     "verdict": "fits",
     "label": "Fits",
-    "reason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (120 min before OPN309, need 45; 330 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 330 min before AWS re:Invent Pit Stop, need 45; 270 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 360 min before re:Invent After Party with Coder & Together AI, need 75).",
+    "reason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (120 min before OPN309, need 45; 330 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 330 min before AWS re:Invent Pit Stop, need 45; 510 min before ClickHouse House Party feat. The Chainsmokers, need 75; 270 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 360 min before re:Invent After Party with Coder & Together AI, need 75).",
     "clashes": {
      "hard": [],
      "pending": [],
@@ -752,6 +839,49 @@
      },
      {
       "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 510,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
+     },
+     {
+      "other": {
        "id": "p-fireworks-tempura",
        "code": "",
        "title": "Tokens & Tempura: Happy Hour with Fireworks",
@@ -848,7 +978,7 @@
     "longest": 0
    },
    "fitLabel": "Fits",
-   "fitReason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (120 min before OPN309, need 45; 330 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 330 min before AWS re:Invent Pit Stop, need 45; 270 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 360 min before re:Invent After Party with Coder & Together AI, need 75).",
+   "fitReason": "Free, including the 45/75/90-min travel buffer (includes 30-min early arrival). Travel to nearby commitments is clear (120 min before OPN309, need 45; 330 min before Startup Executive Dinner — OpsGuru & AWS, need 75; 330 min before AWS re:Invent Pit Stop, need 45; 510 min before ClickHouse House Party feat. The Chainsmokers, need 75; 270 min before Tokens & Tempura: Happy Hour with Fireworks, need 75; 360 min before re:Invent After Party with Coder & Together AI, need 75).",
    "fitVerdict": "fits"
   },
   {
@@ -1391,6 +1521,49 @@
       "ok": true,
       "exact": false,
       "label": "The Linq / Category 10 next to Caesars"
+     },
+     {
+      "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 435,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
      },
      {
       "other": {
@@ -2480,6 +2653,49 @@
      },
      {
       "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 330,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
+     },
+     {
+      "other": {
        "id": "p-fireworks-tempura",
        "code": "",
        "title": "Tokens & Tempura: Happy Hour with Fireworks",
@@ -2748,6 +2964,49 @@
      },
      {
       "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 360,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
+     },
+     {
+      "other": {
        "id": "p-fireworks-tempura",
        "code": "",
        "title": "Tokens & Tempura: Happy Hour with Fireworks",
@@ -3013,6 +3272,49 @@
       "ok": true,
       "exact": false,
       "label": "The Linq / Category 10 next to Caesars"
+     },
+     {
+      "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 285,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
      },
      {
       "other": {
@@ -3697,6 +3999,49 @@
       "ok": true,
       "exact": false,
       "label": "The Linq / Category 10 next to Caesars"
+     },
+     {
+      "other": {
+       "id": "p-clickhouse",
+       "code": "",
+       "title": "ClickHouse House Party feat. The Chainsmokers",
+       "host": "ClickHouse Events",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-01T21:00",
+       "end": "2026-12-02T00:00",
+       "venue": "WYNN",
+       "room": "Intrigue Nightclub",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "Intrigue Nightclub, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://luma.com/85fo8u3e",
+       "rsvpStatus": "Request submitted · pending host approval",
+       "desc": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00–8:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.\nRequest submitted. We’ll let you know if the host approves your registration.\nNot confirmed: awaiting host approval.",
+       "source": "https://luma.com/85fo8u3e",
+       "tags": [
+        "Partner party",
+        "Request submitted",
+        "Pending host approval"
+       ],
+       "unverified": false,
+       "statusLabel": "Request submitted · pending host approval",
+       "registrationStatus": "Pending Approval",
+       "start_at": "2026-12-02T05:00:00.000Z",
+       "end_at": "2026-12-02T08:00:00.000Z",
+       "timezone": "America/Los_Angeles",
+       "sourceCategory": "partner-party",
+       "selectedParty": true,
+       "picks": true,
+       "registrationEvidence": "Submitted Nov 30, 2026 at 3:41 PM PT on Luma. Request submitted · pending host approval. Abraham approved the form answers before submit: Senior Software Engineer at PolicyMe; registered for re:Invent: Yes; use case: AI and agentic applications; required event terms checkbox. Capacity is limited; a General Admission approval does not guarantee entry. Personal email and LinkedIn are not stored in this repo.",
+       "alternatives": [],
+       "altGroup": null
+      },
+      "dir": "before",
+      "gap": 90,
+      "need": 75,
+      "ok": true,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
      }
     ],
     "windows": [],

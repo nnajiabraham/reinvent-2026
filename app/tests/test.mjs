@@ -71,12 +71,12 @@ const neededParts = parts.filter(e => /RSVP needed/.test(sum(e)));
 ok(neededParts.length && neededParts.every(e => e.props.includes('STATUS:TENTATIVE') && !e.props.includes('STATUS:CONFIRMED')), 'unregistered partner parties TENTATIVE + [RSVP needed]');
 ok(pendingParts.length === 3 && pendingParts.every(e => e.props.includes('STATUS:TENTATIVE')), 'Pit Stop, Coder, and Tailscale remain pending host approval, not confirmed');
   ok(pendingParts.every(e => /p-render-mastra|selected-goslojhx|selected-n68xcyez/.test(e.props.find(l => l.startsWith('UID:')) || '')), 'pending-in-all.ics events are Pit Stop, Coder, and Tailscale');
-ok(registeredParts.length === 2 && registeredParts.every(e => /p-opsguru-dinner|selected-stripe-at-reinvent2026/.test(e.props.find(l => l.startsWith('UID:')) || '') && e.props.includes('STATUS:CONFIRMED')), 'OpsGuru dinner and Stripe Day Party are the confirmed partner events on the main calendar');
+ok(registeredParts.length === 3 && registeredParts.every(e => /p-opsguru-dinner|selected-stripe-at-reinvent2026|p-housekube/.test(e.props.find(l => l.startsWith('UID:')) || '') && e.props.includes('STATUS:CONFIRMED')), 'OpsGuru dinner, Stripe Day Party, and House of Kube are the confirmed partner events on the main calendar');
 const wl = evs.filter(e => /\[wishlist\]/.test(sum(e)));
 ok(wl.length && wl.every(e => e.props.includes('STATUS:TENTATIVE') && e.props.includes('TRANSP:TRANSPARENT') && !sum(e).includes('✓')), 'wishlist tentative/transparent, no ✓');
 console.log('  VEVENTs in all.ics:', evs.length);
 const uidOf = e => (e.props.find(l => l.startsWith('UID:')) || '').slice(4);
-const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'p-housekube', 'opn307-r1', 'p-redis-arena', 'act017', 'p-fireworks-tempura', 'p-fireworks-afterparty', 'p-cloudflare-after-dark'];
+const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'opn307-r1', 'p-redis-arena', 'act017', 'p-fireworks-tempura', 'p-fireworks-afterparty', 'p-cloudflare-after-dark'];
 const uidsAll = new Set(evs.map(uidOf));
 ok(ALTS.every(id => !uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: alternatives excluded (main picks only)');
 ok(['act055-s', 'aim401-r', 'aws009', 'aim416-r1', 'opn304-r1', 'act066', 'amped'].every(id => uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: main picks present');
@@ -136,10 +136,10 @@ ok(E.find(e => e.id === 'act055-s').alternatives.includes('act001') && E.find(e 
 ok(PT.length >= 100, 'parties list complete (' + PT.length + ')');
 ok(PT.every(p => p.day && p.host && p.title && p.reg && p.confirmed && typeof p.fit === 'number' && p.why), 'party fields present');
 ok(new Set(PT.map(p => p.id)).size === PT.length, 'party ids unique');
-const REGISTERED_IDS = new Set(['p-opsguru-dinner', 'selected-stripe-at-reinvent2026', 'p-cloudflare-after-dark']);
+const REGISTERED_IDS = new Set(['p-opsguru-dinner', 'selected-stripe-at-reinvent2026', 'p-cloudflare-after-dark', 'p-housekube']);
 ok(!PT.some(p => !REGISTERED_IDS.has(p.calId) && /registered/i.test(p.regText) && !/not/i.test(p.regText)), 'no unregistered party marked registered');
 ok(E.filter(e => e.status === 'partner').every(e => PT.some(p => p.calId === e.id)), 'calendar partner events linked to Parties list');
-ok(PT.find(p => /House of Kube @/.test(p.title)).reg === 'open' && PT.find(p => /Duckbill/.test(p.title)).reg === 'open', 'open registrations flagged');
+ok(PT.find(p => /House of Kube @/.test(p.title)).reg === 'registered' && PT.find(p => /Duckbill/.test(p.title)).reg === 'open', 'House of Kube registered; remaining open registrations flagged');
 ok(!E.some(e => !REGISTERED_IDS.has(e.id) && ['partner', 'social'].includes(e.status) && /(?<!not )registered|(?<!not )confirmed|you're going|rsvp'd|accepted/i.test((e.rsvpStatus || '') + ' ' + (e.statusLabel || ''))), 'no other party/social marked registered');
 ok(E.filter(e => e.status === 'partner').every(e => /^https:\/\//.test(e.rsvp || '')), 'every partner party has an RSVP link');
 const play = E.find(e => e.code === 'ACT066'); ok(play && /Allegiant/i.test(play.room + play.title + (play.address || '')) && !/Festival Grounds/.test(play.room || ''), 're:Play at Allegiant Stadium');
@@ -326,7 +326,7 @@ else {
 }
 const oldEvents = JSON.parse(fs.readFileSync('/workspace/reinvent-2026/app-before-selected-parties-2026-11-08/data.json', 'utf8'));
 for (const old of oldEvents.filter(e => e.status === 'reserved')) { const now = E.find(e => e.id === old.id); ok(now && now.status === old.status && now.start === old.start && now.end === old.end, 'held event preserved: ' + old.id); }
-for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : (e.rsvp || '').includes('stripe') ? 'Registered' : (e.rsvp === 'https://luma.com/ul0tgyw9' || /goslojhx|n68xcyez/.test(e.rsvp || '')) ? 'Pending Approval' : 'Not registered — awaiting details';
+for (const e of E.filter(e => e.selectedParty)) { ok(PLAN.find(p => p.id === e.id)._role !== 'alt', 'selected party not hidden as alternative: ' + e.id); ok(uidsAll.has('reinvent2026-' + e.id + '@abraham-trip.local'), 'selected party in ICS: ' + e.id); const expectedReg = e.id === 'p-opsguru-dinner' ? 'Registered (by Abraham)' : ((e.rsvp || '').includes('stripe') || (e.rsvp || '').includes('platform-wsip') || e.id === 'p-housekube') ? 'Registered' : (e.rsvp === 'https://luma.com/ul0tgyw9' || /goslojhx|n68xcyez/.test(e.rsvp || '')) ? 'Pending Approval' : 'Not registered — awaiting details';
   ok(e.registrationStatus === expectedReg, 'selected RSVP accurate: ' + e.id); }
 
 
@@ -375,6 +375,10 @@ const stripe = E.find(e => (e.rsvp || '').includes('stripe'));
 const tailscale = E.find(e => (e.rsvp || '').includes('n68xcyez'));
 ok(coder && coder.registrationStatus === 'Pending Approval' && /Pending host approval/i.test(coder.rsvpStatus || coder.statusLabel) && PLAN.find(p => p.id === coder.id)._role !== 'alt', 'Coder after party is pending host approval and stays on the main calendar');
 ok(stripe && stripe.registered && stripe.registrationStatus === 'Registered' && PLAN.find(p => p.id === stripe.id)._role !== 'alt' && uidsAll.has('reinvent2026-' + stripe.id + '@abraham-trip.local'), 'Stripe Day Party is registered and stays on the main calendar');
+const housekube = E.find(e => e.id === 'p-housekube');
+ok(housekube && housekube.registered && housekube.registrationStatus === 'Registered' && housekube.selectedParty && PLAN.find(p => p.id === 'p-housekube')._role !== 'alt' && uidsAll.has('reinvent2026-p-housekube@abraham-trip.local'), 'House of Kube is registered and stays on the main calendar');
+ok(housekube.start === '2026-11-30T19:00' && housekube.end === '2026-12-01T01:00' && /INDUSTRIAL/i.test((housekube.room || '') + ' ' + (housekube.address || '')) && /2330 S Industrial Rd/.test((housekube.room || '') + ' ' + (housekube.address || '')) && housekube.rsvp === 'https://luma.com/platform-wsip', 'House of Kube time, venue, and Luma link');
+ok(E.find(e => e.id === 'key001')?.status === 'social' && E.find(e => e.id === 'aws009')?.status === 'social' && E.find(e => e.id === 'p-dd-welcome')?.status === 'partner', 'Developer Keynote, Expo reception, and Datadog happy hour stay on the calendar alongside House of Kube');
 ok(tailscale && !tailscale.registered && tailscale.registrationStatus === 'Pending Approval' && /Pending host approval/i.test(tailscale.rsvpStatus || tailscale.statusLabel) && PLAN.find(p => p.id === tailscale.id)._role !== 'alt' && uidsAll.has('reinvent2026-' + tailscale.id + '@abraham-trip.local'), 'Tailscale Happy Hour is pending host approval and stays on the main calendar');
 ok(stripe.start === '2026-11-30T08:00' && stripe.end === '2026-11-30T14:00' && /Mon Ami Gabi/i.test((stripe.room || '') + ' ' + (stripe.address || '')), 'Stripe Day Party time and venue');
 ok(tailscale.start === '2026-12-02T17:00' && tailscale.end === '2026-12-02T19:00' && /Vista Cocktail Lounge/i.test((tailscale.room || '') + ' ' + (tailscale.address || '')), 'Tailscale Happy Hour time and venue');
@@ -403,6 +407,8 @@ for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ic
   ok(!!cev && /pending host approval/i.test(cev), 'Coder pending host approval in ' + file);
   ok(!!sev && sev.includes('[registered]') && sev.includes('STATUS:CONFIRMED') && sev.includes('DTSTART;TZID=America/Los_Angeles:20261130T080000') && sev.includes('DTEND;TZID=America/Los_Angeles:20261130T140000'), 'Stripe Day Party registered on the main calendar in ' + file);
   ok(!!tsev && /pending host approval/i.test(tsev) && tsev.includes('STATUS:TENTATIVE') && tsev.includes('DTSTART;TZID=America/Los_Angeles:20261202T170000') && tsev.includes('DTEND;TZID=America/Los_Angeles:20261202T190000'), 'Tailscale Happy Hour pending host approval on the main calendar in ' + file);
+  const hkev = raw.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-p-housekube@'));
+  ok(!!hkev && hkev.includes('[registered]') && hkev.includes('STATUS:CONFIRMED') && !hkev.includes('[alternative]') && hkev.includes('DTSTART;TZID=America/Los_Angeles:20261130T190000') && hkev.includes('DTEND;TZID=America/Los_Angeles:20261201T010000') && hkev.includes('https://luma.com/platform-wsip') && /INDUSTRIAL/i.test(hkev) && /2330 S Industrial Rd/.test(hkev), 'House of Kube registered on the main calendar in ' + file);
 }
 const tempuraGcal = new URL(RI.gcalUrl(tempuraPlan, {}));
 ok(tempuraGcal.searchParams.get('ctz') === 'America/Los_Angeles' && tempuraGcal.searchParams.get('dates') === '20261201T170000/20261201T200000' && tempuraGcal.searchParams.get('text').includes('[Tech tweeter]'), 'Tokens & Tempura Google quick-add uses America/Los_Angeles and [Tech tweeter]');

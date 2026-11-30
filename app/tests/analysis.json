@@ -22,6 +22,9 @@
   "aim416-r1": [
    "selected-n68xcyez"
   ],
+  "key001": [
+   "p-housekube"
+  ],
   "aws009": [
    "stg332-r"
   ],
@@ -53,7 +56,8 @@
    "dvt337-r1"
   ],
   "p-dd-welcome": [
-   "aws009"
+   "aws009",
+   "p-housekube"
   ],
   "p-render-mastra": [
    "act055-s",
@@ -150,6 +154,16 @@
    "est": false,
    "ok": false,
    "overlap": true
+  },
+  {
+   "from": "aws009",
+   "to": "p-housekube",
+   "gap": 0,
+   "need": 60,
+   "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+   "est": true,
+   "ok": false,
+   "overlap": false
   },
   {
    "from": "key002",
@@ -643,8 +657,28 @@
    }
   ],
   "i-bfast-Fri": [],
-  "i-byteclub": [],
-  "i-loft": [],
+  "i-byteclub": [
+   {
+    "dir": "to",
+    "other": "p-housekube",
+    "gap": 90,
+    "need": 60,
+    "ok": true,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
+  "i-loft": [
+   {
+    "dir": "to",
+    "other": "p-housekube",
+    "gap": 30,
+    "need": 60,
+    "ok": false,
+    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
+    "est": true
+   }
+  ],
   "i-merch": [],
   "i-replay-shuttle": [
    {

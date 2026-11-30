@@ -1,0 +1,81 @@
+{
+  "checked_on": "2026-11-30",
+  "source": "https://luma.com/platform-wsip",
+  "api": "https://api.luma.com/url?url=platform-wsip",
+  "event_api_id": "evt-1pFsaoGJZxRxPxw",
+  "id": "p-housekube",
+  "name": "House of Kube @ AWS re:Invent",
+  "host": "Platform Engineering, Tailscale, Plural Labs, Qodo, Temporal, Palo Alto Networks",
+  "hosts": [
+    "Platform Engineering",
+    "Tailscale",
+    "Plural Labs",
+    "Qodo .ai",
+    "Temporal Team",
+    "Palo Alto Networks"
+  ],
+  "calendar": "Platform Engineering",
+  "start_at": "2026-12-01T03:00:00.000Z",
+  "end_at": "2026-12-01T09:00:00.000Z",
+  "timezone": "America/Los_Angeles",
+  "start_local": "2026-11-30T19:00:00-08:00",
+  "end_local": "2026-12-01T01:00:00-08:00",
+  "venue": "OTHER",
+  "room": "the INDUSTRIAL event space",
+  "address": "2330 S Industrial Rd, Las Vegas, NV 89102",
+  "mapsQuery": "the INDUSTRIAL event space, 2330 S Industrial Rd, Las Vegas, NV 89102",
+  "location": {
+    "address": "the INDUSTRIAL event space",
+    "full_address": "the INDUSTRIAL event space, 2330 S Industrial Rd, Las Vegas, NV 89102, USA",
+    "city_state": "Las Vegas, NV"
+  },
+  "rsvp": "https://luma.com/platform-wsip",
+  "ticket_info": {
+    "is_free": true,
+    "is_sold_out": false,
+    "require_approval": false,
+    "spots_remaining": null,
+    "is_near_capacity": false
+  },
+  "registration_availability": "open",
+  "sold_out": false,
+  "waitlist_active": false,
+  "guest_count": 3392,
+  "name_requirement": "full-name",
+  "phone_number_requirement": null,
+  "registration_questions": [
+    {
+      "id": "9b9iduei",
+      "label": "What company do you work for?",
+      "required": true,
+      "question_type": "company",
+      "job_title_label": "What is your job title?",
+      "collect_job_title": true
+    },
+    {
+      "id": "lpt2yk6n",
+      "label": "Country",
+      "required": true,
+      "question_type": "text"
+    },
+    {
+      "id": "1suw4ks1",
+      "label": "By submitting, I agree to the Platform Engineering Masters GmbH privacy policy (https://platformengineering.org/privacy-policy) and consent to my registration details being shared with the event's hosts and sponsors. I understand the event might be photographed and filmed, and that I may appear in content used for promotional purposes.",
+      "required": true,
+      "question_type": "agree-check"
+    }
+  ],
+  "registration": {
+    "state": "registered",
+    "status": "Registered",
+    "submitted_on": "2026-11-30",
+    "confirmation": "Abraham confirmed he already registered",
+    "evidence": "Registered by Abraham, confirmed Nov 30, 2026. Public Luma API shows open free registration with no host approval required; a signed-in Luma session is needed to see individual guest status, so this record follows Abraham's confirmation."
+  },
+  "clashes": [
+    "KEY001 Developer Keynote, Mon 7:30\u20138:45 PM, Venetian Ballroom E",
+    "Datadog Welcome Happy Hour, Mon 6:00\u20138:30 PM, Bazaar Meat, Palazzo (RSVP not confirmed)",
+    "Expo Welcome Reception (AWS009) ends Mon 7:00 PM at Venetian Hall B, at the same time House of Kube starts off-Strip"
+  ],
+  "description": "House of Kube at the INDUSTRIAL event space, 2330 S Industrial Rd, Las Vegas. 7:00 PM Monday Nov 30 through 1:00 AM Tuesday Dec 1 PST. Hosted by Platform Engineering with Tailscale, Plural Labs, Qodo, Temporal, and Palo Alto Networks. Free entry; no re:Invent ticket required. Off-Strip, so take a rideshare. Stays on the main calendar even though it overlaps the Developer Keynote (KEY001, 7:30\u20138:45 PM at Venetian Ballroom E) and Datadog Welcome Happy Hour (6:00\u20138:30 PM at Bazaar Meat, Palazzo). The Expo Welcome Reception ends at 7:00 PM. Those events and reservations are not removed."
+}

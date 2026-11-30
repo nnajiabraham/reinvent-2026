@@ -1233,26 +1233,43 @@ UID:reinvent2026-p-housekube@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261130T190000
 DTEND;TZID=America/Los_Angeles:20261201T010000
-SUMMARY:House of Kube @ AWS re:Invent [alternative]
+SUMMARY:★ House of Kube @ AWS re:Invent [registered]
 LOCATION:the INDUSTRIAL event space\, 2330 S Industrial Rd\, Las Vegas\, NV
   89102
-DESCRIPTION:Status: Partner party (needs RSVP\; not registered)\nRoom: the 
- INDUSTRIAL event space\nAlternative to: AWS009 Expo Welcome Reception (Mon
-  late afternoon / evening)\nRSVP: https://luma.com/platform-wsip (Open reg
- istration\, no approval (Nov 2) ✅)\n\nHosted by Platform Engineering\, T
- ailscale\, Plural Labs\, Qodo. Off-Strip\, so take a rideshare. Platform-e
- ngineering crowd. Good after the Developer Keynote. NOT registered. Needs 
- an RSVP under your name (your approval first).\n\nAddress: 2330 S Industri
- al Rd\, Las Vegas\, NV 89102\nMap: https://www.google.com/maps/search/?api
- =1&query=the%20INDUSTRIAL%20event%20space%2C%202330%20S%20Industrial%20Rd%
- 2C%20Las%20Vegas%2C%20NV%2089102\nSource: https://conferenceparties.com/re
- invent2026/
+DESCRIPTION:Status: Registered ★ Abraham's pick\nRoom: the INDUSTRIAL eve
+ nt space\nRSVP: https://luma.com/platform-wsip (Registered)\n\nHouse of Ku
+ be at the INDUSTRIAL event space\, 2330 S Industrial Rd\, Las Vegas. 7:00 
+ PM Monday Nov 30 through 1:00 AM Tuesday Dec 1 PST. Hosted by Platform Eng
+ ineering with Tailscale\, Plural Labs\, Qodo\, Temporal\, and Palo Alto Ne
+ tworks. Free entry\; no re:Invent ticket required. Off-Strip\, so take a r
+ ideshare. Stays on the main calendar even though it overlaps the Developer
+  Keynote (KEY001\, 7:30–8:45 PM at Venetian Ballroom E) and Datadog Welc
+ ome Happy Hour (6:00–8:30 PM at Bazaar Meat\, Palazzo). The Expo Welcome
+  Reception ends at 7:00 PM. Those events and reservations are not removed.
+ \nAbraham confirmed he already registered\nRegistered by Abraham\, confirm
+ ed Nov 30\, 2026. Public Luma API shows open free registration with no hos
+ t approval required\; a signed-in Luma session is needed to see individual
+  guest status\, so this record follows Abraham's confirmation.\n\nAddress:
+  2330 S Industrial Rd\, Las Vegas\, NV 89102\nMap: https://www.google.com/
+ maps/search/?api=1&query=the%20INDUSTRIAL%20event%20space%2C%202330%20S%20
+ Industrial%20Rd%2C%20Las%20Vegas%2C%20NV%2089102\nSource: https://luma.com
+ /platform-wsip
 URL:https://luma.com/platform-wsip
 CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
  er party
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:House of Kube @ AWS re:Invent in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:House of Kube @ AWS re:Invent in 10 min
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:reinvent2026-p-dd-agents@abraham-trip.local

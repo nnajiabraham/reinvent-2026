@@ -987,6 +987,48 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-p-cohere@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261130T180000
+DTEND;TZID=America/Los_Angeles:20261130T200000
+SUMMARY:★ Cohere Welcome Speakeasy [registered]
+LOCATION:Caesars Palace\, Rock & Roe\, 3570 Las Vegas Blvd S\, Las Vegas\, 
+ NV 89109
+DESCRIPTION:Status: Registered ★ Abraham's pick\nRoom: Rock & Roe\nRSVP: 
+ https://cohere.com/events/cohere-welcome-reception-las-vegas-2026 (Registe
+ red)\n\nCohere Welcome Speakeasy at Rock & Roe\, Caesars Palace\, 3570 Las
+  Vegas Blvd S. Starts 6:00 PM Monday Nov 30 PST. No official end time was 
+ published\; 8:00 PM is assumed. In Abraham's hotel. Registered Nov 30\, 20
+ 26 at 5:18 PM PT (confirmation: Thanks! You're all set.). Stays on the mai
+ n calendar even though it overlaps registered House of Kube (7:00 PM–1:0
+ 0 AM\, off-Strip)\, the Datadog Welcome Happy Hour (6:00–8:30 PM\, Palaz
+ zo\; RSVP not confirmed)\, the Expo Welcome Reception (ends 7:00 PM at Ven
+ etian Hall B)\, and the Developer Keynote (KEY001\, 7:30–8:45 PM). Those
+  events and reservations are not removed.\nThanks! You're all set.\nSubmit
+ ted Nov 30\, 2026 at 5:18 PM PT. Confirmation: Thanks! You're all set. End
+  time is not published\; 8:00 PM is assumed. Personal email is not stored 
+ in this repo.\n\nAddress: 3570 Las Vegas Blvd S\, Las Vegas\, NV 89109\nMa
+ p: https://www.google.com/maps/search/?api=1&query=Rock%20%26%20Roe%2C%203
+ 570%20Las%20Vegas%20Blvd%20S%2C%20Las%20Vegas%2C%20NV%2089109\nSource: htt
+ ps://cohere.com/events/cohere-welcome-reception-las-vegas-2026
+URL:https://cohere.com/events/cohere-welcome-reception-las-vegas-2026
+CATEGORIES:re:Invent 2026,Partner party (needs RSVP\; not registered),Partn
+ er party
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cohere Welcome Speakeasy in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cohere Welcome Speakeasy in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-p-housekube@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261130T190000

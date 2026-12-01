@@ -6,7 +6,7 @@
   "walkin": 4,
   "wishlist": 1,
   "social": 17,
-  "partner": 21,
+  "partner": 22,
   "info": 20
  },
  "conflicts": {
@@ -23,10 +23,12 @@
    "selected-n68xcyez"
   ],
   "key001": [
+   "p-cohere",
    "p-housekube"
   ],
   "aws009": [
-   "stg332-r"
+   "stg332-r",
+   "p-cohere"
   ],
   "act055-s": [
    "p-render-mastra",
@@ -57,7 +59,15 @@
   ],
   "p-dd-welcome": [
    "aws009",
+   "p-cohere",
    "p-housekube"
+  ],
+  "p-cohere": [
+   "aws009",
+   "p-housekube"
+  ],
+  "p-housekube": [
+   "p-cohere"
   ],
   "p-render-mastra": [
    "act055-s",
@@ -160,13 +170,23 @@
   },
   {
    "from": "aws009",
+   "to": "p-cohere",
+   "gap": -60,
+   "need": 75,
+   "label": "between campus properties",
+   "est": false,
+   "ok": false,
+   "overlap": true
+  },
+  {
+   "from": "p-cohere",
    "to": "p-housekube",
-   "gap": 0,
+   "gap": -60,
    "need": 60,
    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
    "est": true,
    "ok": false,
-   "overlap": false
+   "overlap": true
   },
   {
    "from": "key002",
@@ -662,12 +682,12 @@
   "i-byteclub": [
    {
     "dir": "to",
-    "other": "p-housekube",
-    "gap": 90,
-    "need": 60,
-    "ok": true,
-    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
-    "est": true
+    "other": "p-cohere",
+    "gap": 30,
+    "need": 45,
+    "ok": false,
+    "label": "same property",
+    "est": false
    }
   ],
   "i-loft": [

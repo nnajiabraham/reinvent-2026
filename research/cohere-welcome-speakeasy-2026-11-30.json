@@ -1,0 +1,41 @@
+{
+  "checked_on": "2026-11-30",
+  "source": "https://cohere.com/events/cohere-welcome-reception-las-vegas-2026",
+  "id": "p-cohere",
+  "name": "Cohere Welcome Speakeasy",
+  "host": "Cohere",
+  "hosts": [
+    "Cohere"
+  ],
+  "start_at": "2026-12-01T02:00:00.000Z",
+  "end_at": "2026-12-01T04:00:00.000Z",
+  "timezone": "America/Los_Angeles",
+  "start_local": "2026-11-30T18:00:00-08:00",
+  "end_local": "2026-11-30T20:00:00-08:00",
+  "end_time_note": "No official end time was published. 8:00 PM PST is assumed.",
+  "venue": "CP",
+  "room": "Rock & Roe",
+  "address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+  "mapsQuery": "Rock & Roe, Caesars Palace, 3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+  "location": {
+    "address": "Rock & Roe",
+    "full_address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+    "city_state": "Las Vegas, NV"
+  },
+  "rsvp": "https://cohere.com/events/cohere-welcome-reception-las-vegas-2026",
+  "registration": {
+    "state": "registered",
+    "status": "Registered",
+    "submitted_on": "2026-11-30",
+    "submitted_at_local": "2026-11-30T17:18:00-08:00",
+    "confirmation": "Thanks! You're all set.",
+    "evidence": "Submitted Nov 30, 2026 at 5:18 PM PT. Confirmation: Thanks! You're all set. End time is not published; 8:00 PM is assumed. Personal email is not stored in this repo."
+  },
+  "clashes": [
+    "House of Kube @ AWS re:Invent, Mon 7:00 PM\u20131:00 AM, the INDUSTRIAL event space (registered)",
+    "Datadog Welcome Happy Hour, Mon 6:00\u20138:30 PM, Bazaar Meat, Palazzo (RSVP not confirmed)",
+    "Expo Welcome Reception (AWS009), Mon 4:00\u20137:00 PM, Venetian Hall B",
+    "KEY001 Developer Keynote, Mon 7:30\u20138:45 PM, Venetian Ballroom E"
+  ],
+  "description": "Cohere Welcome Speakeasy at Rock & Roe, Caesars Palace, 3570 Las Vegas Blvd S. Starts 6:00 PM Monday Nov 30 PST. No official end time was published; 8:00 PM is assumed. In Abraham's hotel. Registered Nov 30, 2026 at 5:18 PM PT (confirmation: Thanks! You're all set.). Stays on the main calendar even though it overlaps registered House of Kube (7:00 PM\u20131:00 AM, off-Strip), the Datadog Welcome Happy Hour (6:00\u20138:30 PM, Palazzo; RSVP not confirmed), the Expo Welcome Reception (ends 7:00 PM at Venetian Hall B), and the Developer Keynote (KEY001, 7:30\u20138:45 PM). Those events and reservations are not removed."
+}

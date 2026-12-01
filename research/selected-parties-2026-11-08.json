@@ -471,6 +471,34 @@
       "registration_submitted_on": "2026-11-30",
       "description": "ClickHouse House Party feat. The Chainsmokers at Intrigue Nightclub, Wynn, 3131 S Las Vegas Blvd. 9:00 PM Tuesday Dec 1 through midnight Wednesday Dec 2 PST. Invite-only on Luma (https://luma.com/85fo8u3e); host approval required and General Admission does not guarantee entry because capacity is limited. Request submitted Nov 30, 2026 at 3:41 PM PT; pending host approval. Stays on the main calendar. It does not overlap the registered OpsGuru dinner (6:00\u20138:00 PM). It starts as the pending Pit Stop ends (9:00 PM at Caesars Palace). It overlaps unconfirmed House of Valkey, Somewhere Over the PR, and Datadog Off Leash; those events are not removed.",
       "live_note": "Public Luma API on Nov 30, 2026: registration_availability open, require_approval true, General Admission free, spots_remaining 140, not sold out. Individual guest status is not visible without a Luma session. Personal email and LinkedIn are not stored in this repo."
+    },
+    {
+      "url": "https://cohere.com/events/cohere-welcome-reception-las-vegas-2026",
+      "name": "Cohere Welcome Speakeasy",
+      "registration_status": "Registered",
+      "start_at": "2026-12-01T02:00:00.000Z",
+      "end_at": "2026-12-01T04:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2026-11-30T18:00:00-08:00",
+      "end_local": "2026-11-30T20:00:00-08:00",
+      "location": {
+        "address": "Rock & Roe",
+        "full_address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "city_state": "Las Vegas, NV"
+      },
+      "source": "https://cohere.com/events/cohere-welcome-reception-las-vegas-2026",
+      "verified_via": "Host confirmation Nov 30, 2026: Thanks! You're all set.",
+      "registration_state": "registered",
+      "hosts": [
+        "Cohere"
+      ],
+      "registered": true,
+      "submission_verified": true,
+      "registration_confirmation": "Thanks! You're all set.",
+      "registration_evidence": "Submitted Nov 30, 2026 at 5:18 PM PT. Confirmation: Thanks! You're all set. End time is not published; 8:00 PM is assumed. Personal email is not stored in this repo.",
+      "registration_submitted_on": "2026-11-30",
+      "description": "Cohere Welcome Speakeasy at Rock & Roe, Caesars Palace, 3570 Las Vegas Blvd S. Starts 6:00 PM Monday Nov 30 PST. No official end time was published; 8:00 PM is assumed. In Abraham's hotel. Registered Nov 30, 2026 at 5:18 PM PT (confirmation: Thanks! You're all set.). Stays on the main calendar even though it overlaps registered House of Kube (7:00 PM\u20131:00 AM, off-Strip), the Datadog Welcome Happy Hour (6:00\u20138:30 PM, Palazzo; RSVP not confirmed), the Expo Welcome Reception (ends 7:00 PM at Venetian Hall B), and the Developer Keynote (KEY001, 7:30\u20138:45 PM). Those events and reservations are not removed.",
+      "live_note": "Submitted Nov 30, 2026 at 5:18 PM PT. Confirmation: Thanks! You're all set. End time is not published; 8:00 PM PST is assumed. Personal email is not stored in this repo."
     }
   ],
   "live_recheck": {
@@ -494,6 +522,7 @@
     "coder": "Still Pending Approval from the Nov 28 submission.",
     "pit_stop": "Still Pending Approval from the Nov 8 submission.",
     "house_of_kube": "Registered. Abraham confirmed on Nov 30, 2026 that he already registered.",
-    "clickhouse": "Submitted Nov 30, 2026 at 3:41 PM PT; Pending Approval (host approval required)."
+    "clickhouse": "Submitted Nov 30, 2026 at 3:41 PM PT; Pending Approval (host approval required).",
+    "cohere": "Registered Nov 30, 2026 at 5:18 PM PT. Confirmation: Thanks! You're all set."
   }
 }

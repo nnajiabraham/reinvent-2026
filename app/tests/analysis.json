@@ -3,7 +3,7 @@
   "reserved": 8,
   "planned": 2,
   "skipped": 1,
-  "walkin": 4,
+  "walkin": 5,
   "wishlist": 1,
   "social": 17,
   "partner": 22,
@@ -318,6 +318,26 @@
     "need": 75,
     "ok": true,
     "label": "between campus properties",
+    "est": false
+   }
+  ],
+  "aim2227": [
+   {
+    "dir": "from",
+    "other": "key003",
+    "gap": 120,
+    "need": 90,
+    "ok": true,
+    "label": "involves MGM Grand",
+    "est": false
+   },
+   {
+    "dir": "to",
+    "other": "aim407-r1",
+    "gap": 30,
+    "need": 45,
+    "ok": false,
+    "label": "same property",
     "est": false
    }
   ],

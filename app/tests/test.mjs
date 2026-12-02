@@ -79,7 +79,7 @@ const uidOf = e => (e.props.find(l => l.startsWith('UID:')) || '').slice(4);
 const ALTS = ['act001', 'act056-s', 'act054-s', 'act006', 'act007', 'dat416-r', 'aws010', 'opn307-r1', 'p-redis-arena', 'act017', 'p-fireworks-tempura', 'p-fireworks-afterparty', 'p-cloudflare-after-dark'];
 const uidsAll = new Set(evs.map(uidOf));
 ok(ALTS.every(id => !uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: alternatives excluded (main picks only)');
-ok(['act055-s', 'aim401-r', 'aws009', 'aim416-r1', 'opn304-r1', 'act066', 'amped'].every(id => uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: main picks present');
+ok(['act055-s', 'aim401-r', 'aws009', 'aim416-r1', 'opn304-r1', 'act066', 'amped', 'aim2227'].every(id => uidsAll.has('reinvent2026-' + id + '@abraham-trip.local')), 'all.ics: main picks present');
 const icsAlt = fs.readFileSync(D + '/reinvent-2026-with-alternatives.ics', 'utf8');
 const evsAlt = checkICS(icsAlt, 'reinvent-2026-with-alternatives.ics');
 const altEvs = evsAlt.filter(e => ALTS.includes(uidOf(e).replace(/^reinvent2026-|@abraham-trip\.local$/g, '')));
@@ -122,6 +122,9 @@ for (const c of DROPPED) ok(!E.some(e => e.code === c), c + ' dropped (repeat/cl
 ok(E.filter(e => e.status === 'wishlist').map(e => e.code).join() === 'IND329-R', 'wishlist = IND329-R only (fits free time, same building as SEC343)');
 ok(E.find(e => e.code === 'AIM401-R')?.statusLabel === 'Reserved Nov 10', 'AIM401-R reserved Nov 10');
 for (const c of ['AIM416-R1', 'OPN304-R1', 'OPN307-R1', 'DAT416-R']) ok(E.find(e => e.code === c)?.status === 'walkin', c + ' kept as walk-in/alternate');
+const ergo = E.find(e => e.id === 'aim2227');
+ok(ergo && ergo.code === 'AIM2227' && ergo.status === 'walkin' && ergo.role !== 'alternative' && ergo.catType === 'Breakout session' && ergo.venue === 'MGM' && ergo.start === '2026-12-02T12:00' && ergo.end === '2026-12-02T13:00', 'AIM2227 walk-up New launch on the main calendar');
+ok(ergo && /Per Brooke Jamieson\'s post/.test(ergo.notes0) && /Sam Palani/.test(ergo.desc) && /no clash/.test(ergo.notes0), 'AIM2227 notes distinguish catalog speakers from Brooke Jamieson\'s post');
 const GRP = JSON.parse(html.match(/window\.__GROUPS__=(.*?);window\.__PARTIES__/s)[1]);
 const PT = JSON.parse(html.match(/window\.__PARTIES__=(.*?);window\.__BUILT__/s)[1]);
 ok(GRP['g-tue-eve'].primary === 'act055-s' && GRP['g-tue-eve'].members.includes('act001'), 'Tue group: NVIDIA main, Trivia alternative');

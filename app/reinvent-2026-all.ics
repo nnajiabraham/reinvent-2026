@@ -524,6 +524,43 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-aim2227@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261202T120000
+DTEND;TZID=America/Los_Angeles:20261202T130000
+SUMMARY:AIM2227 · Introducing Amazon Ergo [walk-in]
+LOCATION:MGM Grand\, Level 1\, Grand 119\, 3799 S Las Vegas Blvd\, Las Vega
+ s\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: AIM2227 · Breakout session · 20
+ 0 – Intermediate\nRoom: Level 1\, Grand 119\nWalk-up only\; no reservati
+ on available. Arrive early for a seat.\nNote: On during the lunch window\;
+  ends 30 min before AIM407-R1 (1:30 PM\, also MGM) — no clash. Per Brook
+ e Jamieson's post\, she presents it with Jeff Boudier (Hugging Face)\; the
+  catalog doesn't list them.\n\nBreakout session and New launch. Speakers p
+ er the catalog: Sam Palani (AWS)\, Anuj Jauhari (AWS)\, Charlie Cartwright
+  (Amazon).\n\nAddress: 3799 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: 
+ https://www.google.com/maps/search/?api=1&query=MGM%20Grand%2C%203799%20S%
+ 20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://reg
+ istration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eve
+ ntCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM2227 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AIM2227 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-ind329-r@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261203T083000

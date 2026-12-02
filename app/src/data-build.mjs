@@ -77,6 +77,18 @@ const WALK = 'Reserved seating is FULL. Try the walk-up line: arrive 30–60 min
 fromCat('AIM416-R1', 'walkin', { reminder: WALK, tags: ['Walk-in target'],
   conflictNote: 'Ends 5:30 PM at MGM Grand; AMPED starts 7:00 PM at AREA15. Under your 90-min MGM rule that is exactly 90 min: tight. Expo Happy Hour (Venetian) then AMPED is easier on logistics.' });
 fromCat('OPN304-R1', 'walkin', { reminder: WALK, tags: ['Walk-in target'] });
+// AIM2227 is a Dec 2026 New launch, not in the Nov 2 catalog mirror.
+events.push({
+  id: 'aim2227', code: 'AIM2227', title: 'Introducing Amazon Ergo', status: 'walkin',
+  type: 'Session', catType: 'Breakout session', level: '200 – Intermediate',
+  start: '2026-12-02T12:00', end: '2026-12-02T13:00', venue: 'MGM',
+  room: 'Level 1, Grand 119', address: VENUES.MGM.address,
+  desc: 'Breakout session and New launch. Speakers per the catalog: Sam Palani (AWS), Anuj Jauhari (AWS), Charlie Cartwright (Amazon).',
+  source: 'https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog',
+  tags: ['Walk-in target', 'New launch'],
+  reminder: 'Walk-up only; no reservation available. Arrive early for a seat.',
+  notes0: 'On during the lunch window; ends 30 min before AIM407-R1 (1:30 PM, also MGM) — no clash. Per Brooke Jamieson\'s post, she presents it with Jeff Boudier (Hugging Face); the catalog doesn\'t list them.',
+});
 fromCat('DAT416-R', 'walkin', { reminder: WALK, tags: ['Alternate'], role: 'alternative',
   notes0: 'Alternate for AIM401-R: same Mon-morning slot, same building (MGM Grand), and you are already at MGM for DVT337-R1 at 1:30 PM.' });
 fromCat('OPN307-R1', 'walkin', { reminder: WALK, tags: ['Alternate'], role: 'alternative',

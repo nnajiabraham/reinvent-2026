@@ -330,6 +330,33 @@
   ]
  },
  {
+  "id": "aim2227",
+  "code": "AIM2227",
+  "title": "Introducing Amazon Ergo",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Breakout session",
+  "level": "200 – Intermediate",
+  "start": "2026-12-02T12:00",
+  "end": "2026-12-02T13:00",
+  "venue": "MGM",
+  "room": "Level 1, Grand 119",
+  "address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Breakout session and New launch. Speakers per the catalog: Sam Palani (AWS), Anuj Jauhari (AWS), Charlie Cartwright (Amazon).",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Walk-in target",
+   "New launch"
+  ],
+  "reminder": "Walk-up only; no reservation available. Arrive early for a seat.",
+  "notes0": "On during the lunch window; ends 30 min before AIM407-R1 (1:30 PM, also MGM) — no clash. Per Brooke Jamieson's post, she presents it with Jeff Boudier (Hugging Face); the catalog doesn't list them.",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "MGM Grand, 3799 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "alternatives": [],
+  "altGroup": null
+ },
+ {
   "id": "dat416-r",
   "code": "DAT416-R",
   "title": "Build governed agentic AI search with Aurora, RDS, & Bedrock AgentCore",

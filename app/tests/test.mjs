@@ -115,13 +115,15 @@ ok(!/<script[^>]+src=|<link[^>]+href="https?:|@import|url\(\s*["']?https?:|<ifra
 ok(!/\bfetch\(|XMLHttpRequest|sendBeacon|navigator\.serviceWorker|new WebSocket|EventSource/.test(html), 'no network APIs in code');
 ok(/Content-Security-Policy[^>]*connect-src 'none'/.test(html), 'CSP blocks connections');
 const by = (st) => E.filter(e => e.status === st);
-for (const c of ['DVT337-R1', 'STG332-R', 'OPN309', 'AIM407-R1', 'SEC343', 'AIM401-R']) ok(E.find(e => e.code === c)?.status === 'reserved', c + ' reserved');
+for (const c of ['DVT337-R1', 'STG332-R', 'OPN309', 'AIM407-R1', 'SEC343', 'AIM401-R', 'OPN304-R1']) ok(E.find(e => e.code === c)?.status === 'reserved', c + ' reserved');
 ok(E.find(e => e.id === 'amped')?.status === 'reserved', 'AMPED reserved (confirmed invitation)');
 const DROPPED = ['STG332-R1','GHJ308-S-R1','GHJ315','AIM405','AIM386-S','AIM440','AIM378','AIM289-S','IND329-R1','IND375','IND352-R','AIM429-R','SVS333-R','SVS333-R1','CON320-R1','CON320-R','DAT416-R1','OPN304-R','OPN307-R','AIM401-R1','AIM416-R','OPN307'];
 for (const c of DROPPED) ok(!E.some(e => e.code === c), c + ' dropped (repeat/clash)');
 ok(E.filter(e => e.status === 'wishlist').map(e => e.code).join() === 'IND329-R', 'wishlist = IND329-R only (fits free time, same building as SEC343)');
 ok(E.find(e => e.code === 'AIM401-R')?.statusLabel === 'Reserved Nov 10', 'AIM401-R reserved Nov 10');
-for (const c of ['AIM416-R1', 'OPN304-R1', 'OPN307-R1', 'DAT416-R']) ok(E.find(e => e.code === c)?.status === 'walkin', c + ' kept as walk-in/alternate');
+for (const c of ['AIM416-R1', 'OPN307-R1', 'DAT416-R']) ok(E.find(e => e.code === c)?.status === 'walkin', c + ' kept as walk-in/alternate');
+const opn304 = E.find(e => e.code === 'OPN304-R1');
+ok(opn304 && opn304.status === 'reserved' && opn304.venue === 'WYNN' && /Brahms 4/.test(opn304.room || '') && opn304.start === '2026-12-03T15:00' && opn304.end === '2026-12-03T17:00' && (opn304.tags || []).includes('Reserved seat') && /arrive 10\+ minutes early/.test(opn304.reminder || ''), 'OPN304-R1 reserved Thu 3–5 PM at Wynn/Encore Level 1, Brahms 4');
 const ergo = E.find(e => e.id === 'aim2227');
 ok(ergo && ergo.code === 'AIM2227' && ergo.status === 'walkin' && ergo.role !== 'alternative' && ergo.catType === 'Breakout session' && ergo.venue === 'MGM' && ergo.start === '2026-12-02T12:00' && ergo.end === '2026-12-02T13:00', 'AIM2227 walk-up New launch on the main calendar');
 ok(ergo && /Per Brooke Jamieson\'s post/.test(ergo.notes0) && /Sam Palani/.test(ergo.desc) && /no clash/.test(ergo.notes0), 'AIM2227 notes distinguish catalog speakers from Brooke Jamieson\'s post');
@@ -348,6 +350,8 @@ for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ic
   const aim = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-aim401-r@'));
   ok(!!aim && aim.includes('DTSTART;TZID=America/Los_Angeles:20261130T083000') && aim.includes('DTEND;TZID=America/Los_Angeles:20261130T093000') && !/\[walk-in\]/.test(aim), 'AIM401-R reserved in ' + file);
   ok(!/\[Work invite\]/.test(aim), 'AIM401-R is not tagged as a work invite in ' + file);
+  const opn = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-opn304-r1@'));
+  ok(!!opn && opn.includes('DTSTART;TZID=America/Los_Angeles:20261203T150000') && opn.includes('DTEND;TZID=America/Los_Angeles:20261203T170000') && !/\[walk-in\]/.test(opn) && /SUMMARY:.*OPN304-R1/.test(opn), 'OPN304-R1 reserved in ' + file);
 }
 
 ok(dinner.workInvite === true && dinner.workLabel === 'Work event / invite' && dinner.tags.includes('Work event / invite'), 'OpsGuru dinner has workInvite flag and visible tag');
@@ -489,7 +493,7 @@ ok(byCf['cf-dec-2-build-it-secure-code-execution-with-cloudflare-sandboxes']?.fi
 ok(byCf['cf-dec-2-after-dark']?.fitVerdict === 'clash-hard' && /AMPED/i.test(byCf['cf-dec-2-after-dark'].fitReason), 'After Dark clashes with reserved AMPED');
 ok(byCf['cf-dec-2-after-dark']?.start === '2026-12-02T19:00' && byCf['cf-dec-2-after-dark']?.end === '2026-12-02T22:30' && /3545 S Las Vegas Blvd/.test(byCf['cf-dec-2-after-dark']?.address || '') && byCf['cf-dec-2-after-dark']?.rsvp === 'https://luma.com/1g0gnk5e', 'Cloudflare catalog After Dark ends 10:30 PM at Brooklyn Bowl and links to Luma');
 ok(byCf['cf-happy-hour-2026-12-02']?.fitVerdict === 'tight' || byCf['cf-happy-hour-2026-12-02']?.fitVerdict === 'clash-hard', 'Wed Happy Hour is Tight or clashes because of AMPED');
-ok(byCf['cf-expert-bar-2026-12-03']?.fitVerdict === 'fits', 'Thu Expert Bar Fits after SEC343: ' + (byCf['cf-expert-bar-2026-12-03']?.fitReason || ''));
+ok(byCf['cf-expert-bar-2026-12-03']?.fitVerdict === 'clash-hard' && /OPN304-R1/.test(byCf['cf-expert-bar-2026-12-03']?.fitReason || ''), 'Thu Expert Bar clashes with reserved OPN304-R1: ' + (byCf['cf-expert-bar-2026-12-03']?.fitReason || ''));
 ok(byCf['cf-happy-hour-2026-12-03']?.fitVerdict === 'clash-optional', 'Thu Happy Hour clashes only with unregistered/optional parties: ' + (byCf['cf-happy-hour-2026-12-03']?.fitReason || ''));
 ok(byCf['cf-meetings']?.untimed && byCf['cf-wellness-zone']?.untimed, 'Meetings and Wellness Zone are untimed (details not published)');
 ok(!cfIcsFlat.includes('UID:reinvent2026-cf-meetings@') && !cfIcsFlat.includes('UID:reinvent2026-cf-wellness-zone@'), 'untimed Cloudflare items are not in the ICS');

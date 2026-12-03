@@ -52,7 +52,7 @@ function fromCat(code, status, extra = {}) {
 
 // ---------- 1) RESERVED ----------
 const SEAT = 'Reserved seat: arrive 10+ minutes early or the seat is released to the walk-up line (aim for 15–20 min).';
-for (const c of ['DVT337-R1','STG332-R','OPN309','AIM407-R1','SEC343']) fromCat(c, 'reserved', { reminder: SEAT, tags: ['Reserved seat'] });
+for (const c of ['DVT337-R1','STG332-R','OPN309','AIM407-R1','SEC343','OPN304-R1']) fromCat(c, 'reserved', { reminder: SEAT, tags: ['Reserved seat'] });
 fromCat('AIM401-R', 'reserved', { reminder: SEAT, tags: ['Reserved seat'], statusLabel: 'Reserved Nov 10',
   notes0: 'Reserved Nov 10, 2026 in the AWS Events portal. Confirmed seat at MGM Grand, Chairman\'s 363, Monday 8:30–9:30 AM PST.' });
 events.push({ id: 'amped', code: 'AMPED', title: 'AMPED: A Startup + Industry Event', status: 'reserved', statusLabel: 'Confirmed invitation',
@@ -76,7 +76,6 @@ fromCat('KEY005', 'skipped', { desc: idx.KEY005.abstract, source: AGENDA, notes0
 const WALK = 'Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings morning and evening.';
 fromCat('AIM416-R1', 'walkin', { reminder: WALK, tags: ['Walk-in target'],
   conflictNote: 'Ends 5:30 PM at MGM Grand; AMPED starts 7:00 PM at AREA15. Under your 90-min MGM rule that is exactly 90 min: tight. Expo Happy Hour (Venetian) then AMPED is easier on logistics.' });
-fromCat('OPN304-R1', 'walkin', { reminder: WALK, tags: ['Walk-in target'] });
 // AIM2227 is a Dec 2026 New launch, not in the Nov 2 catalog mirror.
 events.push({
   id: 'aim2227', code: 'AIM2227', title: 'Introducing Amazon Ergo', status: 'walkin',
@@ -219,7 +218,7 @@ export const GROUPS = {
   'g-wed-pm': { label: 'Wed late afternoon', primary: 'aim416-r1', members: ['aim416-r1', 'aws010'],
     note: 'AIM416-R1 (walk-in, 3:30–5:30 PM, MGM Grand) and Expo Happy Hour (4:30–6 PM, Venetian) clash. AIM416-R1 ends 5:30 PM, AMPED starts 7:00 PM at AREA15: 90 min, exactly your MGM rule, so tight. Happy Hour then AMPED is easier on logistics. CON320-R was dropped (fails the 90-min rule after AIM407-R1).' },
   'g-thu-pm': { label: 'Thu afternoon', primary: 'opn304-r1', members: ['opn304-r1', 'opn307-r1', 'p-redis-arena'],
-    note: 'OPN304-R1 is at the Wynn, same building as your reserved SEC343 (ends 1 PM). OPN307-R1 is at MGM Grand (Wynn → MGM needs 90 min; you would have 120). Redis Agent Arena (Venetian, 4–7 PM) needs host approval (not registered); leave by ~6 PM for re:Play.' },
+    note: 'Reserved OPN304-R1 is at the Wynn, same building as your reserved SEC343 (ends 1 PM). OPN307-R1 is at MGM Grand (Wynn → MGM needs 90 min; you would have 120). Redis Agent Arena (Venetian, 4–7 PM) overlaps the reserved workshop and needs host approval (not registered); it stays on the calendar. Leave by ~6 PM for re:Play.' },
   'g-thu-eve': { label: 'Thu evening', primary: 'act066', members: ['act066', 'act017'], star: true,
     note: 'Building Together Reception (6–8 PM; venue unverified: Madame Tussauds (Venetian) vs Tableau (Wynn)) overlaps the start of re:Play (6:30–10:30 PM). re:Play shuttles run 6:15–11 PM, so the reception first, then re:Play, is possible.' },
   'g-wed-eve': { label: 'Wed evening', primary: 'amped', anchor: 'amped', members: ['p-fireworks-afterparty', 'p-cloudflare-after-dark'],

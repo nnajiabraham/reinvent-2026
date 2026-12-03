@@ -97,8 +97,8 @@ Caveats for imports:
 ## Wishlist cleanup (Nov 2)
 Repeats and alternates of things you already have, and anything that clashes with reserved seats or planned keynotes, were removed.
 - **Kept:**
-  - The 5 reserved sessions, plus AMPED and the hotel
-  - Walk-ins AIM401-R, AIM416-R1, OPN304-R1
+  - The reserved sessions (DVT337-R1, STG332-R, OPN309, AIM401-R, AIM407-R1, SEC343, OPN304-R1), plus AMPED and the hotel
+  - Walk-ins AIM416-R1 and AIM2227
   - Alternates DAT416-R (for AIM401-R) and OPN307-R1 (for OPN304-R1)
   - One wishlist item, **IND329-R** (Thu 8:30–10:30, Wynn). It is in the same building as your reserved SEC343 at noon and clashes with nothing; you're skipping the Thu keynote.
 - **Dropped:** GHJ308-S-R1, GHJ315, AIM405, AIM386-S, AIM440, AIM378, AIM289-S, IND329-R1, IND375, IND352-R, AIM429-R, SVS333-R, SVS333-R1, STG332-R1, CON320-R, CON320-R1, DAT416-R1, OPN304-R, OPN307-R, OPN307 (base), AIM401-R1, and AIM416-R (the base, not R1). These were repeats, overlaps with reserved or planned events, or gaps too short under the travel rules.

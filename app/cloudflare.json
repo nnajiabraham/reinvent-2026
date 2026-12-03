@@ -16,6 +16,7 @@
    "opn309",
    "aim407-r1",
    "sec343",
+   "opn304-r1",
    "aim401-r",
    "amped",
    "p-opsguru-dinner"
@@ -1214,144 +1215,6 @@
    "host": "Cloudflare",
    "timezone": "America/Los_Angeles",
    "source": "https://www.cloudflare.com/events/vegas/",
-   "rsvp": "https://www.cloudflare.com/events/vegas/register/",
-   "sourceCategory": "cloudflare",
-   "type": "Walk-in",
-   "status": "cloudflare",
-   "statusLabel": "Walk-ins welcome",
-   "tags": [
-    "Cloudflare",
-    "Region: Earth",
-    "Expert Bar",
-    "Walk-in",
-    "Thu"
-   ],
-   "unverified": false,
-   "picks": false,
-   "gcalInDesc": true,
-   "start_at": "2026-12-03T19:00:00.000Z",
-   "end_at": "2026-12-04T01:00:00.000Z",
-   "venue": "LINQ",
-   "room": "Category 10",
-   "address": "Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109",
-   "mapsQuery": "Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109",
-   "id": "cf-expert-bar-2026-12-03",
-   "title": "Expert Bar",
-   "start": "2026-12-03T11:00",
-   "end": "2026-12-03T17:00",
-   "registrationRequired": false,
-   "registrationMode": "walk-in",
-   "capacityNote": "Walk-ins welcome. No capacity was published.",
-   "flexible": true,
-   "desc": "One-on-one conversations with Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration form.",
-   "track": "expert-bar",
-   "fit": {
-    "verdict": "fits",
-    "label": "Fits",
-    "reason": "Walk-in; go during 2:15 PM–4 PM (105 min), leaving the 45/75/90-min travel buffer (includes 30-min early arrival) around reserved/registered commitments. Avoid Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain), pre:Play Happy Hour if you want those optional parties.",
-    "clashes": {
-     "hard": [
-      {
-       "id": "sec343",
-       "code": "SEC343",
-       "title": "From MCP poisoning to defense: securing the agent tool supply chain",
-       "status": "reserved",
-       "type": "Session",
-       "catType": "Builders' session",
-       "level": "300 – Advanced",
-       "start": "2026-12-03T12:00",
-       "end": "2026-12-03T13:00",
-       "venue": "WYNN",
-       "room": "Upper Convention Promenade, Cristal 2, Content Hub, Builders' Session 2",
-       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
-       "desc": "MCP is becoming the standard for connecting AI agents to tools, but MCP servers are packages that present supply chain risk. In this builders session, you will observe a live MCP tool poisoning attack, then build three defense layers hands-on: gateway validation with Amazon Bedrock AgentCore Policy to restrict tool actions, a pre-deployment integrity scanner that detects silent tool definition changes, and runtime monitoring that flags anomalous tool behavior. Leave with a working understanding of how MCP supply chain attacks work and how to defend against them.",
-       "source": "https://stephenford.org/reinvent-2026-finder/",
-       "tags": [
-        "Reserved seat"
-       ],
-       "reminder": "Reserved seat: arrive 10+ minutes early or the seat is released to the walk-up line (aim for 15–20 min).",
-       "sourceCategory": "official-aws",
-       "picks": false,
-       "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
-       "alternatives": [],
-       "altGroup": null
-      }
-     ],
-     "pending": [],
-     "optional": [
-      {
-       "id": "p-redis-arena",
-       "code": "",
-       "title": "Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain)",
-       "host": "Redis, Baseten & LangChain",
-       "status": "partner",
-       "type": "Partner party",
-       "start": "2026-12-03T16:00",
-       "end": "2026-12-03T19:00",
-       "venue": "VEN",
-       "room": "Juliet Cocktail Room",
-       "address": "3355 S Las Vegas Blvd, Las Vegas, NV 89109",
-       "mapsQuery": "The Venetian Resort, Juliet Cocktail Room, 3355 S Las Vegas Blvd, Las Vegas, NV 89109",
-       "rsvp": "https://redis.io/events/agent-arena-at-aws-reinvent-2026/",
-       "rsvpStatus": "Request an invite (unverified)",
-       "desc": "Hosted by Redis, Baseten & LangChain. Agentic-AI crowd. Leave by ~6 PM for re:Play shuttles. NOT registered. Needs an RSVP under your name (your approval first).",
-       "source": "https://conferenceparties.com/reinvent2026/",
-       "tags": [
-        "Needs RSVP",
-        "Request an invite (unverified)"
-       ],
-       "unverified": true,
-       "sourceCategory": "partner-party",
-       "picks": false,
-       "altGroup": "g-thu-pm",
-       "alternatives": [
-        "opn304-r1",
-        "opn307-r1"
-       ]
-      },
-      {
-       "id": "p-elastic-preplay",
-       "code": "",
-       "title": "pre:Play Happy Hour",
-       "host": "Elastic & AWS",
-       "status": "partner",
-       "type": "Partner party",
-       "start": "2026-12-03T16:00",
-       "end": "2026-12-03T17:30",
-       "venue": "VEN",
-       "room": "CUT by Wolfgang Puck, Palazzo",
-       "address": "3325 S Las Vegas Blvd, Las Vegas, NV 89109",
-       "mapsQuery": "The Venetian Resort, CUT by Wolfgang Puck, Palazzo, 3325 S Las Vegas Blvd, Las Vegas, NV 89109",
-       "rsvp": "https://events.elastic.co/preplayhappyhourwithelasticata/ConferenceParties",
-       "rsvpStatus": "Request an invite (unverified)",
-       "desc": "Hosted by Elastic & AWS. NOT registered. Needs an RSVP under your name (your approval first).",
-       "source": "https://conferenceparties.com/reinvent2026/",
-       "tags": [
-        "Needs RSVP",
-        "Request an invite (unverified)"
-       ],
-       "unverified": true,
-       "sourceCategory": "partner-party",
-       "picks": false,
-       "alternatives": [],
-       "altGroup": null
-      }
-     ]
-    },
-    "travel": [],
-    "windows": [
-     "2:15 PM–4 PM (105 min)"
-    ],
-    "longest": 105
-   },
-   "fitLabel": "Fits",
-   "fitReason": "Walk-in; go during 2:15 PM–4 PM (105 min), leaving the 45/75/90-min travel buffer (includes 30-min early arrival) around reserved/registered commitments. Avoid Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain), pre:Play Happy Hour if you want those optional parties.",
-   "fitVerdict": "fits"
-  },
-  {
-   "host": "Cloudflare",
-   "timezone": "America/Los_Angeles",
-   "source": "https://www.cloudflare.com/events/vegas/",
    "rsvp": "https://www.cloudflare.com/events/vegas/register/?session=dec-1-build-it-secure-code-execution-with-cloudflare-sandboxes",
    "sourceCategory": "cloudflare",
    "type": "Workshop",
@@ -2322,7 +2185,7 @@
    "fit": {
     "verdict": "clash-optional",
     "label": "Clashes only with an unregistered or optional party",
-    "reason": "Walk-in hours that clear reserved/registered travel (5 PM–7:30 PM (150 min)) still overlap optional: ACT017, ACT066, Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain), pre:Play Happy Hour.",
+    "reason": "Walk-in hours that clear reserved/registered travel (6:15 PM–7:30 PM (75 min)) still overlap optional: ACT017, ACT066, Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain), pre:Play Happy Hour.",
     "clashes": {
      "hard": [],
      "pending": [],
@@ -2473,15 +2336,51 @@
       "ok": true,
       "exact": false,
       "label": "The Linq to another Strip or off-campus venue"
+     },
+     {
+      "other": {
+       "id": "opn304-r1",
+       "code": "OPN304-R1",
+       "title": "Observability for AI agents: Strands, OpenTelemetry, and Langfuse",
+       "status": "reserved",
+       "type": "Workshop",
+       "catType": "Workshop",
+       "level": "300 – Advanced",
+       "start": "2026-12-03T15:00",
+       "end": "2026-12-03T17:00",
+       "venue": "WYNN",
+       "room": "Level 1, Brahms 4",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "desc": "You're running AI agents in cloud ops, but can you see inside them? In this hands-on workshop, deploy a Strands Agents SDK agent to Amazon Bedrock AgentCore Runtime, then wire up full observability using Strands' built-in OpenTelemetry instrumentation and Langfuse (open-source) as the backend. Trace every LLM call, tool invocation, and reasoning step. Debug failures, analyze token costs, version prompts, and score output quality — all with open source and open standards.",
+       "source": "https://stephenford.org/reinvent-2026-finder/",
+       "tags": [
+        "Reserved seat"
+       ],
+       "reminder": "Reserved seat: arrive 10+ minutes early or the seat is released to the walk-up line (aim for 15–20 min).",
+       "sourceCategory": "official-aws",
+       "picks": false,
+       "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "altGroup": "g-thu-pm",
+       "alternatives": [
+        "opn307-r1",
+        "p-redis-arena"
+       ]
+      },
+      "dir": "after",
+      "gap": 0,
+      "need": 75,
+      "ok": false,
+      "exact": false,
+      "label": "The Linq to another Strip or off-campus venue"
      }
     ],
     "windows": [
-     "5 PM–7:30 PM (150 min)"
+     "6:15 PM–7:30 PM (75 min)"
     ],
-    "longest": 150
+    "longest": 75
    },
    "fitLabel": "Clashes only with an unregistered or optional party",
-   "fitReason": "Walk-in hours that clear reserved/registered travel (5 PM–7:30 PM (150 min)) still overlap optional: ACT017, ACT066, Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain), pre:Play Happy Hour.",
+   "fitReason": "Walk-in hours that clear reserved/registered travel (6:15 PM–7:30 PM (75 min)) still overlap optional: ACT017, ACT066, Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain), pre:Play Happy Hour.",
    "fitVerdict": "clash-optional"
   },
   {
@@ -5520,6 +5419,170 @@
    },
    "fitLabel": "Clashes with a reserved or registered event",
    "fitReason": "Overlaps AMPED.",
+   "fitVerdict": "clash-hard"
+  },
+  {
+   "host": "Cloudflare",
+   "timezone": "America/Los_Angeles",
+   "source": "https://www.cloudflare.com/events/vegas/",
+   "rsvp": "https://www.cloudflare.com/events/vegas/register/",
+   "sourceCategory": "cloudflare",
+   "type": "Walk-in",
+   "status": "cloudflare",
+   "statusLabel": "Walk-ins welcome",
+   "tags": [
+    "Cloudflare",
+    "Region: Earth",
+    "Expert Bar",
+    "Walk-in",
+    "Thu"
+   ],
+   "unverified": false,
+   "picks": false,
+   "gcalInDesc": true,
+   "start_at": "2026-12-03T19:00:00.000Z",
+   "end_at": "2026-12-04T01:00:00.000Z",
+   "venue": "LINQ",
+   "room": "Category 10",
+   "address": "Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109",
+   "mapsQuery": "Category 10, 3555 S Las Vegas Blvd, Las Vegas, NV 89109",
+   "id": "cf-expert-bar-2026-12-03",
+   "title": "Expert Bar",
+   "start": "2026-12-03T11:00",
+   "end": "2026-12-03T17:00",
+   "registrationRequired": false,
+   "registrationMode": "walk-in",
+   "capacityNote": "Walk-ins welcome. No capacity was published.",
+   "flexible": true,
+   "desc": "One-on-one conversations with Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration form.",
+   "track": "expert-bar",
+   "fit": {
+    "verdict": "clash-hard",
+    "label": "Clashes with a reserved or registered event",
+    "reason": "No walk-in window remains around SEC343, OPN304-R1 after the 45/75/90-min travel buffer (includes 30-min early arrival).",
+    "clashes": {
+     "hard": [
+      {
+       "id": "sec343",
+       "code": "SEC343",
+       "title": "From MCP poisoning to defense: securing the agent tool supply chain",
+       "status": "reserved",
+       "type": "Session",
+       "catType": "Builders' session",
+       "level": "300 – Advanced",
+       "start": "2026-12-03T12:00",
+       "end": "2026-12-03T13:00",
+       "venue": "WYNN",
+       "room": "Upper Convention Promenade, Cristal 2, Content Hub, Builders' Session 2",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "desc": "MCP is becoming the standard for connecting AI agents to tools, but MCP servers are packages that present supply chain risk. In this builders session, you will observe a live MCP tool poisoning attack, then build three defense layers hands-on: gateway validation with Amazon Bedrock AgentCore Policy to restrict tool actions, a pre-deployment integrity scanner that detects silent tool definition changes, and runtime monitoring that flags anomalous tool behavior. Leave with a working understanding of how MCP supply chain attacks work and how to defend against them.",
+       "source": "https://stephenford.org/reinvent-2026-finder/",
+       "tags": [
+        "Reserved seat"
+       ],
+       "reminder": "Reserved seat: arrive 10+ minutes early or the seat is released to the walk-up line (aim for 15–20 min).",
+       "sourceCategory": "official-aws",
+       "picks": false,
+       "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "alternatives": [],
+       "altGroup": null
+      },
+      {
+       "id": "opn304-r1",
+       "code": "OPN304-R1",
+       "title": "Observability for AI agents: Strands, OpenTelemetry, and Langfuse",
+       "status": "reserved",
+       "type": "Workshop",
+       "catType": "Workshop",
+       "level": "300 – Advanced",
+       "start": "2026-12-03T15:00",
+       "end": "2026-12-03T17:00",
+       "venue": "WYNN",
+       "room": "Level 1, Brahms 4",
+       "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "desc": "You're running AI agents in cloud ops, but can you see inside them? In this hands-on workshop, deploy a Strands Agents SDK agent to Amazon Bedrock AgentCore Runtime, then wire up full observability using Strands' built-in OpenTelemetry instrumentation and Langfuse (open-source) as the backend. Trace every LLM call, tool invocation, and reasoning step. Debug failures, analyze token costs, version prompts, and score output quality — all with open source and open standards.",
+       "source": "https://stephenford.org/reinvent-2026-finder/",
+       "tags": [
+        "Reserved seat"
+       ],
+       "reminder": "Reserved seat: arrive 10+ minutes early or the seat is released to the walk-up line (aim for 15–20 min).",
+       "sourceCategory": "official-aws",
+       "picks": false,
+       "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "altGroup": "g-thu-pm",
+       "alternatives": [
+        "opn307-r1",
+        "p-redis-arena"
+       ]
+      }
+     ],
+     "pending": [],
+     "optional": [
+      {
+       "id": "p-redis-arena",
+       "code": "",
+       "title": "Redis Agent Arena Partner Happy Hour (Redis, Baseten & LangChain)",
+       "host": "Redis, Baseten & LangChain",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-03T16:00",
+       "end": "2026-12-03T19:00",
+       "venue": "VEN",
+       "room": "Juliet Cocktail Room",
+       "address": "3355 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "The Venetian Resort, Juliet Cocktail Room, 3355 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://redis.io/events/agent-arena-at-aws-reinvent-2026/",
+       "rsvpStatus": "Request an invite (unverified)",
+       "desc": "Hosted by Redis, Baseten & LangChain. Agentic-AI crowd. Leave by ~6 PM for re:Play shuttles. NOT registered. Needs an RSVP under your name (your approval first).",
+       "source": "https://conferenceparties.com/reinvent2026/",
+       "tags": [
+        "Needs RSVP",
+        "Request an invite (unverified)"
+       ],
+       "unverified": true,
+       "sourceCategory": "partner-party",
+       "picks": false,
+       "altGroup": "g-thu-pm",
+       "alternatives": [
+        "opn304-r1",
+        "opn307-r1"
+       ]
+      },
+      {
+       "id": "p-elastic-preplay",
+       "code": "",
+       "title": "pre:Play Happy Hour",
+       "host": "Elastic & AWS",
+       "status": "partner",
+       "type": "Partner party",
+       "start": "2026-12-03T16:00",
+       "end": "2026-12-03T17:30",
+       "venue": "VEN",
+       "room": "CUT by Wolfgang Puck, Palazzo",
+       "address": "3325 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "mapsQuery": "The Venetian Resort, CUT by Wolfgang Puck, Palazzo, 3325 S Las Vegas Blvd, Las Vegas, NV 89109",
+       "rsvp": "https://events.elastic.co/preplayhappyhourwithelasticata/ConferenceParties",
+       "rsvpStatus": "Request an invite (unverified)",
+       "desc": "Hosted by Elastic & AWS. NOT registered. Needs an RSVP under your name (your approval first).",
+       "source": "https://conferenceparties.com/reinvent2026/",
+       "tags": [
+        "Needs RSVP",
+        "Request an invite (unverified)"
+       ],
+       "unverified": true,
+       "sourceCategory": "partner-party",
+       "picks": false,
+       "alternatives": [],
+       "altGroup": null
+      }
+     ]
+    },
+    "travel": [],
+    "windows": [],
+    "longest": 0
+   },
+   "fitLabel": "Clashes with a reserved or registered event",
+   "fitReason": "No walk-in window remains around SEC343, OPN304-R1 after the 45/75/90-min travel buffer (includes 30-min early arrival).",
    "fitVerdict": "clash-hard"
   },
   {

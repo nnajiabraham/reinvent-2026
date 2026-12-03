@@ -125,6 +125,34 @@
   "altGroup": null
  },
  {
+  "id": "opn304-r1",
+  "code": "OPN304-R1",
+  "title": "Observability for AI agents: Strands, OpenTelemetry, and Langfuse",
+  "status": "reserved",
+  "type": "Workshop",
+  "catType": "Workshop",
+  "level": "300 – Advanced",
+  "start": "2026-12-03T15:00",
+  "end": "2026-12-03T17:00",
+  "venue": "WYNN",
+  "room": "Level 1, Brahms 4",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "You're running AI agents in cloud ops, but can you see inside them? In this hands-on workshop, deploy a Strands Agents SDK agent to Amazon Bedrock AgentCore Runtime, then wire up full observability using Strands' built-in OpenTelemetry instrumentation and Langfuse (open-source) as the backend. Trace every LLM call, tool invocation, and reasoning step. Debug failures, analyze token costs, version prompts, and score output quality — all with open source and open standards.",
+  "source": "https://stephenford.org/reinvent-2026-finder/",
+  "tags": [
+   "Reserved seat"
+  ],
+  "reminder": "Reserved seat: arrive 10+ minutes early or the seat is released to the walk-up line (aim for 15–20 min).",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-thu-pm",
+  "alternatives": [
+   "opn307-r1",
+   "p-redis-arena"
+  ]
+ },
+ {
   "id": "aim401-r",
   "code": "AIM401-R",
   "title": "Agents that train themselves: autonomous reinforcement learning on AWS",
@@ -299,34 +327,6 @@
   "altGroup": "g-wed-pm",
   "alternatives": [
    "aws010"
-  ]
- },
- {
-  "id": "opn304-r1",
-  "code": "OPN304-R1",
-  "title": "Observability for AI agents: Strands, OpenTelemetry, and Langfuse",
-  "status": "walkin",
-  "type": "Workshop",
-  "catType": "Workshop",
-  "level": "300 – Advanced",
-  "start": "2026-12-03T15:00",
-  "end": "2026-12-03T17:00",
-  "venue": "WYNN",
-  "room": "Level 1, Brahms 4",
-  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
-  "desc": "You're running AI agents in cloud ops, but can you see inside them? In this hands-on workshop, deploy a Strands Agents SDK agent to Amazon Bedrock AgentCore Runtime, then wire up full observability using Strands' built-in OpenTelemetry instrumentation and Langfuse (open-source) as the backend. Trace every LLM call, tool invocation, and reasoning step. Debug failures, analyze token costs, version prompts, and score output quality — all with open source and open standards.",
-  "source": "https://stephenford.org/reinvent-2026-finder/",
-  "tags": [
-   "Walk-in target"
-  ],
-  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings morning and evening.",
-  "sourceCategory": "official-aws",
-  "picks": false,
-  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
-  "altGroup": "g-thu-pm",
-  "alternatives": [
-   "opn307-r1",
-   "p-redis-arena"
   ]
  },
  {

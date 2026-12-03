@@ -186,7 +186,7 @@ function buildRaw() {
   return out;
 }
 
-const HARD_IDS = new Set(['dvt337-r1', 'stg332-r', 'opn309', 'aim407-r1', 'sec343', 'aim401-r', 'amped', 'p-opsguru-dinner']);
+const HARD_IDS = new Set(['dvt337-r1', 'stg332-r', 'opn309', 'aim407-r1', 'sec343', 'aim401-r', 'opn304-r1', 'amped', 'p-opsguru-dinner']);
 const PENDING_IDS = new Set(['p-render-mastra']);
 
 function groupsFrom(events, parties) {

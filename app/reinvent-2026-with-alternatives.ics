@@ -240,6 +240,49 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-opn304-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261203T150000
+DTEND;TZID=America/Los_Angeles:20261203T170000
+SUMMARY:✓ OPN304-R1 · Observability for AI agents: Strands\, OpenTelemet
+ ry\, and Langfuse
+LOCATION:Wynn/Encore\, Level 1\, Brahms 4\, 3131 S Las Vegas Blvd\, Las Veg
+ as\, NV 89109
+DESCRIPTION:Status: Reserved\nCode: OPN304-R1 · Workshop · 300 – Advanc
+ ed\nRoom: Level 1\, Brahms 4\nReserved seat: arrive 10+ minutes early or t
+ he seat is released to the walk-up line (aim for 15–20 min).\nAlternativ
+ es: OPN307-R1 Build multi-agent workflows with Strands Agents SDK on AWS (
+ 12-03 3 PM)\; Redis Agent Arena Partner Happy Hour (Redis\, Baseten & Lang
+ Chain) (12-03 4 PM)\n\nYou're running AI agents in cloud ops\, but can you
+  see inside them? In this hands-on workshop\, deploy a Strands Agents SDK
+  agent to Amazon Bedrock AgentCore Runtime\, then wire up full observabil
+ ity using Strands' built-in OpenTelemetry instrumentation and Langfuse (
+ open-source) as the backend. Trace every LLM call\, tool invocation\, and 
+ reasoning step. Debug failures\, analyze token costs\, version prompts\, a
+ nd score output quality — all with open source and open standards.\n\nAd
+ dress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.goog
+ le.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%
+ 20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://stephenford.org/r
+ einvent-2026-finder/
+URL:https://stephenford.org/reinvent-2026-finder/
+CATEGORIES:re:Invent 2026,Reserved,Workshop
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPN304-R1 in 30 min (be there 10+ min early or the seat is rele
+ ased)
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPN304-R1 in 10 min (be there 10+ min early or the seat is rele
+ ased)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-aim401-r@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261130T083000
@@ -479,47 +522,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AIM416-R1 in 10 min
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:reinvent2026-opn304-r1@abraham-trip.local
-DTSTAMP:20261102T180000Z
-DTSTART;TZID=America/Los_Angeles:20261203T150000
-DTEND;TZID=America/Los_Angeles:20261203T170000
-SUMMARY:OPN304-R1 · Observability for AI agents: Strands\, OpenTelemetry\,
-  and Langfuse [walk-in]
-LOCATION:Wynn/Encore\, Level 1\, Brahms 4\, 3131 S Las Vegas Blvd\, Las Veg
- as\, NV 89109
-DESCRIPTION:Status: Walk-in target\nCode: OPN304-R1 · Workshop · 300 – 
- Advanced\nRoom: Level 1\, Brahms 4\nReserved seating is FULL. Try the walk
- -up line: arrive 30–60 min early. Check the portal for openings morning 
- and evening.\nAlternatives: OPN307-R1 Build multi-agent workflows with Str
- ands Agents SDK on AWS (12-03 3 PM)\; Redis Agent Arena Partner Happy Hour
-  (Redis\, Baseten & LangChain) (12-03 4 PM)\n\nYou're running AI agents in
-  cloud ops\, but can you see inside them? In this hands-on workshop\, depl
- oy a Strands Agents SDK agent to Amazon Bedrock AgentCore Runtime\, then 
- wire up full observability using Strands' built-in OpenTelemetry instrume
- ntation and Langfuse (open-source) as the backend. Trace every LLM call\,
-  tool invocation\, and reasoning step. Debug failures\, analyze token cost
- s\, version prompts\, and score output quality — all with open source an
- d open standards.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109
- \nMap: https://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%20
- 3131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: ht
- tps://stephenford.org/reinvent-2026-finder/
-URL:https://stephenford.org/reinvent-2026-finder/
-CATEGORIES:re:Invent 2026,Walk-in target,Workshop
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-COLOR:banana
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:OPN304-R1 in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:OPN304-R1 in 10 min
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

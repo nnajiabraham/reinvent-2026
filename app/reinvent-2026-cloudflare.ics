@@ -223,49 +223,6 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:reinvent2026-cf-expert-bar-2026-12-03@abraham-trip.local
-DTSTAMP:20261116T230000Z
-DTSTART;TZID=America/Los_Angeles:20261203T110000
-DTEND;TZID=America/Los_Angeles:20261203T170000
-SUMMARY:Expert Bar
-LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
- gas Blvd\, Las Vegas\, NV 89109
-DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
- cloudflare.com/events/vegas/register/ ()\n\nOne-on-one conversations with 
- Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration 
- form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 891
- 09\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%
- 203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: 
- https://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://
- calendar.google.com/calendar/render?action=TEMPLATE&text=Expert%20Bar&date
- s=20261203T110000/20261203T170000&ctz=America%2FLos_Angeles&details=Walk-i
- ns%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20ht
- tps%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%0ALink%3A%20
- https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%3A%20https%3A%2
- F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DCategory%252010%
- 252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las%2520Vegas%252C
- %2520NV%252089109%0A%0AOne-on-one%20conversations%20with%20Cloudflare%20ex
- perts.%20Walk-ins%20welcome.%20Nothing%20to%20pick%20on%20the%20registrati
- on%20form.&location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C
- %20Category%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20
- NV%2089109
-URL:https://www.cloudflare.com/events/vegas/register/
-CATEGORIES:re:Invent 2026,cloudflare,Walk-in
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-COLOR:banana
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Expert Bar in 30 min
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Expert Bar in 10 min
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:reinvent2026-cf-dec-1-build-it-secure-code-execution-with-cloudflare-sa
  ndboxes@abraham-trip.local
 DTSTAMP:20261116T230000Z
@@ -980,6 +937,49 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:After Dark in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cf-expert-bar-2026-12-03@abraham-trip.local
+DTSTAMP:20261116T230000Z
+DTSTART;TZID=America/Los_Angeles:20261203T110000
+DTEND;TZID=America/Los_Angeles:20261203T170000
+SUMMARY:Expert Bar
+LOCATION:The Linq / Category 10\, Category 10\, Category 10\, 3555 S Las Ve
+ gas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-ins welcome\nRoom: Category 10\nRSVP: https://www.
+ cloudflare.com/events/vegas/register/ ()\n\nOne-on-one conversations with 
+ Cloudflare experts. Walk-ins welcome. Nothing to pick on the registration 
+ form.\n\nAddress: Category 10\, 3555 S Las Vegas Blvd\, Las Vegas\, NV 891
+ 09\nMap: https://www.google.com/maps/search/?api=1&query=Category%2010%2C%
+ 203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: 
+ https://www.cloudflare.com/events/vegas/\nAdd to Google Calendar: https://
+ calendar.google.com/calendar/render?action=TEMPLATE&text=Expert%20Bar&date
+ s=20261203T110000/20261203T170000&ctz=America%2FLos_Angeles&details=Walk-i
+ ns%20welcome%0ARoom%3A%20Category%2010%0ARSVP%20(not%20registered)%3A%20ht
+ tps%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2Fregister%2F%0ALink%3A%20
+ https%3A%2F%2Fwww.cloudflare.com%2Fevents%2Fvegas%2F%0AMap%3A%20https%3A%2
+ F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DCategory%252010%
+ 252C%25203555%2520S%2520Las%2520Vegas%2520Blvd%252C%2520Las%2520Vegas%252C
+ %2520NV%252089109%0A%0AOne-on-one%20conversations%20with%20Cloudflare%20ex
+ perts.%20Walk-ins%20welcome.%20Nothing%20to%20pick%20on%20the%20registrati
+ on%20form.&location=The%20Linq%20%2F%20Category%2010%2C%20Category%2010%2C
+ %20Category%2010%2C%203555%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20
+ NV%2089109
+URL:https://www.cloudflare.com/events/vegas/register/
+CATEGORIES:re:Invent 2026,cloudflare,Walk-in
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Expert Bar in 10 min
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

@@ -563,6 +563,101 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-ind345@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T083000
+DTEND;TZID=America/Los_Angeles:20261204T093000
+SUMMARY:IND345 · Human+AI Collaboration: How Amazon Deploys Autonomous Ope
+ rations on AWS [walk-in]
+LOCATION:Wynn/Encore\, Level 1\, Encore Ballroom 5\, 3131 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: IND345 · Breakout session · 300
+  – Advanced\nRoom: Level 1\, Encore Ballroom 5\nWalk-up only\; no reserv
+ ation available. Arrive early for a seat. Portal status as of Dec 4\, 6:36
+  AM PT: Walk up only.\nAlternatives: INV508-R1 How neurosymbolic AI formal
+ izes natural language into verifiable logic (12-04 9 AM)\; BIZ322-R1 Build
+  End-to-End Testing & Self-Healing Framework for Agentic AI (12-04 8 AM)\;
+  AIM3314-R2 Hands-on with AWS Greenlight: Build and deploy rules for your 
+ agents (12-04 8 AM)\nNote: Favorited Friday walk-up\; main pick for the ea
+ rly slot. Same building as DAT438-R1 (starts 10:30 AM)\; the 60-min gap me
+ ets the 45-min same-property rule. INV508-R1 overlaps the last 30 min and 
+ is an alternative.\n\nHow Amazon runs humanoids\, AMRs and humans as a uni
+ fied fulfillment workforce\, from a Nova-based verification pipeline to fl
+ eet orchestration with a serverless Lambda backend and edge deployment. Sp
+ eakers: Chris Keane\, Elad Dwek\, Joseph Rosing\, Romi Patel.\n\nAddress: 
+ 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/
+ maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%
+ 2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://registration.awsevents.c
+ om/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IND345 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IND345 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-dat438-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T123000
+SUMMARY:DAT438-R1 · Build agentic payment investigators on Aurora PostgreS
+ QL & AgentCore [walk-in]
+LOCATION:Wynn/Encore\, Upper Convention Promenade\, Cristal 3\, 3131 S Las 
+ Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: DAT438-R1 · Workshop (Repeat\, L
+ aptop required) · 400 – Expert\nRoom: Upper Convention Promenade\, Cris
+ tal 3\nReservable in the portal (Reserve a seat as of Dec 4\, 6:36 AM PT).
+  Not reserved\; do not reserve without OK.\nAlternatives: AIM362-R1 Which 
+ customization compute? A decision approach for model fine-tuning (12-04 10
+  AM)\; IND347-R1 Build a governed semantic layer with Amazon Bedrock Agent
+ Core and MCP (12-04 10 AM)\; SVS403-R1 Building stateful AI workflows with
+  Serverless orchestration (12-04 10:30 AM)\; STG307-R1 Deploy AI agents on
+  containers with Amazon S3 Files and S3 Vectors (12-04 10:30 AM)\; COP404 
+ Go headless: managed harness to custom DevOps orchestration (12-04 10:30 A
+ M)\; AIM3314-R3 Hands-on with AWS Greenlight: Build and deploy rules for y
+ our agents (12-04 10:30 AM)\; SVS401-R1 Orchestrating agentic applications
+  with Lambda durable functions (12-04 10:30 AM)\nNote: Favorited Friday wo
+ rkshop\; reservable but not reserved. Main pick for the late-morning slot\
+ ; runs until Friday sessions end at 12:30 PM. AIM362-R1 (10:00–11:00 AM\
+ , also reservable\, not reserved) overlaps the first 30 min and is an alte
+ rnative.\n\nBuild two production-grade payment agents on Amazon Aurora Pos
+ tgreSQL: a dispute investigator and a ledger reconciliation agent. Covers 
+ SERIALIZABLE state machines\, hybrid pgvector retrieval\, human-in-the-loo
+ p routing and AgentCore observability. Speakers: Aditya Samant\, Vlad Vlas
+ ceanu.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: http
+ s://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20
+ Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://regis
+ tration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/event
+ Catalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAT438-R1 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAT438-R1 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-ind329-r@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261203T083000

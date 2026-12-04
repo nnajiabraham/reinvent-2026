@@ -3,7 +3,7 @@
   "reserved": 9,
   "planned": 2,
   "skipped": 1,
-  "walkin": 4,
+  "walkin": 16,
   "wishlist": 1,
   "social": 17,
   "partner": 22,
@@ -305,6 +305,16 @@
    "need": 60,
    "label": "off-campus estimate (rideshare ~15–25 min + 30-min early arrival)",
    "est": true,
+   "ok": true,
+   "overlap": false
+  },
+  {
+   "from": "ind345",
+   "to": "dat438-r1",
+   "gap": 60,
+   "need": 45,
+   "label": "same property",
+   "est": false,
    "ok": true,
    "overlap": false
   }
@@ -698,7 +708,17 @@
     "est": false
    }
   ],
-  "i-bfast-Fri": [],
+  "i-bfast-Fri": [
+   {
+    "dir": "to",
+    "other": "dat438-r1",
+    "gap": 90,
+    "need": 75,
+    "ok": true,
+    "label": "between campus properties",
+    "est": false
+   }
+  ],
   "i-byteclub": [
    {
     "dir": "to",
@@ -733,6 +753,16 @@
     "est": true
    }
   ],
-  "i-fri-end": []
+  "i-fri-end": [
+   {
+    "dir": "from",
+    "other": "dat438-r1",
+    "gap": 0,
+    "need": 75,
+    "ok": false,
+    "label": "between campus properties",
+    "est": false
+   }
+  ]
  }
 }

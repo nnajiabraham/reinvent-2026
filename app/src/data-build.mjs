@@ -93,6 +93,147 @@ fromCat('DAT416-R', 'walkin', { reminder: WALK, tags: ['Alternate'], role: 'alte
 fromCat('OPN307-R1', 'walkin', { reminder: WALK, tags: ['Alternate'], role: 'alternative',
   notes0: 'Alternate for OPN304-R1: different workshop (Strands multi-agent workflows), same 3–5 PM slot. From SEC343 (Wynn, ends 1 PM) to MGM needs 90 min: OK (120 min gap).' });
 
+// ---------- Friday Dec 4 favorited sessions (portal pull, 6:36 AM PT). Not reserved. ----------
+// Live catalog times/rooms/status/speakers; not the Nov 2 mirror (AIM3314-R2/R3 and AIM362-R1
+// are absent there; IND347-R1's mirror slot is Tuesday, while the Dec 4 portal lists it Friday).
+const PORTAL = 'https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog';
+const FRI_ASOF = 'Dec 4, 6:36 AM PT';
+function fromFriFav(spec) {
+  const speakers = spec.speakers || [];
+  const speakerLine = speakers.length ? ' Speakers: ' + speakers.join(', ') + '.' : '';
+  const room = String(spec.room || '').replace(/\s*\|\s*/g, ', ');
+  let reminder = spec.reminder;
+  if (!reminder) {
+    if (spec.portalStatus === 'Walk up only') {
+      reminder = 'Walk-up only; no reservation available. Arrive early for a seat. Portal status as of ' + FRI_ASOF + ': Walk up only.';
+    } else if (spec.portalStatus === 'Full') {
+      reminder = 'Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of ' + FRI_ASOF + ': Full.';
+    } else if (spec.portalStatus === 'Reserve a seat') {
+      reminder = 'Reservable in the portal (Reserve a seat as of ' + FRI_ASOF + '). Not reserved; do not reserve without OK.';
+    }
+  }
+  const ev = {
+    id: spec.code.toLowerCase(), code: spec.code, title: spec.title, status: 'walkin',
+    type: typeOf(spec.type), catType: spec.type, level: spec.level,
+    start: spec.start, end: spec.end, venue: 'WYNN', room, address: VENUES.WYNN.address,
+    desc: spec.desc + speakerLine, speakers, portalStatus: spec.portalStatus,
+    source: PORTAL, tags: spec.tags, reminder,
+  };
+  if (spec.notes0) ev.notes0 = spec.notes0;
+  if (spec.role) ev.role = spec.role;
+  events.push(ev);
+}
+const FRI_ALT = ['Favorited', 'Alternate'];
+const FRI_MAIN = ['Favorited', 'Walk-in target'];
+fromFriFav({
+  code: 'IND345', title: 'Human+AI Collaboration: How Amazon Deploys Autonomous Operations on AWS',
+  type: 'Breakout session', level: '300 – Advanced', start: '2026-12-04T08:30', end: '2026-12-04T09:30',
+  room: 'Level 1 | Encore Ballroom 5', portalStatus: 'Walk up only',
+  desc: 'How Amazon runs humanoids, AMRs and humans as a unified fulfillment workforce, from a Nova-based verification pipeline to fleet orchestration with a serverless Lambda backend and edge deployment.',
+  speakers: ['Chris Keane', 'Elad Dwek', 'Joseph Rosing', 'Romi Patel'],
+  tags: FRI_MAIN,
+  notes0: 'Favorited Friday walk-up; main pick for the early slot. Same building as DAT438-R1 (starts 10:30 AM); the 60-min gap meets the 45-min same-property rule. INV508-R1 overlaps the last 30 min and is an alternative.',
+});
+fromFriFav({
+  code: 'INV508-R1', title: 'How neurosymbolic AI formalizes natural language into verifiable logic',
+  type: 'Chalk talk (Repeat)', level: '500 – Distinguished', start: '2026-12-04T09:00', end: '2026-12-04T10:00',
+  room: 'Level 1 | Debussy 1', portalStatus: 'Full',
+  desc: 'Shows how neurosymbolic AI lets experts formalize ambiguous natural-language rules into verifiable mathematical logic, usable as agent guardrails and compliance checks.',
+  speakers: ['Dimitra Giannakopoulou', 'Aman Goel'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; portal status Full as of ' + FRI_ASOF + '. Walk-up attempt. Overlaps the last 30 min of main pick IND345 (8:30–9:30 AM, same building). Alternative in the Fri morning group.',
+});
+fromFriFav({
+  code: 'BIZ322-R1', title: 'Build End-to-End Testing & Self-Healing Framework for Agentic AI',
+  type: 'Workshop (Repeat, Laptop required)', level: '300 – Advanced', start: '2026-12-04T08:00', end: '2026-12-04T10:00',
+  room: 'Level 1 | Encore Ballroom 1', portalStatus: 'Full',
+  desc: 'Hands-on framework for testing agentic self-service journeys on Amazon Connect Customer, with layered tests, dashboards and automated threshold-based remediation.',
+  speakers: ['Abilashkumar P C', 'Pallavi Bhat'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full. 8:00–10:00 AM workshop overlapping main pick IND345. Alternative in the Fri morning group.',
+});
+fromFriFav({
+  code: 'AIM3314-R2', title: 'Hands-on with AWS Greenlight: Build and deploy rules for your agents',
+  type: 'Workshop (Repeat, New launch, Laptop required)', level: '300 – Advanced', start: '2026-12-04T08:00', end: '2026-12-04T10:00',
+  room: 'Convention Promenade | Latour 2', portalStatus: 'Full',
+  desc: 'Put two guards on an AgentCore agent that broke its rules: Automated Reasoning policies via Kiro and AWS Greenlight policies enforced at the agent gateway.',
+  speakers: ['Nafi Diallo', 'Chase Horner'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full New launch workshop 8:00–10:00 AM, overlapping main pick IND345. Alternative in the Fri morning group. Repeat of AIM3314-R3 at 10:30 AM.',
+});
+fromFriFav({
+  code: 'DAT438-R1', title: 'Build agentic payment investigators on Aurora PostgreSQL & AgentCore',
+  type: 'Workshop (Repeat, Laptop required)', level: '400 – Expert', start: '2026-12-04T10:30', end: '2026-12-04T12:30',
+  room: 'Upper Convention Promenade | Cristal 3', portalStatus: 'Reserve a seat',
+  desc: 'Build two production-grade payment agents on Amazon Aurora PostgreSQL: a dispute investigator and a ledger reconciliation agent. Covers SERIALIZABLE state machines, hybrid pgvector retrieval, human-in-the-loop routing and AgentCore observability.',
+  speakers: ['Aditya Samant', 'Vlad Vlasceanu'],
+  tags: FRI_MAIN,
+  notes0: 'Favorited Friday workshop; reservable but not reserved. Main pick for the late-morning slot; runs until Friday sessions end at 12:30 PM. AIM362-R1 (10:00–11:00 AM, also reservable, not reserved) overlaps the first 30 min and is an alternative.',
+});
+fromFriFav({
+  code: 'AIM362-R1', title: 'Which customization compute? A decision approach for model fine-tuning',
+  type: 'Chalk talk (Repeat)', level: '300 – Advanced', start: '2026-12-04T10:00', end: '2026-12-04T11:00',
+  room: 'Convention Promenade | Latour 5', portalStatus: 'Reserve a seat',
+  desc: 'Decision framework for when to fine-tune and which technique and compute to use (SageMaker AI serverless customization, training jobs, HyperPod), with an SFT demo.',
+  speakers: ['Jaewon Choi'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; reservable (Reserve a seat) but not reserved. Overlaps the first 30 min of main pick DAT438-R1. The gap from IND345 (ends 9:30 AM) is 30 min, under the 45-min same-property rule, so it is Tight as a follow-on. Alternative in the Fri late-morning group.',
+});
+fromFriFav({
+  code: 'IND347-R1', title: 'Build a governed semantic layer with Amazon Bedrock AgentCore and MCP',
+  type: "Builders' session (Repeat, Laptop required)", level: '300 – Advanced', start: '2026-12-04T10:00', end: '2026-12-04T11:00',
+  room: "Upper Convention Promenade | Cristal 2 | Content Hub | Builders' Session 1", portalStatus: 'Full',
+  desc: 'Build a governed semantic layer (accuracy, consistency, explainability) for financial services and connect AgentCore agents to it via MCP for natural-language access to financial metrics with full auditability.',
+  speakers: ['Itziar Molina Fernandez', 'Andrea Perez Isla', 'Paula Iglesias Ahualli', 'Ignacio Fernandez Gonzalez', 'Angel Emmanuel Hernandez Cebrian'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full. 10:00–11:00 AM builders\' session overlapping AIM362-R1 and the start of DAT438-R1. Alternative in the Fri late-morning group.',
+});
+fromFriFav({
+  code: 'SVS403-R1', title: 'Building stateful AI workflows with Serverless orchestration',
+  type: "Builders' session (Repeat, Laptop required)", level: '400 – Expert', start: '2026-12-04T10:30', end: '2026-12-04T11:30',
+  room: "Upper Convention Promenade | Cristal 2 | Content Hub | Builders' Session 2", portalStatus: 'Full',
+  desc: 'Build a stateful AI workflow that checkpoints progress, recovers from failures and pauses for external callbacks, then deploy a working agent pipeline with AWS experts.',
+  speakers: ['Leandro Cavalcante Damascena', 'Mark Curtis', 'Anushree Umesh', 'Surya D', 'Hanish Garg'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full. 10:30–11:30 AM builders\' session overlapping main pick DAT438-R1. Alternative in the Fri late-morning group.',
+});
+fromFriFav({
+  code: 'STG307-R1', title: 'Deploy AI agents on containers with Amazon S3 Files and S3 Vectors',
+  type: 'Workshop (Repeat, Laptop required)', level: '300 – Advanced', start: '2026-12-04T10:30', end: '2026-12-04T12:30',
+  room: 'Upper Convention Promenade | Cristal 1', portalStatus: 'Full',
+  desc: 'Build a multi-agent architecture on Amazon EKS using S3 Files as shared workspace and S3 Vectors as semantic memory. Deploy a self-managed orchestrator that spawns agents and routes tasks via file system events.',
+  speakers: ['Kiran Chukkala', 'Samyak Kathane'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full. 10:30 AM–12:30 PM workshop in the same window as main pick DAT438-R1. Alternative in the Fri late-morning group.',
+});
+fromFriFav({
+  code: 'COP404', title: 'Go headless: managed harness to custom DevOps orchestration',
+  type: 'Code talk', level: '400 – Expert', start: '2026-12-04T10:30', end: '2026-12-04T11:30',
+  room: 'Convention Promenade | Margaux 1', portalStatus: 'Full',
+  desc: 'Builds one on-call responder three ways: AgentCore harness, AgentCore Runtime, and AWS DevOps Agent, then composes DevOps Agent headless over remote MCP and A2A in a custom orchestrator.',
+  speakers: ['Priyatam Mudivarti', 'Simon Guo'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full. 10:30–11:30 AM code talk overlapping main pick DAT438-R1. Alternative in the Fri late-morning group.',
+});
+fromFriFav({
+  code: 'AIM3314-R3', title: 'Hands-on with AWS Greenlight: Build and deploy rules for your agents',
+  type: 'Workshop (Repeat, New launch, Laptop required)', level: '300 – Advanced', start: '2026-12-04T10:30', end: '2026-12-04T12:30',
+  room: 'Convention Promenade | Latour 2', portalStatus: 'Full',
+  desc: 'Put two guards on an AgentCore agent that broke its rules: Automated Reasoning policies via Kiro and AWS Greenlight policies enforced at the agent gateway.',
+  speakers: ['Nafi Diallo', 'Chase Horner'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full New launch workshop 10:30 AM–12:30 PM, same window as main pick DAT438-R1. Alternative in the Fri late-morning group. Repeat of AIM3314-R2 at 8:00 AM.',
+});
+fromFriFav({
+  code: 'SVS401-R1', title: 'Orchestrating agentic applications with Lambda durable functions',
+  type: 'Workshop (Repeat, Laptop required)', level: '400 – Expert', start: '2026-12-04T10:30', end: '2026-12-04T12:30',
+  room: 'Convention Promenade | Margaux 2', portalStatus: 'Full',
+  desc: 'Build agentic orchestration with AWS Lambda durable functions and MCP tools, with checkpointing, automatic recovery and human-in-the-loop approval.',
+  speakers: ['Abbi Gorelik', 'Rohan Mehta'],
+  tags: FRI_ALT, role: 'alternative',
+  notes0: 'Favorited; Full. 10:30 AM–12:30 PM workshop in the same window as main pick DAT438-R1. Alternative in the Fri late-morning group.',
+});
+
 // ---------- 3) WISHLIST (favourited, not reserved): only items that fit free time ----------
 // Kept: IND329-R (Thu 8:30–10:30 AM, Wynn) — same building as SEC343 (Thu 12 PM, Wynn), 90-min gap vs 45 needed; Thu keynote is skipped.
 fromCat('IND329-R', 'wishlist', { tags: ['Favourite', 'Fits free time'],
@@ -223,6 +364,10 @@ export const GROUPS = {
     note: 'Building Together Reception (6–8 PM; venue unverified: Madame Tussauds (Venetian) vs Tableau (Wynn)) overlaps the start of re:Play (6:30–10:30 PM). re:Play shuttles run 6:15–11 PM, so the reception first, then re:Play, is possible.' },
   'g-wed-eve': { label: 'Wed evening', primary: 'amped', anchor: 'amped', members: ['p-fireworks-afterparty', 'p-cloudflare-after-dark'],
     note: 'AMPED (7:00–10:30 PM, AREA15) is the reserved, locked commitment for this block and is not a member of this swap group; the app never offers swaps that replace it. The Afterparty (Fireworks and Vercel, 7:30–11:30 PM at Allē Lounge on 66) is the top alternative if you change your mind on the day. Cloudflare After Dark (7:00–10:30 PM at Brooklyn Bowl) is registered but ranked below The Afterparty, because Abraham says he likely will not go.' },
+  'g-fri-am': { label: 'Fri morning', primary: 'ind345', members: ['ind345', 'inv508-r1', 'biz322-r1', 'aim3314-r2'],
+    note: 'All at Wynn/Encore. IND345 is the main pick: walk-up breakout 8:30–9:30 AM, Encore Ballroom 5. INV508-R1 (Full; walk-up attempt) is a 500-level chalk talk 9:00–10:00 AM in Debussy 1; it overlaps the last 30 min of IND345, so it is an alternative rather than a second main. BIZ322-R1 and AIM3314-R2 are Full 8:00–10:00 AM workshops in the same building (Encore Ballroom 1 and Latour 2).' },
+  'g-fri-mid': { label: 'Fri late morning', primary: 'dat438-r1', members: ['dat438-r1', 'aim362-r1', 'ind347-r1', 'svs403-r1', 'stg307-r1', 'cop404', 'aim3314-r3', 'svs401-r1'],
+    note: 'All at Wynn/Encore. DAT438-R1 is the main pick: reservable (not reserved) 400-level workshop 10:30 AM–12:30 PM in Cristal 3, running to the end of Friday sessions. AIM362-R1 is reservable (not reserved) 10:00–11:00 AM in Latour 5 but overlaps DAT438-R1 by 30 min; the gap from IND345 (ends 9:30 AM) is 30 min, under the 45-min same-property rule, so it is Tight as a follow-on and stays an alternative. IND347-R1 (Full, 10:00–11:00, Cristal 2), SVS403-R1 (Full, 10:30–11:30, Cristal 2), COP404 (Full, 10:30–11:30, Margaux 1), STG307-R1, AIM3314-R3, and SVS401-R1 (all Full 10:30 AM–12:30 PM workshops) are alternatives in the same window. Same-building gap from IND345 (ends 9:30 AM) to DAT438-R1 (starts 10:30 AM) is 60 min, which meets the 45-min same-property rule.' },
 };
 
 

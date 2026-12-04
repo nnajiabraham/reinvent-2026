@@ -127,6 +127,21 @@ ok(opn304 && opn304.status === 'reserved' && opn304.venue === 'WYNN' && /Brahms 
 const ergo = E.find(e => e.id === 'aim2227');
 ok(ergo && ergo.code === 'AIM2227' && ergo.status === 'walkin' && ergo.role !== 'alternative' && ergo.catType === 'Breakout session' && ergo.venue === 'MGM' && ergo.start === '2026-12-02T12:00' && ergo.end === '2026-12-02T13:00', 'AIM2227 walk-up New launch on the main calendar');
 ok(ergo && /Per Brooke Jamieson\'s post/.test(ergo.notes0) && /Sam Palani/.test(ergo.desc) && /no clash/.test(ergo.notes0), 'AIM2227 notes distinguish catalog speakers from Brooke Jamieson\'s post');
+const FRI_FAV = ['IND345','INV508-R1','BIZ322-R1','AIM3314-R2','DAT438-R1','AIM362-R1','IND347-R1','SVS403-R1','STG307-R1','COP404','AIM3314-R3','SVS401-R1'];
+for (const c of FRI_FAV) {
+  const e = E.find(x => x.code === c);
+  ok(e && e.status === 'walkin' && e.venue === 'WYNN' && e.start.startsWith('2026-12-04T') && (e.tags || []).includes('Favorited') && e.status !== 'reserved' && !/\breserved\b/i.test(e.statusLabel || ''), c + ' favorited Friday walk-in at Wynn, not reserved');
+}
+ok(E.filter(e => FRI_FAV.includes(e.code)).length === 12, 'exactly 12 Friday favorited sessions, no duplicates');
+const ind345 = E.find(e => e.code === 'IND345');
+ok(ind345 && ind345.role !== 'alternative' && ind345.catType === 'Breakout session' && ind345.level === '300 – Advanced' && ind345.start === '2026-12-04T08:30' && ind345.end === '2026-12-04T09:30' && /Encore Ballroom 5/.test(ind345.room || '') && ind345.portalStatus === 'Walk up only' && /Chris Keane/.test(ind345.desc) && /Walk-up only/.test(ind345.reminder || ''), 'IND345 main walk-up 8:30–9:30 at Encore Ballroom 5');
+const dat438 = E.find(e => e.code === 'DAT438-R1');
+ok(dat438 && dat438.role !== 'alternative' && /Workshop/.test(dat438.catType) && dat438.level === '400 – Expert' && dat438.start === '2026-12-04T10:30' && dat438.end === '2026-12-04T12:30' && /Cristal 3/.test(dat438.room || '') && dat438.portalStatus === 'Reserve a seat' && /Aditya Samant/.test(dat438.desc) && /Not reserved/.test(dat438.reminder || ''), 'DAT438-R1 main reservable (not reserved) 10:30–12:30 at Cristal 3');
+const inv508 = E.find(e => e.code === 'INV508-R1');
+ok(inv508 && inv508.role === 'alternative' && /Chalk talk/.test(inv508.catType) && inv508.level === '500 – Distinguished' && inv508.start === '2026-12-04T09:00' && inv508.end === '2026-12-04T10:00' && /Debussy 1/.test(inv508.room || '') && inv508.portalStatus === 'Full' && /Walk-up attempt/.test(inv508.notes0 || '') && /Dimitra Giannakopoulou/.test(inv508.desc), 'INV508-R1 Full walk-up-attempt alternative 9:00–10:00 at Debussy 1');
+const aim362 = E.find(e => e.code === 'AIM362-R1');
+ok(aim362 && aim362.role === 'alternative' && /Chalk talk/.test(aim362.catType) && aim362.start === '2026-12-04T10:00' && aim362.end === '2026-12-04T11:00' && /Latour 5/.test(aim362.room || '') && aim362.portalStatus === 'Reserve a seat' && /Not reserved/.test(aim362.reminder || '') && /Jaewon Choi/.test(aim362.desc), 'AIM362-R1 reservable (not reserved) alternative 10:00–11:00 at Latour 5');
+ok(E.find(e => e.id === 'i-bfast-Fri')?.status === 'info' && E.find(e => e.id === 'i-fri-end')?.status === 'info', 'existing Friday info items kept');
 const GRP = JSON.parse(html.match(/window\.__GROUPS__=(.*?);window\.__PARTIES__/s)[1]);
 const PT = JSON.parse(html.match(/window\.__PARTIES__=(.*?);window\.__BUILT__/s)[1]);
 ok(GRP['g-tue-eve'].primary === 'act055-s' && GRP['g-tue-eve'].members.includes('act001'), 'Tue group: NVIDIA main, Trivia alternative');
@@ -134,6 +149,8 @@ ok(GRP['g-tue-eve'].members[1] === 'p-fireworks-tempura', 'Tue group: Tokens & T
 ok(GRP['g-wed-eve'] && GRP['g-wed-eve'].anchor === 'amped' && GRP['g-wed-eve'].members.join() === 'p-fireworks-afterparty,p-cloudflare-after-dark' && !GRP['g-wed-eve'].members.includes('amped'), 'Wed evening: Afterparty is the top alternative, Cloudflare After Dark is lowest; AMPED is the anchor, not a member');
 ok(GRP['g-wed-pm'].primary === 'aim416-r1' && GRP['g-wed-pm'].members.includes('aws010'), 'Wed group: AIM416-R1 ⇄ Expo Happy Hour');
 ok(GRP['g-mon-am'].members.join() === 'aim401-r,dat416-r' && GRP['g-thu-pm'].members.includes('opn307-r1') && GRP['g-thu-pm'].members.includes('p-redis-arena') && GRP['g-thu-eve'].members.includes('act017') && GRP['g-mon-eve'].members.includes('p-housekube'), 'Mon/Thu groups seeded');
+ok(GRP['g-fri-am'] && GRP['g-fri-am'].primary === 'ind345' && GRP['g-fri-am'].members.join() === 'ind345,inv508-r1,biz322-r1,aim3314-r2', 'Fri morning group: IND345 main, INV508-R1/BIZ322-R1/AIM3314-R2 alternatives');
+ok(GRP['g-fri-mid'] && GRP['g-fri-mid'].primary === 'dat438-r1' && GRP['g-fri-mid'].members[0] === 'dat438-r1' && GRP['g-fri-mid'].members.includes('aim362-r1') && GRP['g-fri-mid'].members.length === 8, 'Fri late-morning group: DAT438-R1 main, AIM362-R1 and six other alternatives');
 ok(!Object.values(GRP).some(g => g.members.includes('amped')), 'AMPED in no swap group');
 ok(E.find(e => e.id === 'amped').lock === true, 'AMPED locked');
 ok(E.every(e => Array.isArray(e.alternatives) && 'altGroup' in e), 'every event has alternatives[] + altGroup');
@@ -352,6 +369,19 @@ for (const file of ['reinvent-2026-all.ics', 'reinvent-2026-with-alternatives.ic
   ok(!/\[Work invite\]/.test(aim), 'AIM401-R is not tagged as a work invite in ' + file);
   const opn = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-opn304-r1@'));
   ok(!!opn && opn.includes('DTSTART;TZID=America/Los_Angeles:20261203T150000') && opn.includes('DTEND;TZID=America/Los_Angeles:20261203T170000') && !/\[walk-in\]/.test(opn) && /SUMMARY:.*OPN304-R1/.test(opn), 'OPN304-R1 reserved in ' + file);
+  const ind = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-ind345@'));
+  const dat = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-dat438-r1@'));
+  if (file === 'reinvent-2026-all.ics') {
+    ok(!!ind && ind.includes('DTSTART;TZID=America/Los_Angeles:20261204T083000') && ind.includes('DTEND;TZID=America/Los_Angeles:20261204T093000') && /\[walk-in\]/.test(ind) && !/\[alternative\]/.test(ind), 'IND345 walk-in on main ICS');
+    ok(!!dat && dat.includes('DTSTART;TZID=America/Los_Angeles:20261204T103000') && dat.includes('DTEND;TZID=America/Los_Angeles:20261204T123000') && /\[walk-in\]/.test(dat) && !/\[alternative\]/.test(dat), 'DAT438-R1 walk-in on main ICS');
+    ok(!ics.includes('UID:reinvent2026-inv508-r1@') && !ics.includes('UID:reinvent2026-aim362-r1@') && !ics.includes('UID:reinvent2026-biz322-r1@'), 'Friday alternatives are not in all.ics');
+  } else {
+    ok(!!ind && /\[walk-in\]/.test(ind) && !/\[alternative\]/.test(ind), 'IND345 remains main in alternatives ICS');
+    const inv = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-inv508-r1@'));
+    const aim = ics.split('BEGIN:VEVENT').find(x => x.includes('UID:reinvent2026-aim362-r1@'));
+    ok(!!inv && /\[alternative\]/.test(inv) && inv.includes('DTSTART;TZID=America/Los_Angeles:20261204T090000'), 'INV508-R1 is an alternative in alternatives ICS');
+    ok(!!aim && /\[alternative\]/.test(aim) && aim.includes('DTSTART;TZID=America/Los_Angeles:20261204T100000'), 'AIM362-R1 is an alternative in alternatives ICS');
+  }
 }
 
 ok(dinner.workInvite === true && dinner.workLabel === 'Work event / invite' && dinner.tags.includes('Work event / invite'), 'OpsGuru dinner has workInvite flag and visible tag');

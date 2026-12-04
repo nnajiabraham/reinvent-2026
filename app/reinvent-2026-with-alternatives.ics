@@ -630,6 +630,416 @@ TRANSP:TRANSPARENT
 COLOR:banana
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent2026-ind345@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T083000
+DTEND;TZID=America/Los_Angeles:20261204T093000
+SUMMARY:IND345 · Human+AI Collaboration: How Amazon Deploys Autonomous Ope
+ rations on AWS [walk-in]
+LOCATION:Wynn/Encore\, Level 1\, Encore Ballroom 5\, 3131 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: IND345 · Breakout session · 300
+  – Advanced\nRoom: Level 1\, Encore Ballroom 5\nWalk-up only\; no reserv
+ ation available. Arrive early for a seat. Portal status as of Dec 4\, 6:36
+  AM PT: Walk up only.\nAlternatives: INV508-R1 How neurosymbolic AI formal
+ izes natural language into verifiable logic (12-04 9 AM)\; BIZ322-R1 Build
+  End-to-End Testing & Self-Healing Framework for Agentic AI (12-04 8 AM)\;
+  AIM3314-R2 Hands-on with AWS Greenlight: Build and deploy rules for your 
+ agents (12-04 8 AM)\nNote: Favorited Friday walk-up\; main pick for the ea
+ rly slot. Same building as DAT438-R1 (starts 10:30 AM)\; the 60-min gap me
+ ets the 45-min same-property rule. INV508-R1 overlaps the last 30 min and 
+ is an alternative.\n\nHow Amazon runs humanoids\, AMRs and humans as a uni
+ fied fulfillment workforce\, from a Nova-based verification pipeline to fl
+ eet orchestration with a serverless Lambda backend and edge deployment. Sp
+ eakers: Chris Keane\, Elad Dwek\, Joseph Rosing\, Romi Patel.\n\nAddress: 
+ 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/
+ maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%
+ 2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://registration.awsevents.c
+ om/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IND345 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IND345 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-inv508-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T090000
+DTEND;TZID=America/Los_Angeles:20261204T100000
+SUMMARY:INV508-R1 · How neurosymbolic AI formalizes natural language into 
+ verifiable logic [alternative]
+LOCATION:Wynn/Encore\, Level 1\, Debussy 1\, 3131 S Las Vegas Blvd\, Las Ve
+ gas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: INV508-R1 · Chalk talk (Repeat) 
+ · 500 – Distinguished\nRoom: Level 1\, Debussy 1\nReserved seating is F
+ ULL. Try the walk-up line: arrive 30–60 min early. Check the portal for 
+ openings. Portal status as of Dec 4\, 6:36 AM PT: Full.\nAlternative to: I
+ ND345 Human+AI Collaboration: How Amazon Deploys Autonomous Operations on 
+ AWS (Fri morning)\nNote: Favorited\; portal status Full as of Dec 4\, 6:36
+  AM PT. Walk-up attempt. Overlaps the last 30 min of main pick IND345 (8:3
+ 0–9:30 AM\, same building). Alternative in the Fri morning group.\n\nSho
+ ws how neurosymbolic AI lets experts formalize ambiguous natural-language 
+ rules into verifiable mathematical logic\, usable as agent guardrails and 
+ compliance checks. Speakers: Dimitra Giannakopoulou\, Aman Goel.\n\nAddres
+ s: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.c
+ om/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Bl
+ vd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://registration.awsevent
+ s.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-biz322-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T080000
+DTEND;TZID=America/Los_Angeles:20261204T100000
+SUMMARY:BIZ322-R1 · Build End-to-End Testing & Self-Healing Framework for 
+ Agentic AI [alternative]
+LOCATION:Wynn/Encore\, Level 1\, Encore Ballroom 1\, 3131 S Las Vegas Blvd\
+ , Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: BIZ322-R1 · Workshop (Repeat\, L
+ aptop required) · 300 – Advanced\nRoom: Level 1\, Encore Ballroom 1\nRe
+ served seating is FULL. Try the walk-up line: arrive 30–60 min early. Ch
+ eck the portal for openings. Portal status as of Dec 4\, 6:36 AM PT: Full.
+ \nAlternative to: IND345 Human+AI Collaboration: How Amazon Deploys Autono
+ mous Operations on AWS (Fri morning)\nNote: Favorited\; Full. 8:00–10:00
+  AM workshop overlapping main pick IND345. Alternative in the Fri morning 
+ group.\n\nHands-on framework for testing agentic self-service journeys on 
+ Amazon Connect Customer\, with layered tests\, dashboards and automated th
+ reshold-based remediation. Speakers: Abilashkumar P C\, Pallavi Bhat.\n\nA
+ ddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.goo
+ gle.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas
+ %20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://registration.aws
+ events.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aim3314-r2@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T080000
+DTEND;TZID=America/Los_Angeles:20261204T100000
+SUMMARY:AIM3314-R2 · Hands-on with AWS Greenlight: Build and deploy rules 
+ for your agents [alternative]
+LOCATION:Wynn/Encore\, Convention Promenade\, Latour 2\, 3131 S Las Vegas B
+ lvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: AIM3314-R2 · Workshop (Repeat\, 
+ New launch\, Laptop required) · 300 – Advanced\nRoom: Convention Promen
+ ade\, Latour 2\nReserved seating is FULL. Try the walk-up line: arrive 30
+ –60 min early. Check the portal for openings. Portal status as of Dec 4\
+ , 6:36 AM PT: Full.\nAlternative to: IND345 Human+AI Collaboration: How Am
+ azon Deploys Autonomous Operations on AWS (Fri morning)\nNote: Favorited\;
+  Full New launch workshop 8:00–10:00 AM\, overlapping main pick IND345. 
+ Alternative in the Fri morning group. Repeat of AIM3314-R3 at 10:30 AM.\n\
+ nPut two guards on an AgentCore agent that broke its rules: Automated Reas
+ oning policies via Kiro and AWS Greenlight policies enforced at the agent 
+ gateway. Speakers: Nafi Diallo\, Chase Horner.\n\nAddress: 3131 S Las Vega
+ s Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/search/?ap
+ i=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vega
+ s%2C%20NV%2089109\nSource: https://registration.awsevents.com/flow/awseven
+ ts/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-dat438-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T123000
+SUMMARY:DAT438-R1 · Build agentic payment investigators on Aurora PostgreS
+ QL & AgentCore [walk-in]
+LOCATION:Wynn/Encore\, Upper Convention Promenade\, Cristal 3\, 3131 S Las 
+ Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: DAT438-R1 · Workshop (Repeat\, L
+ aptop required) · 400 – Expert\nRoom: Upper Convention Promenade\, Cris
+ tal 3\nReservable in the portal (Reserve a seat as of Dec 4\, 6:36 AM PT).
+  Not reserved\; do not reserve without OK.\nAlternatives: AIM362-R1 Which 
+ customization compute? A decision approach for model fine-tuning (12-04 10
+  AM)\; IND347-R1 Build a governed semantic layer with Amazon Bedrock Agent
+ Core and MCP (12-04 10 AM)\; SVS403-R1 Building stateful AI workflows with
+  Serverless orchestration (12-04 10:30 AM)\; STG307-R1 Deploy AI agents on
+  containers with Amazon S3 Files and S3 Vectors (12-04 10:30 AM)\; COP404 
+ Go headless: managed harness to custom DevOps orchestration (12-04 10:30 A
+ M)\; AIM3314-R3 Hands-on with AWS Greenlight: Build and deploy rules for y
+ our agents (12-04 10:30 AM)\; SVS401-R1 Orchestrating agentic applications
+  with Lambda durable functions (12-04 10:30 AM)\nNote: Favorited Friday wo
+ rkshop\; reservable but not reserved. Main pick for the late-morning slot\
+ ; runs until Friday sessions end at 12:30 PM. AIM362-R1 (10:00–11:00 AM\
+ , also reservable\, not reserved) overlaps the first 30 min and is an alte
+ rnative.\n\nBuild two production-grade payment agents on Amazon Aurora Pos
+ tgreSQL: a dispute investigator and a ledger reconciliation agent. Covers 
+ SERIALIZABLE state machines\, hybrid pgvector retrieval\, human-in-the-loo
+ p routing and AgentCore observability. Speakers: Aditya Samant\, Vlad Vlas
+ ceanu.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: http
+ s://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20
+ Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://regis
+ tration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/event
+ Catalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+COLOR:banana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAT438-R1 in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAT438-R1 in 10 min
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aim362-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T100000
+DTEND;TZID=America/Los_Angeles:20261204T110000
+SUMMARY:AIM362-R1 · Which customization compute? A decision approach for m
+ odel fine-tuning [alternative]
+LOCATION:Wynn/Encore\, Convention Promenade\, Latour 5\, 3131 S Las Vegas B
+ lvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: AIM362-R1 · Chalk talk (Repeat) 
+ · 300 – Advanced\nRoom: Convention Promenade\, Latour 5\nReservable in 
+ the portal (Reserve a seat as of Dec 4\, 6:36 AM PT). Not reserved\; do no
+ t reserve without OK.\nAlternative to: DAT438-R1 Build agentic payment inv
+ estigators on Aurora PostgreSQL & AgentCore (Fri late morning)\nNote: Favo
+ rited\; reservable (Reserve a seat) but not reserved. Overlaps the first 3
+ 0 min of main pick DAT438-R1. The gap from IND345 (ends 9:30 AM) is 30 min
+ \, under the 45-min same-property rule\, so it is Tight as a follow-on. Al
+ ternative in the Fri late-morning group.\n\nDecision framework for when to
+  fine-tune and which technique and compute to use (SageMaker AI serverless
+  customization\, training jobs\, HyperPod)\, with an SFT demo. Speakers: J
+ aewon Choi.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap:
+  https://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%2
+ 0S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://
+ registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/
+ eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-ind347-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T100000
+DTEND;TZID=America/Los_Angeles:20261204T110000
+SUMMARY:IND347-R1 · Build a governed semantic layer with Amazon Bedrock Ag
+ entCore and MCP [alternative]
+LOCATION:Wynn/Encore\, Upper Convention Promenade\, Cristal 2\, Content Hub
+ \, Builders' Session 1\, 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: IND347-R1 · Builders' session (R
+ epeat\, Laptop required) · 300 – Advanced\nRoom: Upper Convention Prome
+ nade\, Cristal 2\, Content Hub\, Builders' Session 1\nReserved seating is 
+ FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for
+  openings. Portal status as of Dec 4\, 6:36 AM PT: Full.\nAlternative to: 
+ DAT438-R1 Build agentic payment investigators on Aurora PostgreSQL & Agent
+ Core (Fri late morning)\nNote: Favorited\; Full. 10:00–11:00 AM builders
+ ' session overlapping AIM362-R1 and the start of DAT438-R1. Alternative in
+  the Fri late-morning group.\n\nBuild a governed semantic layer (accuracy\
+ , consistency\, explainability) for financial services and connect AgentCo
+ re agents to it via MCP for natural-language access to financial metrics w
+ ith full auditability. Speakers: Itziar Molina Fernandez\, Andrea Perez Is
+ la\, Paula Iglesias Ahualli\, Ignacio Fernandez Gonzalez\, Angel Emmanuel 
+ Hernandez Cebrian.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9\nMap: https://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%2
+ 03131%20S%20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: h
+ ttps://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalo
+ g/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-svs403-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T113000
+SUMMARY:SVS403-R1 · Building stateful AI workflows with Serverless orchest
+ ration [alternative]
+LOCATION:Wynn/Encore\, Upper Convention Promenade\, Cristal 2\, Content Hub
+ \, Builders' Session 2\, 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: SVS403-R1 · Builders' session (R
+ epeat\, Laptop required) · 400 – Expert\nRoom: Upper Convention Promena
+ de\, Cristal 2\, Content Hub\, Builders' Session 2\nReserved seating is FU
+ LL. Try the walk-up line: arrive 30–60 min early. Check the portal for o
+ penings. Portal status as of Dec 4\, 6:36 AM PT: Full.\nAlternative to: DA
+ T438-R1 Build agentic payment investigators on Aurora PostgreSQL & AgentCo
+ re (Fri late morning)\nNote: Favorited\; Full. 10:30–11:30 AM builders' 
+ session overlapping main pick DAT438-R1. Alternative in the Fri late-morni
+ ng group.\n\nBuild a stateful AI workflow that checkpoints progress\, reco
+ vers from failures and pauses for external callbacks\, then deploy a worki
+ ng agent pipeline with AWS experts. Speakers: Leandro Cavalcante Damascena
+ \, Mark Curtis\, Anushree Umesh\, Surya D\, Hanish Garg.\n\nAddress: 3131 
+ S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.com/maps/
+ search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20Blvd%2C%20
+ Las%20Vegas%2C%20NV%2089109\nSource: https://registration.awsevents.com/fl
+ ow/awsevents/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-stg307-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T123000
+SUMMARY:STG307-R1 · Deploy AI agents on containers with Amazon S3 Files an
+ d S3 Vectors [alternative]
+LOCATION:Wynn/Encore\, Upper Convention Promenade\, Cristal 1\, 3131 S Las 
+ Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: STG307-R1 · Workshop (Repeat\, L
+ aptop required) · 300 – Advanced\nRoom: Upper Convention Promenade\, Cr
+ istal 1\nReserved seating is FULL. Try the walk-up line: arrive 30–60 mi
+ n early. Check the portal for openings. Portal status as of Dec 4\, 6:36 A
+ M PT: Full.\nAlternative to: DAT438-R1 Build agentic payment investigators
+  on Aurora PostgreSQL & AgentCore (Fri late morning)\nNote: Favorited\; Fu
+ ll. 10:30 AM–12:30 PM workshop in the same window as main pick DAT438-R1
+ . Alternative in the Fri late-morning group.\n\nBuild a multi-agent archit
+ ecture on Amazon EKS using S3 Files as shared workspace and S3 Vectors as 
+ semantic memory. Deploy a self-managed orchestrator that spawns agents and
+  routes tasks via file system events. Speakers: Kiran Chukkala\, Samyak Ka
+ thane.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: http
+ s://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20
+ Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://regis
+ tration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/event
+ Catalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-cop404@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T113000
+SUMMARY:COP404 · Go headless: managed harness to custom DevOps orchestrati
+ on [alternative]
+LOCATION:Wynn/Encore\, Convention Promenade\, Margaux 1\, 3131 S Las Vegas 
+ Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: COP404 · Code talk · 400 – Ex
+ pert\nRoom: Convention Promenade\, Margaux 1\nReserved seating is FULL. Tr
+ y the walk-up line: arrive 30–60 min early. Check the portal for opening
+ s. Portal status as of Dec 4\, 6:36 AM PT: Full.\nAlternative to: DAT438-R
+ 1 Build agentic payment investigators on Aurora PostgreSQL & AgentCore (Fr
+ i late morning)\nNote: Favorited\; Full. 10:30–11:30 AM code talk overla
+ pping main pick DAT438-R1. Alternative in the Fri late-morning group.\n\nB
+ uilds one on-call responder three ways: AgentCore harness\, AgentCore Runt
+ ime\, and AWS DevOps Agent\, then composes DevOps Agent headless over remo
+ te MCP and A2A in a custom orchestrator. Speakers: Priyatam Mudivarti\, Si
+ mon Guo.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: ht
+ tps://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%
+ 20Las%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://reg
+ istration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eve
+ ntCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Session
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-aim3314-r3@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T123000
+SUMMARY:AIM3314-R3 · Hands-on with AWS Greenlight: Build and deploy rules 
+ for your agents [alternative]
+LOCATION:Wynn/Encore\, Convention Promenade\, Latour 2\, 3131 S Las Vegas B
+ lvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: AIM3314-R3 · Workshop (Repeat\, 
+ New launch\, Laptop required) · 300 – Advanced\nRoom: Convention Promen
+ ade\, Latour 2\nReserved seating is FULL. Try the walk-up line: arrive 30
+ –60 min early. Check the portal for openings. Portal status as of Dec 4\
+ , 6:36 AM PT: Full.\nAlternative to: DAT438-R1 Build agentic payment inves
+ tigators on Aurora PostgreSQL & AgentCore (Fri late morning)\nNote: Favori
+ ted\; Full New launch workshop 10:30 AM–12:30 PM\, same window as main p
+ ick DAT438-R1. Alternative in the Fri late-morning group. Repeat of AIM331
+ 4-R2 at 8:00 AM.\n\nPut two guards on an AgentCore agent that broke its ru
+ les: Automated Reasoning policies via Kiro and AWS Greenlight policies enf
+ orced at the agent gateway. Speakers: Nafi Diallo\, Chase Horner.\n\nAddre
+ ss: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https://www.google.
+ com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20Las%20Vegas%20B
+ lvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://registration.awseven
+ ts.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent2026-svs401-r1@abraham-trip.local
+DTSTAMP:20261102T180000Z
+DTSTART;TZID=America/Los_Angeles:20261204T103000
+DTEND;TZID=America/Los_Angeles:20261204T123000
+SUMMARY:SVS401-R1 · Orchestrating agentic applications with Lambda durable
+  functions [alternative]
+LOCATION:Wynn/Encore\, Convention Promenade\, Margaux 2\, 3131 S Las Vegas 
+ Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Status: Walk-in target\nCode: SVS401-R1 · Workshop (Repeat\, L
+ aptop required) · 400 – Expert\nRoom: Convention Promenade\, Margaux 2\
+ nReserved seating is FULL. Try the walk-up line: arrive 30–60 min early.
+  Check the portal for openings. Portal status as of Dec 4\, 6:36 AM PT: Fu
+ ll.\nAlternative to: DAT438-R1 Build agentic payment investigators on Auro
+ ra PostgreSQL & AgentCore (Fri late morning)\nNote: Favorited\; Full. 10:3
+ 0 AM–12:30 PM workshop in the same window as main pick DAT438-R1. Altern
+ ative in the Fri late-morning group.\n\nBuild agentic orchestration with A
+ WS Lambda durable functions and MCP tools\, with checkpointing\, automatic
+  recovery and human-in-the-loop approval. Speakers: Abbi Gorelik\, Rohan M
+ ehta.\n\nAddress: 3131 S Las Vegas Blvd\, Las Vegas\, NV 89109\nMap: https
+ ://www.google.com/maps/search/?api=1&query=Wynn%2FEncore%2C%203131%20S%20L
+ as%20Vegas%20Blvd%2C%20Las%20Vegas%2C%20NV%2089109\nSource: https://regist
+ ration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventC
+ atalog
+URL:https://registration.awsevents.com/flow/awsevents/reinvent2026/event-ca
+ talog/page/eventCatalog
+CATEGORIES:re:Invent 2026,Walk-in target,Workshop
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+COLOR:banana
+END:VEVENT
+BEGIN:VEVENT
 UID:reinvent2026-ind329-r@abraham-trip.local
 DTSTAMP:20261102T180000Z
 DTSTART;TZID=America/Los_Angeles:20261203T083000

@@ -416,6 +416,487 @@
   ]
  },
  {
+  "id": "ind345",
+  "code": "IND345",
+  "title": "Human+AI Collaboration: How Amazon Deploys Autonomous Operations on AWS",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Breakout session",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T08:30",
+  "end": "2026-12-04T09:30",
+  "venue": "WYNN",
+  "room": "Level 1, Encore Ballroom 5",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "How Amazon runs humanoids, AMRs and humans as a unified fulfillment workforce, from a Nova-based verification pipeline to fleet orchestration with a serverless Lambda backend and edge deployment. Speakers: Chris Keane, Elad Dwek, Joseph Rosing, Romi Patel.",
+  "speakers": [
+   "Chris Keane",
+   "Elad Dwek",
+   "Joseph Rosing",
+   "Romi Patel"
+  ],
+  "portalStatus": "Walk up only",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Walk-in target"
+  ],
+  "reminder": "Walk-up only; no reservation available. Arrive early for a seat. Portal status as of Dec 4, 6:36 AM PT: Walk up only.",
+  "notes0": "Favorited Friday walk-up; main pick for the early slot. Same building as DAT438-R1 (starts 10:30 AM); the 60-min gap meets the 45-min same-property rule. INV508-R1 overlaps the last 30 min and is an alternative.",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-am",
+  "alternatives": [
+   "inv508-r1",
+   "biz322-r1",
+   "aim3314-r2"
+  ]
+ },
+ {
+  "id": "inv508-r1",
+  "code": "INV508-R1",
+  "title": "How neurosymbolic AI formalizes natural language into verifiable logic",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Chalk talk (Repeat)",
+  "level": "500 – Distinguished",
+  "start": "2026-12-04T09:00",
+  "end": "2026-12-04T10:00",
+  "venue": "WYNN",
+  "room": "Level 1, Debussy 1",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Shows how neurosymbolic AI lets experts formalize ambiguous natural-language rules into verifiable mathematical logic, usable as agent guardrails and compliance checks. Speakers: Dimitra Giannakopoulou, Aman Goel.",
+  "speakers": [
+   "Dimitra Giannakopoulou",
+   "Aman Goel"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; portal status Full as of Dec 4, 6:36 AM PT. Walk-up attempt. Overlaps the last 30 min of main pick IND345 (8:30–9:30 AM, same building). Alternative in the Fri morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-am",
+  "alternatives": [
+   "ind345",
+   "biz322-r1",
+   "aim3314-r2"
+  ]
+ },
+ {
+  "id": "biz322-r1",
+  "code": "BIZ322-R1",
+  "title": "Build End-to-End Testing & Self-Healing Framework for Agentic AI",
+  "status": "walkin",
+  "type": "Workshop",
+  "catType": "Workshop (Repeat, Laptop required)",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T08:00",
+  "end": "2026-12-04T10:00",
+  "venue": "WYNN",
+  "room": "Level 1, Encore Ballroom 1",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Hands-on framework for testing agentic self-service journeys on Amazon Connect Customer, with layered tests, dashboards and automated threshold-based remediation. Speakers: Abilashkumar P C, Pallavi Bhat.",
+  "speakers": [
+   "Abilashkumar P C",
+   "Pallavi Bhat"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full. 8:00–10:00 AM workshop overlapping main pick IND345. Alternative in the Fri morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-am",
+  "alternatives": [
+   "ind345",
+   "inv508-r1",
+   "aim3314-r2"
+  ]
+ },
+ {
+  "id": "aim3314-r2",
+  "code": "AIM3314-R2",
+  "title": "Hands-on with AWS Greenlight: Build and deploy rules for your agents",
+  "status": "walkin",
+  "type": "Workshop",
+  "catType": "Workshop (Repeat, New launch, Laptop required)",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T08:00",
+  "end": "2026-12-04T10:00",
+  "venue": "WYNN",
+  "room": "Convention Promenade, Latour 2",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Put two guards on an AgentCore agent that broke its rules: Automated Reasoning policies via Kiro and AWS Greenlight policies enforced at the agent gateway. Speakers: Nafi Diallo, Chase Horner.",
+  "speakers": [
+   "Nafi Diallo",
+   "Chase Horner"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full New launch workshop 8:00–10:00 AM, overlapping main pick IND345. Alternative in the Fri morning group. Repeat of AIM3314-R3 at 10:30 AM.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-am",
+  "alternatives": [
+   "ind345",
+   "inv508-r1",
+   "biz322-r1"
+  ]
+ },
+ {
+  "id": "dat438-r1",
+  "code": "DAT438-R1",
+  "title": "Build agentic payment investigators on Aurora PostgreSQL & AgentCore",
+  "status": "walkin",
+  "type": "Workshop",
+  "catType": "Workshop (Repeat, Laptop required)",
+  "level": "400 – Expert",
+  "start": "2026-12-04T10:30",
+  "end": "2026-12-04T12:30",
+  "venue": "WYNN",
+  "room": "Upper Convention Promenade, Cristal 3",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Build two production-grade payment agents on Amazon Aurora PostgreSQL: a dispute investigator and a ledger reconciliation agent. Covers SERIALIZABLE state machines, hybrid pgvector retrieval, human-in-the-loop routing and AgentCore observability. Speakers: Aditya Samant, Vlad Vlasceanu.",
+  "speakers": [
+   "Aditya Samant",
+   "Vlad Vlasceanu"
+  ],
+  "portalStatus": "Reserve a seat",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Walk-in target"
+  ],
+  "reminder": "Reservable in the portal (Reserve a seat as of Dec 4, 6:36 AM PT). Not reserved; do not reserve without OK.",
+  "notes0": "Favorited Friday workshop; reservable but not reserved. Main pick for the late-morning slot; runs until Friday sessions end at 12:30 PM. AIM362-R1 (10:00–11:00 AM, also reservable, not reserved) overlaps the first 30 min and is an alternative.",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "aim362-r1",
+   "ind347-r1",
+   "svs403-r1",
+   "stg307-r1",
+   "cop404",
+   "aim3314-r3",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "aim362-r1",
+  "code": "AIM362-R1",
+  "title": "Which customization compute? A decision approach for model fine-tuning",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Chalk talk (Repeat)",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T10:00",
+  "end": "2026-12-04T11:00",
+  "venue": "WYNN",
+  "room": "Convention Promenade, Latour 5",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Decision framework for when to fine-tune and which technique and compute to use (SageMaker AI serverless customization, training jobs, HyperPod), with an SFT demo. Speakers: Jaewon Choi.",
+  "speakers": [
+   "Jaewon Choi"
+  ],
+  "portalStatus": "Reserve a seat",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reservable in the portal (Reserve a seat as of Dec 4, 6:36 AM PT). Not reserved; do not reserve without OK.",
+  "notes0": "Favorited; reservable (Reserve a seat) but not reserved. Overlaps the first 30 min of main pick DAT438-R1. The gap from IND345 (ends 9:30 AM) is 30 min, under the 45-min same-property rule, so it is Tight as a follow-on. Alternative in the Fri late-morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "ind347-r1",
+   "svs403-r1",
+   "stg307-r1",
+   "cop404",
+   "aim3314-r3",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "ind347-r1",
+  "code": "IND347-R1",
+  "title": "Build a governed semantic layer with Amazon Bedrock AgentCore and MCP",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Builders' session (Repeat, Laptop required)",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T10:00",
+  "end": "2026-12-04T11:00",
+  "venue": "WYNN",
+  "room": "Upper Convention Promenade, Cristal 2, Content Hub, Builders' Session 1",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Build a governed semantic layer (accuracy, consistency, explainability) for financial services and connect AgentCore agents to it via MCP for natural-language access to financial metrics with full auditability. Speakers: Itziar Molina Fernandez, Andrea Perez Isla, Paula Iglesias Ahualli, Ignacio Fernandez Gonzalez, Angel Emmanuel Hernandez Cebrian.",
+  "speakers": [
+   "Itziar Molina Fernandez",
+   "Andrea Perez Isla",
+   "Paula Iglesias Ahualli",
+   "Ignacio Fernandez Gonzalez",
+   "Angel Emmanuel Hernandez Cebrian"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full. 10:00–11:00 AM builders' session overlapping AIM362-R1 and the start of DAT438-R1. Alternative in the Fri late-morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "aim362-r1",
+   "svs403-r1",
+   "stg307-r1",
+   "cop404",
+   "aim3314-r3",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "svs403-r1",
+  "code": "SVS403-R1",
+  "title": "Building stateful AI workflows with Serverless orchestration",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Builders' session (Repeat, Laptop required)",
+  "level": "400 – Expert",
+  "start": "2026-12-04T10:30",
+  "end": "2026-12-04T11:30",
+  "venue": "WYNN",
+  "room": "Upper Convention Promenade, Cristal 2, Content Hub, Builders' Session 2",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Build a stateful AI workflow that checkpoints progress, recovers from failures and pauses for external callbacks, then deploy a working agent pipeline with AWS experts. Speakers: Leandro Cavalcante Damascena, Mark Curtis, Anushree Umesh, Surya D, Hanish Garg.",
+  "speakers": [
+   "Leandro Cavalcante Damascena",
+   "Mark Curtis",
+   "Anushree Umesh",
+   "Surya D",
+   "Hanish Garg"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full. 10:30–11:30 AM builders' session overlapping main pick DAT438-R1. Alternative in the Fri late-morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "aim362-r1",
+   "ind347-r1",
+   "stg307-r1",
+   "cop404",
+   "aim3314-r3",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "stg307-r1",
+  "code": "STG307-R1",
+  "title": "Deploy AI agents on containers with Amazon S3 Files and S3 Vectors",
+  "status": "walkin",
+  "type": "Workshop",
+  "catType": "Workshop (Repeat, Laptop required)",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T10:30",
+  "end": "2026-12-04T12:30",
+  "venue": "WYNN",
+  "room": "Upper Convention Promenade, Cristal 1",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Build a multi-agent architecture on Amazon EKS using S3 Files as shared workspace and S3 Vectors as semantic memory. Deploy a self-managed orchestrator that spawns agents and routes tasks via file system events. Speakers: Kiran Chukkala, Samyak Kathane.",
+  "speakers": [
+   "Kiran Chukkala",
+   "Samyak Kathane"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full. 10:30 AM–12:30 PM workshop in the same window as main pick DAT438-R1. Alternative in the Fri late-morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "aim362-r1",
+   "ind347-r1",
+   "svs403-r1",
+   "cop404",
+   "aim3314-r3",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "cop404",
+  "code": "COP404",
+  "title": "Go headless: managed harness to custom DevOps orchestration",
+  "status": "walkin",
+  "type": "Session",
+  "catType": "Code talk",
+  "level": "400 – Expert",
+  "start": "2026-12-04T10:30",
+  "end": "2026-12-04T11:30",
+  "venue": "WYNN",
+  "room": "Convention Promenade, Margaux 1",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Builds one on-call responder three ways: AgentCore harness, AgentCore Runtime, and AWS DevOps Agent, then composes DevOps Agent headless over remote MCP and A2A in a custom orchestrator. Speakers: Priyatam Mudivarti, Simon Guo.",
+  "speakers": [
+   "Priyatam Mudivarti",
+   "Simon Guo"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full. 10:30–11:30 AM code talk overlapping main pick DAT438-R1. Alternative in the Fri late-morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "aim362-r1",
+   "ind347-r1",
+   "svs403-r1",
+   "stg307-r1",
+   "aim3314-r3",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "aim3314-r3",
+  "code": "AIM3314-R3",
+  "title": "Hands-on with AWS Greenlight: Build and deploy rules for your agents",
+  "status": "walkin",
+  "type": "Workshop",
+  "catType": "Workshop (Repeat, New launch, Laptop required)",
+  "level": "300 – Advanced",
+  "start": "2026-12-04T10:30",
+  "end": "2026-12-04T12:30",
+  "venue": "WYNN",
+  "room": "Convention Promenade, Latour 2",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Put two guards on an AgentCore agent that broke its rules: Automated Reasoning policies via Kiro and AWS Greenlight policies enforced at the agent gateway. Speakers: Nafi Diallo, Chase Horner.",
+  "speakers": [
+   "Nafi Diallo",
+   "Chase Horner"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full New launch workshop 10:30 AM–12:30 PM, same window as main pick DAT438-R1. Alternative in the Fri late-morning group. Repeat of AIM3314-R2 at 8:00 AM.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "aim362-r1",
+   "ind347-r1",
+   "svs403-r1",
+   "stg307-r1",
+   "cop404",
+   "svs401-r1"
+  ]
+ },
+ {
+  "id": "svs401-r1",
+  "code": "SVS401-R1",
+  "title": "Orchestrating agentic applications with Lambda durable functions",
+  "status": "walkin",
+  "type": "Workshop",
+  "catType": "Workshop (Repeat, Laptop required)",
+  "level": "400 – Expert",
+  "start": "2026-12-04T10:30",
+  "end": "2026-12-04T12:30",
+  "venue": "WYNN",
+  "room": "Convention Promenade, Margaux 2",
+  "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "desc": "Build agentic orchestration with AWS Lambda durable functions and MCP tools, with checkpointing, automatic recovery and human-in-the-loop approval. Speakers: Abbi Gorelik, Rohan Mehta.",
+  "speakers": [
+   "Abbi Gorelik",
+   "Rohan Mehta"
+  ],
+  "portalStatus": "Full",
+  "source": "https://registration.awsevents.com/flow/awsevents/reinvent2026/event-catalog/page/eventCatalog",
+  "tags": [
+   "Favorited",
+   "Alternate"
+  ],
+  "reminder": "Reserved seating is FULL. Try the walk-up line: arrive 30–60 min early. Check the portal for openings. Portal status as of Dec 4, 6:36 AM PT: Full.",
+  "notes0": "Favorited; Full. 10:30 AM–12:30 PM workshop in the same window as main pick DAT438-R1. Alternative in the Fri late-morning group.",
+  "role": "alternative",
+  "sourceCategory": "official-aws",
+  "picks": false,
+  "mapsQuery": "Wynn/Encore, 3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+  "altGroup": "g-fri-mid",
+  "alternatives": [
+   "dat438-r1",
+   "aim362-r1",
+   "ind347-r1",
+   "svs403-r1",
+   "stg307-r1",
+   "cop404",
+   "aim3314-r3"
+  ]
+ },
+ {
   "id": "ind329-r",
   "code": "IND329-R",
   "title": "Build a multi-agent system for hyper-personalized customer journeys",
